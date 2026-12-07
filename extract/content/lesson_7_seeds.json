@@ -1,0 +1,996 @@
+{
+  "synonym_antonym": [
+    {
+      "page": 127,
+      "target": "屈服",
+      "relation": "synonym",
+      "answer": "服从",
+      "distractors": [
+        "反抗",
+        "坚持",
+        "鼓励"
+      ],
+      "explanation": "Sách (tr. 127, 133) liệt kê cặp từ gần nghĩa 屈服——服从, đều có nghĩa nghe theo ý muốn của người khác.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 129,
+      "target": "险峻",
+      "relation": "synonym",
+      "answer": "险恶",
+      "distractors": [
+        "平坦",
+        "繁华",
+        "温暖"
+      ],
+      "explanation": "Sách (tr. 129, 134) liệt kê cặp từ gần nghĩa 险峻——险恶, đều có thể miêu tả địa thế núi cao và nguy hiểm.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 131,
+      "target": "摸索",
+      "relation": "synonym",
+      "answer": "探索",
+      "distractors": [
+        "放弃",
+        "退缩",
+        "依赖"
+      ],
+      "explanation": "Sách (tr. 131, 135) liệt kê cặp từ gần nghĩa 摸索——探索, đều có nghĩa dò dẫm, tìm kiếm.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 131,
+      "target": "历程",
+      "relation": "synonym",
+      "answer": "过程",
+      "distractors": [
+        "结果",
+        "极限",
+        "目的"
+      ],
+      "explanation": "Sách (tr. 131, 135) liệt kê cặp từ gần nghĩa 历程——过程, đều chỉ tiến trình, chặng đường phát triển của sự việc.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 127,
+      "target": "瘸",
+      "relation": "synonym",
+      "answer": "跛",
+      "distractors": [
+        "盲",
+        "哑",
+        "瘦"
+      ],
+      "explanation": "Bảng từ vựng (tr. 127, từ số 4) giải nghĩa 瘸 là 跛 (què, khập khiễng).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 129,
+      "target": "辗转难眠",
+      "relation": "synonym",
+      "answer": "辗转反侧",
+      "distractors": [
+        "无怨无悔",
+        "死里逃生",
+        "面面相觑"
+      ],
+      "explanation": "Bảng từ vựng (tr. 129, từ số 30) ghi chú 辗转难眠 đồng nghĩa với 辗转反侧 (trằn trọc khó ngủ).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 129,
+      "target": "行囊",
+      "relation": "synonym",
+      "answer": "行李",
+      "distractors": [
+        "拐杖",
+        "碎片",
+        "沟壑"
+      ],
+      "explanation": "Bảng từ vựng (tr. 129, từ số 43) giải nghĩa 行囊 là 行李 (hành lý).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 131,
+      "target": "昔日",
+      "relation": "synonym",
+      "answer": "往日",
+      "distractors": [
+        "今日",
+        "昼夜",
+        "将来"
+      ],
+      "explanation": "Bảng từ vựng (tr. 131, từ số 63) giải nghĩa 昔日 là 往日、从前 (ngày xưa, thuở trước).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 131,
+      "target": "苍老",
+      "relation": "synonym",
+      "answer": "衰老",
+      "distractors": [
+        "轻狂",
+        "红润",
+        "贪婪"
+      ],
+      "explanation": "Bảng từ vựng (tr. 131, từ số 82) giải nghĩa 苍老 là 衰老 (già nua, suy lão).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 129,
+      "target": "皆",
+      "relation": "synonym",
+      "answer": "都",
+      "distractors": [
+        "也",
+        "还",
+        "却"
+      ],
+      "explanation": "Bảng từ vựng (tr. 129, từ số 45) và bài tập VII.5 (tr. 141) giải nghĩa 皆 là 都 (đều, thảy đều).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 140,
+      "target": "非凡",
+      "relation": "antonym",
+      "answer": "平凡",
+      "distractors": [
+        "神奇",
+        "浓烈",
+        "顽强"
+      ],
+      "explanation": "非凡 nghĩa là phi thường, khác thường; trái nghĩa là 平凡 (bình thường, tầm thường).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 140,
+      "target": "坎坷",
+      "relation": "antonym",
+      "answer": "平坦",
+      "distractors": [
+        "险峻",
+        "荒凉",
+        "沧桑"
+      ],
+      "explanation": "坎坷 nghĩa là gập ghềnh, trắc trở; trái nghĩa là 平坦 (bằng phẳng, thuận lợi).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 140,
+      "target": "退缩",
+      "relation": "antonym",
+      "answer": "前进",
+      "distractors": [
+        "等待",
+        "犹豫",
+        "放弃"
+      ],
+      "explanation": "退缩 nghĩa là chùn bước, lùi lại; trái nghĩa là 前进 (tiến lên).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 140,
+      "target": "衰老",
+      "relation": "antonym",
+      "answer": "年轻",
+      "distractors": [
+        "苍老",
+        "劳累",
+        "虚弱"
+      ],
+      "explanation": "衰老 nghĩa là già yếu, suy lão; trái nghĩa là 年轻 (trẻ trung).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 140,
+      "target": "夕阳",
+      "relation": "antonym",
+      "answer": "朝阳",
+      "distractors": [
+        "残阳",
+        "秋风",
+        "寒树"
+      ],
+      "explanation": "夕阳 là mặt trời lúc hoàng hôn (chiều tà); trái nghĩa là 朝阳 (mặt trời buổi sáng sớm).",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "explain": [
+    {
+      "page": 133,
+      "prompt": "Phân biệt sự khác nhau về nghĩa và cách dùng giữa「屈服」và「服从」",
+      "referenceAnswer": "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+      "acceptedKeywords": [
+        "ap luc",
+        "tieu cuc",
+        "trung tinh",
+        "tan ngu",
+        "yu",
+        "于",
+        "menh lenh"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 134,
+      "prompt": "Phân biệt sự khác nhau về nghĩa giữa「险峻」và「险恶」",
+      "referenceAnswer": "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
+      "acceptedKeywords": [
+        "nui",
+        "cao",
+        "doc",
+        "hung hiem",
+        "benh tinh",
+        "hoan canh",
+        "gian ac"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 135,
+      "prompt": "Phân biệt sự khác nhau giữa「摸索」và「探索」",
+      "referenceAnswer": "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
+      "acceptedKeywords": [
+        "do dam",
+        "phuong huong",
+        "kinh nghiem",
+        "nghien cuu sau",
+        "ao bi",
+        "quy luat"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 135,
+      "prompt": "Phân biệt sự khác nhau giữa「历程」và「过程」",
+      "referenceAnswer": "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
+      "acceptedKeywords": [
+        "chang duong",
+        "trang trong",
+        "van viet",
+        "qua khu",
+        "tuong lai",
+        "pham vi rong"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 136,
+      "prompt": "Giải thích ý nghĩa và cấu trúc của「比起……（来）」",
+      "referenceAnswer": "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+      "acceptedKeywords": [
+        "so voi",
+        "so sanh",
+        "跟",
+        "相比"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "prompt": "Giải thích ý nghĩa và hai cách kết hợp của「无比」trong bài",
+      "referenceAnswer": "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
+      "acceptedKeywords": [
+        "khong gi sanh bang",
+        "song am tiet",
+        "vo cung",
+        "rat",
+        "tinh tu",
+        "dong tu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "prompt": "Giải thích ý nghĩa và sắc thái biểu cảm của「非凡」",
+      "referenceAnswer": "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
+      "acceptedKeywords": [
+        "tinh tu",
+        "tich cuc",
+        "phi thuong",
+        "khac thuong",
+        "vuot troi"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "prompt": "Giải thích ý nghĩa và đặc điểm của cấu trúc「V1了V2，V2了V1」（như「结了落，落了结」）",
+      "referenceAnswer": "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+      "acceptedKeywords": [
+        "luan phien",
+        "lap di lap lai",
+        "hoan thanh",
+        "don am tiet",
+        "dong tu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 138,
+      "prompt": "Giải thích cách dùng lượng từ「枚」",
+      "referenceAnswer": "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+      "acceptedKeywords": [
+        "luong tu",
+        "vat nho",
+        "vu khi",
+        "van viet",
+        "trang trong",
+        "个"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 138,
+      "prompt": "Giải thích ý nghĩa của phó từ「一时」và từ liên kết「一时半会儿」",
+      "referenceAnswer": "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
+      "acceptedKeywords": [
+        "pho tu",
+        "thoi gian ngan",
+        "tam thoi",
+        "choc lat",
+        "khau ngu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 133,
+      "prompt": "Giải thích quán dụng ngữ「耍小聪明」theo chú thích ① của bài",
+      "referenceAnswer": "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
+      "acceptedKeywords": [
+        "quan dung ngu",
+        "loi ich ca nhan",
+        "muu meo",
+        "tieu cuc",
+        "khon vat"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 133,
+      "prompt": "Giải thích xuất xứ và hình ảnh của câu thơ「千山鸟飞绝，万径人踪灭」",
+      "referenceAnswer": "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
+      "acceptedKeywords": [
+        "lieu tong nguyen",
+        "duong",
+        "giang tuyet",
+        "mua dong",
+        "chim",
+        "dau chan"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 133,
+      "prompt": "Giải thích điển cố và ý nghĩa của từ「南柯」trong bài",
+      "referenceAnswer": "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
+      "acceptedKeywords": [
+        "nam kha",
+        "giac mong",
+        "to kien",
+        "danh loi",
+        "cong coc",
+        "南柯一梦"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    }
+  ],
+  "error_find": [
+    {
+      "page": 134,
+      "template": "他{A}{B}外界的压力，{C}改变了{D}。",
+      "segments": [
+        "最终",
+        "屈服",
+        "不得不",
+        "自己的计划"
+      ],
+      "wrongIndex": 1,
+      "correction": "屈服于",
+      "acceptedCorrections": [
+        "屈服于"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 134), 「屈服」không thể mang tân ngữ trực tiếp mà bắt buộc phải thêm「于」trước tân ngữ (屈服于外界的压力).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 133,
+      "template": "{A}在军队中，{B}士兵都必须{C}{D}。",
+      "segments": [
+        "人们常说，",
+        "所有",
+        "屈服",
+        "上级的命令"
+      ],
+      "wrongIndex": 2,
+      "correction": "服从",
+      "acceptedCorrections": [
+        "服从"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 133–134), tuân theo mệnh lệnh quân đội phải dùng「服从」(trung tính, mang tân ngữ trực tiếp), không dùng「屈服」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 135,
+      "template": "那位姑娘{A}突发急病，{B}病情{C}，{D}已经不多了。",
+      "segments": [
+        "昨晚",
+        "现在",
+        "险峻",
+        "留给她的时间"
+      ],
+      "wrongIndex": 2,
+      "correction": "险恶",
+      "acceptedCorrections": [
+        "险恶"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 134–135), 「险峻」chỉ dùng tả địa thế núi cao dốc; tả bệnh tình nguy hiểm đáng sợ phải dùng「险恶」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 135,
+      "template": "那个歹徒{A}抢劫出租车，{B}用心{C}，{D}必须小心。",
+      "segments": [
+        "企图",
+        "而且",
+        "极其险峻",
+        "大家"
+      ],
+      "wrongIndex": 2,
+      "correction": "极其险恶",
+      "acceptedCorrections": [
+        "极其险恶",
+        "险恶"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 135), 「险恶」có nghĩa gian ác, độc ác (用心险恶), còn「险峻」chỉ dùng cho địa thế núi non.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 135,
+      "template": "张老师{A}经常启发{B}学生们积极{C}{D}的奥秘。",
+      "segments": [
+        "在课堂上",
+        "年幼的",
+        "摸索",
+        "自然界"
+      ],
+      "wrongIndex": 2,
+      "correction": "探索",
+      "acceptedCorrections": [
+        "探索"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 135), từ「奥秘」(bí ẩn) kết hợp với「探索」(nghiên cứu tìm hiểu sâu), không kết hợp với「摸索」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 136,
+      "template": "在这家工厂里，{A}我们认真{B}参观并了解了巧克力的{C}{D}。",
+      "segments": [
+        "今天上午",
+        "跟随导游",
+        "生产制作",
+        "历程"
+      ],
+      "wrongIndex": 3,
+      "correction": "过程",
+      "acceptedCorrections": [
+        "过程"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 136), 「历程」chỉ quá trình dài, trang trọng của con người/tổ chức; quy trình sản xuất đồ vật phải dùng「过程」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 136,
+      "template": "在今后的{A}求学{B}中，{C}将更加勤奋、{D}。",
+      "segments": [
+        "漫长",
+        "历程",
+        "我",
+        "更加谦虚"
+      ],
+      "wrongIndex": 1,
+      "correction": "过程",
+      "acceptedCorrections": [
+        "过程"
+      ],
+      "explanation": "Theo mục 词语辨析 (tr. 136), 「历程」thường dùng cho việc đã qua, đã hoàn thành; còn với「今后」(tương lai) phải dùng「过程」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "template": "{A}的疏忽{B}给公司造成了{C}的损失，{D}都很着急。",
+      "segments": [
+        "他",
+        "直接",
+        "非凡",
+        "大家"
+      ],
+      "wrongIndex": 2,
+      "correction": "巨大",
+      "acceptedCorrections": [
+        "巨大",
+        "严重",
+        "重大"
+      ],
+      "explanation": "Theo mục 语言点 (tr. 137), 「非凡」là từ mang nghĩa tích cực (褒义词), không thể dùng để bổ nghĩa cho danh từ tiêu cực như「损失」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "template": "这座高山{A}，{B}简直{C}，{D}难以攀登。",
+      "segments": [
+        "又陡又险",
+        "看上去",
+        "高无比",
+        "一般人"
+      ],
+      "wrongIndex": 2,
+      "correction": "险峻无比",
+      "acceptedCorrections": [
+        "险峻无比",
+        "高大无比",
+        "无比高大",
+        "高耸无比"
+      ],
+      "explanation": "Theo mục 语言点 (tr. 137), mẫu「tính từ + 无比」thường dùng tính từ song âm tiết (như 险峻无比、高大无比), không nói「高无比」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 136,
+      "template": "比起{A}一般的{B}，{C}他还不能算是{D}。",
+      "segments": [
+        "班上",
+        "学生去",
+        "老实说",
+        "很勤奋的"
+      ],
+      "wrongIndex": 1,
+      "correction": "学生来",
+      "acceptedCorrections": [
+        "学生来",
+        "学生"
+      ],
+      "explanation": "Theo mục 语言点 (tr. 136), cấu trúc cố định là「比起……（来）」, không dùng「去」ở cuối vế so sánh.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 138,
+      "template": "他从书包里{A}拿出{B}{C}厚厚的词典，{D}查起了生词。",
+      "segments": [
+        "慢慢地",
+        "了",
+        "一枚",
+        "认真地"
+      ],
+      "wrongIndex": 2,
+      "correction": "一本",
+      "acceptedCorrections": [
+        "一本"
+      ],
+      "explanation": "Theo mục 语言点 (tr. 138), lượng từ「枚」dùng cho vật nhỏ (đồng xu, tem, huy chương...) hoặc vũ khí như tên lửa/đạn, không dùng cho sách/từ điển (phải dùng「本」).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "template": "他为了写好{A}这句话，{B}擦了写，{C}，{D}足足写了十分钟。",
+      "segments": [
+        "开头",
+        "反复地",
+        "写又擦",
+        "竟然"
+      ],
+      "wrongIndex": 2,
+      "correction": "写了擦",
+      "acceptedCorrections": [
+        "写了擦",
+        "写了又擦"
+      ],
+      "explanation": "Theo mục 语言点 (tr. 137), mẫu câu biểu thị hai động tác luân phiên lặp lại là「V1了V2，V2了V1」(擦了写，写了擦), cần có trợ từ「了」sau động từ thứ nhất của vế sau.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "sentence_order": [
+    {
+      "page": 127,
+      "fragments_in_order": [
+        "四个人",
+        "怀着不同的目的",
+        "一起出发了"
+      ],
+      "translationVi": "Bốn người mang theo những mục đích khác nhau, cùng nhau lên đường.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "fragments_in_order": [
+        "长期的劳累奔波",
+        "使四人",
+        "面黄肌瘦",
+        "瘦骨嶙峋"
+      ],
+      "translationVi": "Sự bôn ba mệt nhọc kéo dài khiến bốn người mặt vàng da bủng, gầy trơ xương.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "fragments_in_order": [
+        "寒风",
+        "把他们的衣服",
+        "撕成碎片"
+      ],
+      "translationVi": "Gió lạnh xé quần áo của họ thành từng mảnh vụn.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "fragments_in_order": [
+        "恶狼的嚎叫",
+        "使他们",
+        "辗转难眠"
+      ],
+      "translationVi": "Tiếng hú của bầy sói dữ khiến họ trằn trọc không thể ngủ được.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "fragments_in_order": [
+        "他们",
+        "昼夜赶路",
+        "不愿停下休息",
+        "眼中闪着希望的火花"
+      ],
+      "translationVi": "Họ đi suốt ngày đêm không muốn dừng lại nghỉ ngơi, trong mắt lấp lánh tia lửa hy vọng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 130,
+      "fragments_in_order": [
+        "岁月的刻刀",
+        "磨去他们年少的轻狂",
+        "在他们的额头眼角",
+        "刻下沧桑"
+      ],
+      "translationVi": "Con dao khắc của năm tháng mài mòn sự ngông cuồng tuổi trẻ, khắc lên trán và khóe mắt họ vẻ tang thương.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 130,
+      "fragments_in_order": [
+        "一根拐杖",
+        "是他",
+        "披荆斩棘的",
+        "工具"
+      ],
+      "translationVi": "Một chiếc gậy chống là công cụ giúp anh vượt qua mọi chông gai.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 132,
+      "fragments_in_order": [
+        "一滴浑浊的老泪",
+        "爬过他脸上的沟壑",
+        "滴落在地上"
+      ],
+      "translationVi": "Một giọt nước mắt đục ngầu của tuổi già lăn qua những nếp nhăn sâu trên gương mặt ông, rơi xuống mặt đất.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 132,
+      "fragments_in_order": [
+        "他",
+        "吃力地摘下",
+        "一枚软果",
+        "咬一口",
+        "又脆又甜"
+      ],
+      "translationVi": "Ông nhọc nhằn hái xuống một quả mềm, cắn một miếng, vừa giòn vừa ngọt.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 132,
+      "fragments_in_order": [
+        "只有",
+        "亲自采摘品尝",
+        "新鲜的仙果",
+        "才能有最大的收获吧"
+      ],
+      "translationVi": "Chỉ có tự tay hái và thưởng thức quả tiên tươi mới có thể có được thu hoạch lớn nhất chăng!",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 134,
+      "fragments_in_order": [
+        "不管遇到",
+        "多大的压力",
+        "我们都会坚持下去",
+        "绝不屈服"
+      ],
+      "translationVi": "Bất kể gặp phải áp lực lớn đến đâu, chúng ta đều sẽ kiên trì đến cùng, tuyệt đối không khuất phục.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 135,
+      "fragments_in_order": [
+        "我们在工作中",
+        "初步摸索出",
+        "一些经验",
+        "希望能对大家有所帮助"
+      ],
+      "translationVi": "Trong công việc chúng tôi đã bước đầu tìm tòi được một số kinh nghiệm, hy vọng có thể giúp ích cho mọi người.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 136,
+      "fragments_in_order": [
+        "比起一般的学生来",
+        "他还不能算是",
+        "很勤奋的"
+      ],
+      "translationVi": "So với những học sinh bình thường thì cậu ấy vẫn chưa thể coi là rất chăm chỉ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 138,
+      "fragments_in_order": [
+        "她年纪轻",
+        "一时糊涂",
+        "被别人利用了"
+      ],
+      "translationVi": "Cô ấy còn trẻ, nhất thời hồ đồ nên đã bị người khác lợi dụng.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "phrase_function": [
+    {
+      "page": 127,
+      "sentence": "他们一起去寻找传说中神奇的仙果。",
+      "targetPhrase": "传说中神奇的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Chủ ngữ (主语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「传说中神奇的」đứng trước và bổ nghĩa cho danh từ trung tâm「仙果」, làm định ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "sentence": "“每个人”决定留在渔村，耐心地等待，等待。",
+      "targetPhrase": "耐心地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「耐心地」đứng trước động từ「等待」để miêu tả trạng thái của hành động, làm trạng ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "sentence": "寒风把他们的衣服撕成碎片。",
+      "targetPhrase": "成碎片",
+      "answer": "Bổ ngữ kết quả (结果补语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Trạng ngữ (状语)",
+        "Bổ ngữ xu hướng (趋向补语)"
+      ],
+      "explanation": "「成碎片」đứng ngay sau động từ「撕」để chỉ kết quả của hành động xé, làm bổ ngữ kết quả.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 128,
+      "sentence": "长期的劳累奔波使四人面黄肌瘦，瘦骨嶙峋。",
+      "targetPhrase": "长期的劳累奔波",
+      "answer": "Chủ ngữ (主语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Trạng ngữ (状语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「长期的劳累奔波」là chủ thể gây ra kết quả ở đầu câu trước động từ「使」, làm chủ ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 130,
+      "sentence": "“没有人”毅然决然地上了路。",
+      "targetPhrase": "毅然决然地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Vị ngữ (谓语)",
+        "Bổ ngữ trạng thái (状态补语)"
+      ],
+      "explanation": "「毅然决然地」có trợ từ「地」đứng trước động từ「上了路」, làm trạng ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 130,
+      "sentence": "他的手和脸已苍老得失去了知觉。",
+      "targetPhrase": "失去了知觉",
+      "answer": "Bổ ngữ trạng thái (状态补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「失去了知觉」đứng sau「苍老得」để miêu tả mức độ/trạng thái già nua, làm bổ ngữ trạng thái.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 132,
+      "sentence": "他吃力地摘下一枚软果。",
+      "targetPhrase": "一枚软果",
+      "answer": "Tân ngữ (宾语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Bổ ngữ số lượng (数量补语)"
+      ],
+      "explanation": "「一枚软果」đứng sau động từ「摘下」, là đối tượng chịu tác động của hành động hái, làm tân ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 132,
+      "sentence": "他清晰地看见果树成行，花红草绿。",
+      "targetPhrase": "清晰地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「清晰地」bổ nghĩa cho động từ「看见」, làm trạng ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 134,
+      "sentence": "不管遇到多大的压力，我们都会坚持下去，绝不屈服。",
+      "targetPhrase": "下去",
+      "answer": "Bổ ngữ xu hướng (趋向补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「下去」đứng sau động từ「坚持」chỉ sự tiếp diễn của hành động, làm bổ ngữ xu hướng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 137,
+      "sentence": "她擦了写，写了擦，一句话足足写了十分钟。",
+      "targetPhrase": "十分钟",
+      "answer": "Bổ ngữ số lượng (数量补语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Trạng ngữ (状语)",
+        "Định ngữ (定语)"
+      ],
+      "explanation": "「十分钟」đứng sau động từ「写了」chỉ thời lượng kéo dài của hành động viết, làm bổ ngữ số lượng (thời lượng).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 138,
+      "sentence": "吴越试探地瞧着芳芳，一时猜不透芳芳心里的谜。",
+      "targetPhrase": "不透",
+      "answer": "Bổ ngữ khả năng (可能补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「不透」trong「猜不透」dùng cấu trúc「V + 不 + kết quả」biểu thị không thể đoán thấu, làm bổ ngữ khả năng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 136,
+      "sentence": "在这家工厂里，我们了解了巧克力的生产制作过程。",
+      "targetPhrase": "巧克力的生产制作过程",
+      "answer": "Tân ngữ (宾语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「巧克力的生产制作过程」đứng sau động từ「了解了」, là đối tượng của hành động tìm hiểu, làm tân ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 134,
+      "sentence": "李先生服从公司的安排，调换了工作岗位。",
+      "targetPhrase": "公司的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Trạng ngữ (状语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「公司的」đứng trước và giới hạn phạm vi cho danh từ「安排」, làm định ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 127,
+      "sentence": "“每个人”心智平平，他希望更加聪明。",
+      "targetPhrase": "平平",
+      "answer": "Vị ngữ (谓语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Trạng ngữ (状语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "Trong cụm chủ-vị「心智平平」, tính từ「平平」nêu đặc điểm của chủ ngữ「心智」, làm vị ngữ.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ]
+}

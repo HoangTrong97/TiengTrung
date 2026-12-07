@@ -1,0 +1,1008 @@
+{
+  "synonym_antonym": [
+    {
+      "page": 7,
+      "target": "深邃",
+      "relation": "synonym",
+      "answer": "深刻",
+      "distractors": [
+        "辽阔",
+        "神秘",
+        "幽静"
+      ],
+      "explanation": "Cả hai đều chỉ đạo lý, tư tưởng sâu sắc (theo bảng từ vựng trang 3 và 词语辨析 trang 7).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "target": "提示",
+      "relation": "synonym",
+      "answer": "提醒",
+      "distractors": [
+        "提问",
+        "解释",
+        "启发"
+      ],
+      "explanation": "Cả hai đều có nghĩa nêu ra để khiến đối phương chú ý (bảng từ vựng trang 3, 词语辨析 trang 8).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "target": "得意",
+      "relation": "synonym",
+      "answer": "满意",
+      "distractors": [
+        "安心",
+        "认真",
+        "谦虚"
+      ],
+      "explanation": "Cả hai đều chỉ trạng thái tâm lý vui vẻ, thỏa mãn (bảng từ vựng trang 3, 词语辨析 trang 8–9).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 9,
+      "target": "烦恼",
+      "relation": "synonym",
+      "answer": "苦恼",
+      "distractors": [
+        "愤怒",
+        "委屈",
+        "紧张"
+      ],
+      "explanation": "Cả hai đều có nghĩa tâm trạng không vui, phiền muộn (bảng từ vựng trang 3, 词语辨析 trang 9).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 10,
+      "target": "忧郁",
+      "relation": "synonym",
+      "answer": "忧愁",
+      "distractors": [
+        "孤单",
+        "害羞",
+        "安静"
+      ],
+      "explanation": "Cả hai đều có nghĩa không vui, buồn rầu (bảng từ vựng trang 5, 词语辨析 trang 10).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 10,
+      "target": "嘲笑",
+      "relation": "synonym",
+      "answer": "讥笑",
+      "distractors": [
+        "微笑",
+        "夸奖",
+        "批评"
+      ],
+      "explanation": "Cả hai đều biểu thị dùng lời nói để cười nhạo người khác (bảng từ vựng trang 6, 词语辨析 trang 10–11).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 5,
+      "target": "陡然",
+      "relation": "synonym",
+      "answer": "突然",
+      "distractors": [
+        "果然",
+        "居然",
+        "依然"
+      ],
+      "explanation": "Bảng từ vựng trang 5 và 语言点 trang 13 chú thích: 陡然 là phó từ văn viết, nghĩa là 突然 (đột nhiên).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 5,
+      "target": "全然",
+      "relation": "synonym",
+      "answer": "完全",
+      "distractors": [
+        "自然",
+        "偶然",
+        "当然"
+      ],
+      "explanation": "Bảng từ vựng trang 5 chú thích: 全然 nghĩa là 完全地 (hoàn toàn).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 6,
+      "target": "假如",
+      "relation": "synonym",
+      "answer": "如果",
+      "distractors": [
+        "因为",
+        "虽然",
+        "而且"
+      ],
+      "explanation": "Bảng từ vựng trang 6 chú thích: 假如 là liên từ, nghĩa là 如果 (nếu như, giả sử).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 3,
+      "target": "夏日",
+      "relation": "synonym",
+      "answer": "夏天",
+      "distractors": [
+        "白日",
+        "冬天",
+        "夜晚"
+      ],
+      "explanation": "Bảng từ vựng trang 3 chú thích: 夏日 nghĩa là 夏天 (mùa hè, ngày hè).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 14,
+      "target": "有限",
+      "relation": "antonym",
+      "answer": "无限",
+      "distractors": [
+        "有用",
+        "有效",
+        "遥远"
+      ],
+      "explanation": "有限 (hữu hạn, có hạn) trái nghĩa với 无限 (vô hạn) — theo mục tìm từ trái nghĩa trang 14.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 14,
+      "target": "浑浊",
+      "relation": "antonym",
+      "answer": "清澈",
+      "distractors": [
+        "黑暗",
+        "干燥",
+        "新鲜"
+      ],
+      "explanation": "浑浊 (vẩn đục, có tạp chất) trái nghĩa với 清澈 (trong veo, trong trẻo) — theo mục trang 14.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 14,
+      "target": "黯淡",
+      "relation": "antonym",
+      "answer": "明亮",
+      "distractors": [
+        "遥远",
+        "安静",
+        "深刻"
+      ],
+      "explanation": "黯淡 (mờ tối, ảm đạm) trái nghĩa với 明亮 (sáng sủa) — theo mục trang 14.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 14,
+      "target": "忧愁",
+      "relation": "antonym",
+      "answer": "快乐",
+      "distractors": [
+        "烦恼",
+        "神秘",
+        "严肃"
+      ],
+      "explanation": "忧愁 (lo âu, buồn rầu) trái nghĩa với 快乐 (vui vẻ) — theo mục trang 14.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 14,
+      "target": "得意",
+      "relation": "antonym",
+      "answer": "失意",
+      "distractors": [
+        "大意",
+        "满意",
+        "愿意"
+      ],
+      "explanation": "得意 (đắc ý, mãn nguyện vì thành công) trái nghĩa với 失意 (thất ý, không như ý) — theo mục trang 14.",
+      "source": "generated",
+      "needs_review": true
+    }
+  ],
+  "explain": [
+    {
+      "page": 11,
+      "prompt": "Giải thích ý nghĩa và cách dùng của động từ「给予」",
+      "referenceAnswer": "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
+      "acceptedKeywords": [
+        "van viet",
+        "cho",
+        "dong tu",
+        "hai am tiet",
+        "给",
+        "双音节"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 12,
+      "prompt": "Giải thích cấu trúc「一……一……」trong câu「把眼睛一张一合地去启发他们」",
+      "referenceAnswer": "「一……一……」đặt trước hai động từ đơn âm tiết có nghĩa đối lập, biểu thị hai hành động phối hợp nhịp nhàng hoặc diễn ra luân phiên (VD: 一张一合, 一问一答, 一唱一和). Ngoài ra còn đặt trước phương vị từ hoặc tính từ trái nghĩa để biểu thị sự đối ứng, đối lập (VD: 一左一右, 一大一小).",
+      "acceptedKeywords": [
+        "don am tiet",
+        "doi lap",
+        "luan phien",
+        "phoi hop",
+        "trai nghia",
+        "doi ung"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 12,
+      "prompt": "Giải thích cách dùng lượng từ「副」",
+      "referenceAnswer": "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+      "acceptedKeywords": [
+        "luong tu",
+        "do vat",
+        "bieu cam",
+        "net mat",
+        "dang ve"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 12,
+      "prompt": "Giải thích cấu trúc「动词1+也+动词1+不+动词2/形容词」(VD: 抹也抹不掉)",
+      "referenceAnswer": "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+      "acceptedKeywords": [
+        "du",
+        "cung khong",
+        "khong the",
+        "即使",
+        "ket qua"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 13,
+      "prompt": "Giải thích ý nghĩa và cách dùng của「陡然」",
+      "referenceAnswer": "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
+      "acceptedKeywords": [
+        "pho tu",
+        "van viet",
+        "dot nhien",
+        "dong tu",
+        "突然"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 13,
+      "prompt": "Giải thích nghĩa và cách dùng của từ「中」trong câu「女大不中留啊」",
+      "referenceAnswer": "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "acceptedKeywords": [
+        "dong tu",
+        "thich hop",
+        "don am tiet",
+        "适合",
+        "中用"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 7,
+      "prompt": "Phân biệt sự khác nhau giữa「深邃」và「深刻」",
+      "referenceAnswer": "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+      "acceptedKeywords": [
+        "khong gian",
+        "anh mat",
+        "trang ngu",
+        "muc do",
+        "cam nhan",
+        "van viet"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "prompt": "Phân biệt sự khác nhau giữa「提示」và「提醒」",
+      "referenceAnswer": "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
+      "acceptedKeywords": [
+        "goi y",
+        "chua biet",
+        "nhac nho",
+        "da biet",
+        "de quen",
+        "hoc tap"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "prompt": "Phân biệt sự khác nhau giữa「得意」và「满意」",
+      "referenceAnswer": "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+      "acceptedKeywords": [
+        "ban than",
+        "tu man",
+        "che",
+        "trung tinh",
+        "nguoi khac",
+        "mong muon"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 9,
+      "prompt": "Phân biệt sự khác nhau giữa「烦恼」và「苦恼」",
+      "referenceAnswer": "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn.",
+      "acceptedKeywords": [
+        "phien muon",
+        "dau kho",
+        "khong lay",
+        "tinh tu",
+        "自寻烦恼"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 10,
+      "prompt": "Phân biệt sự khác nhau giữa「忧郁」và「忧愁」",
+      "referenceAnswer": "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
+      "acceptedKeywords": [
+        "kho khan",
+        "cu the",
+        "tinh cach",
+        "u uat",
+        "忧郁症"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 10,
+      "prompt": "Phân biệt sự khác nhau giữa「嘲笑」và「讥笑」",
+      "referenceAnswer": "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+      "acceptedKeywords": [
+        "nhe hon",
+        "chinh minh",
+        "cay nghiet",
+        "khinh miet",
+        "ac y",
+        "nguoi khac"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 6,
+      "prompt": "Giải thích câu tục ngữ「女大不中留」trong bài khóa",
+      "referenceAnswer": "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+      "acceptedKeywords": [
+        "tuc ngu",
+        "con gai",
+        "lon",
+        "ga",
+        "khong thich hop",
+        "o nha"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 6,
+      "prompt": "Giải thích nghĩa của「细妹子」và「臭小子」trong bài khóa",
+      "referenceAnswer": "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích.",
+      "acceptedKeywords": [
+        "phuong ngu",
+        "co be",
+        "be gai",
+        "than mat",
+        "dang ghet"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    }
+  ],
+  "error_find": [
+    {
+      "page": 7,
+      "template": "人们{A}日益{B}地感受到了{C}给社会和家庭带来的{D}。",
+      "segments": [
+        "已经",
+        "深邃",
+        "改革",
+        "影响"
+      ],
+      "wrongIndex": 1,
+      "correction": "深刻",
+      "acceptedCorrections": [
+        "深刻"
+      ],
+      "explanation": "Theo 词语辨析 trang 7,「深刻」có thể làm trạng ngữ (深刻地感受到), còn「深邃」thì KHÔNG thể làm trạng ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 7,
+      "template": "这次航天试验的失败{A}给所有{B}留下了非常{C}的{D}。",
+      "segments": [
+        "虽然令人遗憾，但",
+        "科研人员",
+        "深邃",
+        "教训"
+      ],
+      "wrongIndex": 2,
+      "correction": "深刻",
+      "acceptedCorrections": [
+        "深刻"
+      ],
+      "explanation": "Theo 词语辨析 trang 7, danh từ「教训」(bài học) đi với「深刻」, không đi với「深邃」(vốn dùng cho 夜空, 大海, 目光...).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "template": "晚上{A}别忘了{B}我给王大姐{C}打个{D}。",
+      "segments": [
+        "回家后",
+        "提示",
+        "早点儿",
+        "电话"
+      ],
+      "wrongIndex": 1,
+      "correction": "提醒",
+      "acceptedCorrections": [
+        "提醒"
+      ],
+      "explanation": "Theo 词语辨析 trang 8, với việc quan trọng hoặc dễ quên mà đối phương đã biết trước phải dùng「提醒」, không dùng「提示」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "template": "由于对导游的{A}服务很不{B}，游客们{C}要求更换{D}。",
+      "segments": [
+        "态度和",
+        "得意",
+        "一致",
+        "导游"
+      ],
+      "wrongIndex": 1,
+      "correction": "满意",
+      "acceptedCorrections": [
+        "满意"
+      ],
+      "explanation": "Theo 词语辨析 trang 8–9,「得意」chỉ dùng cho bản thân hoặc thứ của bản thân; đánh giá dịch vụ của người khác phải dùng「满意」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 9,
+      "template": "他最近{A}一直为失恋的事{B}，你们有空{C}多跟他{D}吧。",
+      "segments": [
+        "这段时间",
+        "烦烦恼恼",
+        "就",
+        "聊聊"
+      ],
+      "wrongIndex": 1,
+      "correction": "烦恼",
+      "acceptedCorrections": [
+        "烦恼",
+        "苦恼"
+      ],
+      "explanation": "Theo 词语辨析 trang 9, cả「烦恼」và「苦恼」đều là tính từ KHÔNG thể láy dạng AABB (不能重叠).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 10,
+      "template": "{A}是一种现代文明病，{B}在大学生和白领中{C}并不少{D}。",
+      "segments": [
+        "忧愁症",
+        "如今",
+        "其实",
+        "见"
+      ],
+      "wrongIndex": 0,
+      "correction": "忧郁症",
+      "acceptedCorrections": [
+        "忧郁症"
+      ],
+      "explanation": "Theo 词语辨析 trang 10, chỉ có「忧郁」mới kết hợp thành「忧郁症」(bệnh trầm cảm), không nói「忧愁症」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 11,
+      "template": "读完这本书，{A}我不由得{B}起自己过去的{C}{D}。",
+      "segments": [
+        "仿佛进入了一片新天地，",
+        "讥笑",
+        "浅薄和",
+        "无知来"
+      ],
+      "wrongIndex": 1,
+      "correction": "嘲笑",
+      "acceptedCorrections": [
+        "嘲笑"
+      ],
+      "explanation": "Theo 词语辨析 trang 11, đối tượng của「讥笑」thường là người khác và mang ác ý; khi tự cười nhạo chính mình phải dùng「嘲笑」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 11,
+      "template": "昨天是我生日，{A}父亲{B}了我一本{C}非常有意思的{D}。",
+      "segments": [
+        "晚上",
+        "给予",
+        "厚厚的、",
+        "书"
+      ],
+      "wrongIndex": 1,
+      "correction": "给",
+      "acceptedCorrections": [
+        "给",
+        "送给"
+      ],
+      "explanation": "Theo 语言点 trang 11,「给予」là từ văn viết, phía sau thường đi với động từ hai âm tiết trừu tượng (给予帮助/提示), không dùng với vật cụ thể như 一本书.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 12,
+      "template": "那家小店的老板{A}，无论见到谁，{B}都是{C}笑脸，难怪生意{D}。",
+      "segments": [
+        "人很和气",
+        "每次",
+        "一张",
+        "越做越好"
+      ],
+      "wrongIndex": 2,
+      "correction": "一副",
+      "acceptedCorrections": [
+        "一副"
+      ],
+      "explanation": "Theo 语言点 trang 12, biểu cảm nét mặt như「笑脸」「严肃的表情」kết hợp với lượng từ「副」(一副笑脸), không dùng「一张」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 12,
+      "template": "果园里的苹果{A}多极了，{B}我们今天{C}摘也{D}。",
+      "segments": [
+        "又大又红，",
+        "看来",
+        "怎么",
+        "摘没完"
+      ],
+      "wrongIndex": 3,
+      "correction": "摘不完",
+      "acceptedCorrections": [
+        "摘不完"
+      ],
+      "explanation": "Theo 语言点 trang 12, cấu trúc cố định là「动词1+也+动词1+不+动词2/形容词」(摘也摘不完), phải dùng「不」, không dùng「没」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 13,
+      "template": "这双鞋{A}虽然确实漂亮，{B}但穿起来磨脚，{C}实在是{D}。",
+      "segments": [
+        "款式很新，",
+        "价格也不贵，",
+        "走起路来",
+        "中看不中穿着"
+      ],
+      "wrongIndex": 3,
+      "correction": "中看不中穿",
+      "acceptedCorrections": [
+        "中看不中穿",
+        "中看不中用"
+      ],
+      "explanation": "Theo 语言点 trang 13, sau động từ「中」chỉ đi kèm động từ đơn âm tiết (中看不中穿), không đi với từ hai âm tiết「穿着」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 13,
+      "template": "今天早上{A}天气的变化{B}十分{C}，刚才还晴天，现在就{D}。",
+      "segments": [
+        "出门的时候，",
+        "真是",
+        "陡然",
+        "下起雨来了"
+      ],
+      "wrongIndex": 2,
+      "correction": "突然",
+      "acceptedCorrections": [
+        "突然"
+      ],
+      "explanation": "Theo 语言点 trang 13,「陡然」là phó từ, chỉ bổ nghĩa cho động từ/cụm động từ, không làm vị ngữ đứng sau phó từ mức độ「十分」như tính từ「突然」.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "sentence_order": [
+    {
+      "page": 2,
+      "fragments_in_order": [
+        "夏日的晚上",
+        "坐在星光笼罩着的院子里",
+        "最有趣的事",
+        "是猜父亲的谜语"
+      ],
+      "translationVi": "Vào những buổi tối mùa hè, ngồi trong sân ngập tràn ánh sao, điều thú vị nhất là đoán câu đố của cha.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "fragments_in_order": [
+        "父亲",
+        "笑眯眯地看着我",
+        "悠悠地念着",
+        "他的谜语"
+      ],
+      "translationVi": "Cha cười tủm tỉm nhìn tôi, thong thả đọc câu đố của ông.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "fragments_in_order": [
+        "当我苦思冥想",
+        "觉得小脑瓜子发涨的时候",
+        "父亲便会",
+        "给予巧妙的提示"
+      ],
+      "translationVi": "Khi tôi vắt óc suy nghĩ đến mức đầu óc căng tức, cha liền đưa ra gợi ý khéo léo.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "fragments_in_order": [
+        "父亲摸摸",
+        "饱经忧患而早白了的",
+        "头发",
+        "说有个老头子"
+      ],
+      "translationVi": "Cha xoa mái tóc bạc sớm vì trải qua nhiều gian khổ rồi nói: có một ông già.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "fragments_in_order": [
+        "也像父亲那样",
+        "把眼睛",
+        "一张一合地",
+        "去启发他们"
+      ],
+      "translationVi": "Cũng bắt chước cha chớp mắt đóng mở để gợi ý cho chúng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "fragments_in_order": [
+        "一个影子",
+        "从眼睛",
+        "投到了心里",
+        "抹也抹不掉"
+      ],
+      "translationVi": "Một bóng hình từ đôi mắt in sâu vào trong tim, xóa thế nào cũng không xóa được.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "fragments_in_order": [
+        "因为父亲是",
+        "无论如何",
+        "不能将那颗心",
+        "变到我的手心的"
+      ],
+      "translationVi": "Bởi vì dù thế nào đi nữa cha cũng không thể biến trái tim ấy đặt vào lòng bàn tay tôi được.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "fragments_in_order": [
+        "父亲静静地听我说",
+        "浑浊的眼睛里",
+        "什么表情",
+        "也没有"
+      ],
+      "translationVi": "Cha lặng lẽ nghe tôi nói, trong đôi mắt mờ đục không có chút biểu cảm nào.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 6,
+      "fragments_in_order": [
+        "信投进邮筒后",
+        "我忽然生出",
+        "一个荒诞的",
+        "想法"
+      ],
+      "translationVi": "Sau khi bỏ thư vào hòm thư, tôi chợt nảy ra một ý nghĩ hoang đường.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 7,
+      "fragments_in_order": [
+        "随着社会的发展",
+        "人们的思想",
+        "都发生了",
+        "深刻的变化"
+      ],
+      "translationVi": "Cùng với sự phát triển của xã hội, tư tưởng của con người đều đã có những thay đổi sâu sắc.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 7,
+      "fragments_in_order": [
+        "那位目光深邃的老人",
+        "给我",
+        "留下了",
+        "深刻的印象"
+      ],
+      "translationVi": "Vị lão nhân có ánh mắt sâu thẳm ấy đã để lại cho tôi ấn tượng sâu sắc.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "fragments_in_order": [
+        "经你一提示",
+        "我马上知道",
+        "这道题",
+        "该怎么回答了"
+      ],
+      "translationVi": "Nhờ bạn gợi ý một chút, tôi lập tức biết câu hỏi này nên trả lời thế nào rồi.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 13,
+      "fragments_in_order": [
+        "大楼里",
+        "陡然响起",
+        "一声爆炸声",
+        "几乎所有的住户都被震醒了"
+      ],
+      "translationVi": "Trong tòa nhà đột nhiên vang lên một tiếng nổ, hầu như tất cả cư dân đều bị đánh thức.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 11,
+      "fragments_in_order": [
+        "读完这本书",
+        "仿佛进入了一片新天地",
+        "我不由得",
+        "嘲笑起自己的无知来"
+      ],
+      "translationVi": "Đọc xong cuốn sách này, như bước vào một chân trời mới, tôi bất giác tự chế giễu sự thiếu hiểu biết của mình.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "phrase_function": [
+    {
+      "page": 2,
+      "sentence": "父亲笑眯眯地看着我，悠悠地念着他的谜语。",
+      "targetPhrase": "笑眯眯地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「笑眯眯地」đứng trước động từ「看着」có trợ từ kết cấu「地」, bổ nghĩa cho động tác → là trạng ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "sentence": "当我苦思冥想，觉得小脑瓜子发涨的时候，父亲便会给予巧妙的提示。",
+      "targetPhrase": "巧妙的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Tân ngữ (宾语)",
+        "Bổ ngữ trạng thái (状态补语)"
+      ],
+      "explanation": "「巧妙的」đứng trước danh từ「提示」để miêu tả tính chất của danh từ → là định ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "sentence": "直到我得意地叫起来，他也“嘿嘿”地笑了。",
+      "targetPhrase": "起来",
+      "answer": "Bổ ngữ xu hướng (趋向补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「起来」đứng sau động từ「叫」, biểu thị hành động bắt đầu và tiếp diễn (nghĩa mở rộng của bổ ngữ xu hướng).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "sentence": "渐渐地，父亲的谜语很少能够难倒我了。",
+      "targetPhrase": "倒",
+      "answer": "Bổ ngữ kết quả (结果补语)",
+      "distractors": [
+        "Bổ ngữ xu hướng (趋向补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「倒」đứng ngay sau động từ「难」, biểu thị kết quả của hành động làm khó (làm cho bí/không giải được) → bổ ngữ kết quả.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 2,
+      "sentence": "我想了半天想不出，问父亲：“怎么镜子里面有个细妹子呢？”",
+      "targetPhrase": "不出",
+      "answer": "Bổ ngữ khả năng (可能补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ xu hướng (趋向补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「想不出」có dạng 动词+不+趋向词, biểu thị không có khả năng nghĩ ra →「不出」là bổ ngữ khả năng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "sentence": "父亲做的饭菜也不香了，涩涩地咽不下去。",
+      "targetPhrase": "不下去",
+      "answer": "Bổ ngữ khả năng (可能补语)",
+      "distractors": [
+        "Bổ ngữ xu hướng (趋向补语)",
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ trạng thái (状态补语)"
+      ],
+      "explanation": "「咽不下去」biểu thị không thể nuốt xuống nổi (dạng phủ định của bổ ngữ khả năng).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "sentence": "我忽然觉得委屈得不行，眼泪吧嗒吧嗒掉下来。",
+      "targetPhrase": "不行",
+      "answer": "Bổ ngữ trạng thái (状态补语)",
+      "distractors": [
+        "Bổ ngữ khả năng (可能补语)",
+        "Bổ ngữ kết quả (结果补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「不行」đứng sau「委屈得」, miêu tả mức độ tủi thân cực độ (委屈得不得了) → bổ ngữ trạng thái (mức độ).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "sentence": "我忽然觉得委屈得不行，眼泪吧嗒吧嗒掉下来。",
+      "targetPhrase": "下来",
+      "answer": "Bổ ngữ xu hướng (趋向补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Bổ ngữ khả năng (可能补语)"
+      ],
+      "explanation": "「下来」đứng sau động từ「掉」, chỉ hướng rơi từ trên xuống dưới → bổ ngữ xu hướng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 4,
+      "sentence": "我感到和父亲一下子遥远起来，原来父亲的力量也是有限的。",
+      "targetPhrase": "父亲的力量",
+      "answer": "Chủ ngữ (主语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Định ngữ (定语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "Trong vế「原来父亲的力量也是有限的」,「父亲的力量」là đối tượng được trần thuật → là chủ ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 6,
+      "sentence": "信投进邮筒后，我忽然生出一个荒诞的想法。",
+      "targetPhrase": "一个荒诞的想法",
+      "answer": "Tân ngữ (宾语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Bổ ngữ số lượng (数量补语)"
+      ],
+      "explanation": "「一个荒诞的想法」đứng sau động từ「生出」, là đối tượng mà động tác tác động/tạo ra → là tân ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 7,
+      "sentence": "人们日益深刻地感受到了改革给社会和家庭带来的影响。",
+      "targetPhrase": "日益深刻地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Chủ ngữ (主语)"
+      ],
+      "explanation": "「日益深刻地」bổ nghĩa cho động từ「感受到」ở phía sau → là trạng ngữ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 8,
+      "sentence": "老师给大家提示了一下考试的要点。",
+      "targetPhrase": "一下",
+      "answer": "Bổ ngữ số lượng (数量补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Tân ngữ (宾语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「一下」đứng sau động từ「提示了」, biểu thị số lần/thời lượng ngắn của động tác → bổ ngữ số lượng (động lượng bổ ngữ).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 11,
+      "sentence": "因为他常常不懂装懂，所以有时候大家免不了要嘲笑他几句。",
+      "targetPhrase": "几句",
+      "answer": "Bổ ngữ số lượng (数量补语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Định ngữ (定语)",
+        "Bổ ngữ kết quả (结果补语)"
+      ],
+      "explanation": "「几句」đứng sau「嘲笑他」, biểu thị số lượng lời nói của hành động chế giễu → bổ ngữ số lượng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 12,
+      "sentence": "这两位主持人一问一答，配合得非常好。",
+      "targetPhrase": "非常好",
+      "answer": "Bổ ngữ trạng thái (状态补语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Định ngữ (定语)",
+        "Bổ ngữ kết quả (结果补语)"
+      ],
+      "explanation": "「非常好」đứng sau「配合得」, đánh giá trạng thái/mức độ của hành động phối hợp → bổ ngữ trạng thái.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ]
+}

@@ -1,0 +1,976 @@
+{
+  "synonym_antonym": [
+    {
+      "page": 149,
+      "target": "完满",
+      "relation": "synonym",
+      "answer": "圆满",
+      "distractors": [
+        "残缺",
+        "简陋",
+        "草率"
+      ],
+      "explanation": "Từ vựng #27 (tr.149) định nghĩa「完满」là「没有缺欠；圆满」(viên mãn, trọn vẹn).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "target": "完满",
+      "relation": "synonym",
+      "answer": "完美",
+      "distractors": [
+        "微小",
+        "普通",
+        "破旧"
+      ],
+      "explanation": "Mục 词语辨析 (tr.153) xếp「完满——完美——完备」là nhóm từ gần nghĩa, đều có nghĩa đầy đủ, trọn vẹn.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "target": "完美",
+      "relation": "synonym",
+      "answer": "完备",
+      "distractors": [
+        "匮乏",
+        "稀少",
+        "浅薄"
+      ],
+      "explanation": "Mục 词语辨析 (tr.153) xếp「完满——完美——完备」là nhóm từ gần nghĩa đều mang nét nghĩa「完整、齐全」.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "target": "信赖",
+      "relation": "synonym",
+      "answer": "信任",
+      "distractors": [
+        "怀疑",
+        "嫌弃",
+        "排斥"
+      ],
+      "explanation": "Mục 词语辨析 (tr.153–154) xếp「信赖——信任——相信」là nhóm từ gần nghĩa, đều có nghĩa không nghi ngờ.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "target": "信赖",
+      "relation": "synonym",
+      "answer": "相信",
+      "distractors": [
+        "否认",
+        "轻视",
+        "挑剔"
+      ],
+      "explanation": "Mục 词语辨析 (tr.153–154) nêu「信赖」và「相信」đều là từ gần nghĩa chỉ sự tin tưởng, không nghi ngờ.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "target": "回想",
+      "relation": "synonym",
+      "answer": "回忆",
+      "distractors": [
+        "忘却",
+        "幻想",
+        "预测"
+      ],
+      "explanation": "Từ vựng #58 (tr.151) và mục 词语辨析 (tr.154–155) liệt kê cặp gần nghĩa「回想——回忆」(đều nghĩa là nhớ lại chuyện đã qua).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 149,
+      "target": "行当",
+      "relation": "synonym",
+      "answer": "行业",
+      "distractors": [
+        "岗位",
+        "踪迹",
+        "去处"
+      ],
+      "explanation": "Từ vựng #15 (tr.149) giải thích「行当」nghĩa là「行业」(ngành nghề).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 148,
+      "target": "犹",
+      "relation": "synonym",
+      "answer": "如同",
+      "distractors": [
+        "竟然",
+        "于是",
+        "毕竟"
+      ],
+      "explanation": "Từ vựng #8 (tr.148) và bài tập 七.2 (tr.160) giải thích「犹」là「如同」(như, giống như).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 149,
+      "target": "遂",
+      "relation": "synonym",
+      "answer": "于是",
+      "distractors": [
+        "因为",
+        "虽然",
+        "除非"
+      ],
+      "explanation": "Từ vựng #18 (tr.149) và bài tập 七.3 (tr.160) giải thích「遂」là「就；于是」(bèn, thế là).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 151,
+      "target": "心酸",
+      "relation": "synonym",
+      "answer": "伤心",
+      "distractors": [
+        "骄傲",
+        "安然",
+        "惊慌"
+      ],
+      "explanation": "Từ vựng #59 (tr.151) định nghĩa「心酸」là「心中悲痛；伤心」.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 152,
+      "target": "侧面",
+      "relation": "antonym",
+      "answer": "正面",
+      "distractors": [
+        "旁边",
+        "表面",
+        "里面"
+      ],
+      "explanation": "Từ vựng #70 (tr.152) ghi rõ「侧面」đối lập với「正面」(跟“正面”相对).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "target": "贫",
+      "relation": "antonym",
+      "answer": "富",
+      "distractors": [
+        "穷",
+        "丑",
+        "老"
+      ],
+      "explanation": "Bài đọc (tr.150) có thành ngữ「嫌贫爱富」, cho thấy「贫」(nghèo) trái nghĩa với「富」(giàu).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "target": "嫌",
+      "relation": "antonym",
+      "answer": "爱",
+      "distractors": [
+        "厌",
+        "恨",
+        "骂"
+      ],
+      "explanation": "「嫌」nghĩa là chê, chán ghét (tr.150), trái nghĩa với「爱」(yêu thích), như trong cụm「嫌贫爱富」ở bài đọc.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 159,
+      "target": "言过其实",
+      "relation": "antonym",
+      "answer": "实事求是",
+      "distractors": [
+        "夸夸其谈",
+        "无独有偶",
+        "无可奈何"
+      ],
+      "explanation": "「言过其实」là nói quá sự thật (tr.152), trái nghĩa với「实事求是」(thực sự cầu thị, đúng với thực tế).",
+      "source": "generated",
+      "needs_review": true
+    }
+  ],
+  "explain": [
+    {
+      "page": 153,
+      "prompt": "Phân biệt ý nghĩa và cách dùng của「完满」「完美」「完备」.",
+      "referenceAnswer": "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
+      "acceptedKeywords": [
+        "vien man",
+        "khong khuyet diem",
+        "day du",
+        "cong viec",
+        "hinh thuc",
+        "thiet bi",
+        "thu tuc",
+        "trung tinh"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "prompt": "Phân biệt ý nghĩa và cách dùng của「信赖」「信任」「相信」.",
+      "referenceAnswer": "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
+      "acceptedKeywords": [
+        "tin tuong",
+        "dua vao",
+        "giao pho",
+        "ban than",
+        "su vat",
+        "tan ngu",
+        "van viet",
+        "khau ngu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "prompt": "Phân biệt sự khác nhau giữa「回想」và「回忆」.",
+      "referenceAnswer": "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ.",
+      "acceptedKeywords": [
+        "qua khu",
+        "ngu nghia",
+        "co y thuc",
+        "danh tu",
+        "dong tu",
+        "nho lai"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "prompt": "Giải thích ý nghĩa và cách dùng của cấu trúc「只要X，（就）不愁Y」, so sánh với「只要……，就……」.",
+      "referenceAnswer": "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
+      "acceptedKeywords": [
+        "dieu kien",
+        "khong lo",
+        "phu dinh",
+        "lo ngai",
+        "只要",
+        "不愁"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "prompt": "Giải thích ý nghĩa và sắc thái biểu cảm của phó từ「一味」.",
+      "referenceAnswer": "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+      "acceptedKeywords": [
+        "pho tu",
+        "mot muc",
+        "co chap",
+        "khong thay doi",
+        "nghia xau",
+        "biem nghia"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "prompt": "Giải thích cách dùng của lượng từ「分」trong câu「虽然它有那么一分义气」.",
+      "referenceAnswer": "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+      "acceptedKeywords": [
+        "luong tu",
+        "muc do",
+        "phan tram",
+        "10%",
+        "so tu",
+        "几"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "prompt": "Giải thích ý nghĩa và cách dùng của phó từ「照例」.",
+      "referenceAnswer": "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
+      "acceptedKeywords": [
+        "pho tu",
+        "thong le",
+        "thuong le",
+        "thoi quen",
+        "cum dong tu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 157,
+      "prompt": "Giải thích cách dùng của「不予」và nêu một số cụm kết hợp thường gặp.",
+      "referenceAnswer": "「予」là động từ nghĩa là cho/trao, còn「不予」là dạng phủ định (không cho, không chấp nhận, không giải quyết), dùng trong văn viết trang trọng. Các kết hợp thường gặp: 不予解释 (không giải thích), 不予考虑 (không xem xét), 不予通报 (không thông báo), 不予理睬 (không đoái hoài), 不予答复 (không trả lời), 不予批准 (không phê duyệt).",
+      "acceptedKeywords": [
+        "phu dinh",
+        "khong cho",
+        "van viet",
+        "不予理睬",
+        "不予考虑",
+        "不予批准"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 157,
+      "prompt": "Giải thích cách dùng của「不得」đặt sau động từ hoặc tính từ.",
+      "referenceAnswer": "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+      "acceptedKeywords": [
+        "sau dong tu",
+        "tinh tu",
+        "khong the",
+        "khong duoc",
+        "khong thich hop",
+        "tan ngu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 152,
+      "prompt": "Giải thích ý nghĩa của thành ngữ/tục ngữ「这山望着那山高」.",
+      "referenceAnswer": "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác.",
+      "acceptedKeywords": [
+        "khong hai long",
+        "hoan canh",
+        "hien tai",
+        "nguong mo",
+        "nguoi khac",
+        "nui nay",
+        "nui no"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 152,
+      "prompt": "Giải thích ý nghĩa và điển cố của thành ngữ「克绍箕裘」.",
+      "referenceAnswer": "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
+      "acceptedKeywords": [
+        "ke thua",
+        "su nghiep",
+        "cha ong",
+        "礼记",
+        "tu de den kho"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 151,
+      "prompt": "Giải thích nghĩa gốc và nghĩa bóng của từ「反哺」.",
+      "referenceAnswer": "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+      "acceptedKeywords": [
+        "qua",
+        "kiem moi",
+        "mom tra",
+        "con cai",
+        "phung duong",
+        "bao hieu",
+        "cha me"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    }
+  ],
+  "error_find": [
+    {
+      "page": 154,
+      "template": "我{A}明天{B}一定能{C}终点，因为我{D}自己。",
+      "segments": [
+        "觉得",
+        "比赛",
+        "跑到",
+        "信任"
+      ],
+      "wrongIndex": 3,
+      "correction": "相信",
+      "acceptedCorrections": [
+        "相信"
+      ],
+      "explanation": "Theo mục 答疑解惑 (tr.154),「信赖」「信任」thường không dùng cho bản thân (自己), chỉ có「相信」mới dùng được cho cả người khác lẫn bản thân (相信自己).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "template": "我们都{A}他{B}能够{C}眼前的{D}。",
+      "segments": [
+        "信任",
+        "一定",
+        "克服",
+        "困难"
+      ],
+      "wrongIndex": 0,
+      "correction": "相信",
+      "acceptedCorrections": [
+        "相信"
+      ],
+      "explanation": "Theo mục 答疑解惑 (tr.154),「信赖」「信任」chỉ mang tân ngữ danh từ, còn「相信」mới mang được tân ngữ phi danh từ/mệnh đề như「他一定能够克服眼前的困难」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "template": "他{A}不{B}这些{C}的试验{D}。",
+      "segments": [
+        "居然",
+        "信任",
+        "最新",
+        "数字"
+      ],
+      "wrongIndex": 1,
+      "correction": "相信",
+      "acceptedCorrections": [
+        "相信",
+        "信赖"
+      ],
+      "explanation": "Theo mục 答疑解惑 (tr.154),「信赖」「相信」dùng được cho sự vật (như 试验数字), còn「信任」chỉ dùng cho người hoặc tổ chức, không dùng cho sự vật.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "template": "那次{A}的经历给姐姐{B}了{C}的{D}。",
+      "segments": [
+        "不幸",
+        "留下",
+        "痛苦",
+        "回想"
+      ],
+      "wrongIndex": 3,
+      "correction": "回忆",
+      "acceptedCorrections": [
+        "回忆"
+      ],
+      "explanation": "Theo mục 答疑解惑 (tr.155),「回想」chỉ là động từ, còn「回忆」có thể làm danh từ, chịu sự bổ nghĩa của「痛苦」và làm tân ngữ cho「留下」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "template": "老人{A}在松树下，{B}上了眼睛，{C}了{D}。",
+      "segments": [
+        "坐",
+        "闭",
+        "陷入",
+        "回想"
+      ],
+      "wrongIndex": 3,
+      "correction": "回忆",
+      "acceptedCorrections": [
+        "回忆"
+      ],
+      "explanation": "Theo mục 答疑解惑 (tr.155), chỉ「回忆」làm danh từ làm tân ngữ cho động từ「陷入」(陷入回忆), không dùng「回想」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "template": "由于{A}不够{B}，海关工作人员{C}他{D}。",
+      "segments": [
+        "手续",
+        "完美",
+        "不同意",
+        "入境"
+      ],
+      "wrongIndex": 1,
+      "correction": "完备",
+      "acceptedCorrections": [
+        "完备"
+      ],
+      "explanation": "Theo mục 答疑解惑 (tr.153), miêu tả sự đầy đủ của thủ tục, điều kiện, pháp luật dùng「完备」(手续完备), không dùng「完美」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "template": "小娜的妈妈是{A}个{B}主义者，小娜已经{C}被挑剔来挑剔去{D}。",
+      "segments": [
+        "一",
+        "完备",
+        "习惯",
+        "了"
+      ],
+      "wrongIndex": 1,
+      "correction": "完美",
+      "acceptedCorrections": [
+        "完美"
+      ],
+      "explanation": "Theo bài tập và mục 答疑解惑 (tr.153), cách nói cố định chỉ người cầu toàn là「完美主义者」, không dùng「完备」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "template": "只要{A}同意，我{B}跟他一起{C}参加{D}。",
+      "segments": [
+        "他",
+        "不愁",
+        "去",
+        "会议"
+      ],
+      "wrongIndex": 1,
+      "correction": "就",
+      "acceptedCorrections": [
+        "就",
+        "就会"
+      ],
+      "explanation": "Theo mục 语言点 1【链接】(tr.155), trong「只要X，不愁Y」, Y phải là việc đáng lo ngại và sau「不愁」thường có từ phủ định; câu này cần dùng「只要……，就……」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "template": "她{A}地{B}帮助同学，{C}受到了老师的{D}。",
+      "segments": [
+        "一味",
+        "热情",
+        "因此",
+        "表扬"
+      ],
+      "wrongIndex": 0,
+      "correction": "一直",
+      "acceptedCorrections": [
+        "一直",
+        "总是",
+        "经常"
+      ],
+      "explanation": "Theo mục 语言点 2 (tr.155),「一味」mang nghĩa cố chấp không thay đổi và thường dùng với sắc thái tiêu cực (biếm nghĩa), không hợp để khen hành động tốt.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 157,
+      "template": "专家们对{A}专著{B}了{C}的{D}。",
+      "segments": [
+        "这部",
+        "不予",
+        "高度",
+        "评价"
+      ],
+      "wrongIndex": 1,
+      "correction": "给予",
+      "acceptedCorrections": [
+        "给予"
+      ],
+      "explanation": "Theo mục 语言点 5 (tr.157),「不予」là dạng phủ định (không cho/không chấp nhận); khen ngợi đánh giá cao phải dùng động từ khẳng định「给予」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 157,
+      "template": "这么小的孩子{A}会唱这么多爱情歌曲，我们都{B}，真是{C}让人{D}。",
+      "segments": [
+        "居然",
+        "不得哭笑",
+        "太",
+        "惊讶了"
+      ],
+      "wrongIndex": 1,
+      "correction": "哭笑不得",
+      "acceptedCorrections": [
+        "哭笑不得"
+      ],
+      "explanation": "Theo mục 语言点 6 (tr.157),「不得」phải đặt sau động từ/tính từ (như「哭笑不得」), không đặt phía trước.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "template": "他{A}生平第一次出国，{B}显得{C}十分{D}。",
+      "segments": [
+        "照例",
+        "心里",
+        "觉得",
+        "紧张"
+      ],
+      "wrongIndex": 0,
+      "correction": "因为",
+      "acceptedCorrections": [
+        "因为",
+        "是"
+      ],
+      "explanation": "Theo mục 语言点 4 (tr.156),「照例」chỉ việc làm theo thông lệ/thói quen thường ngày, mâu thuẫn với sự việc lần đầu tiên trong đời (生平第一次).",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "sentence_order": [
+    {
+      "page": 148,
+      "fragments_in_order": [
+        "投身到",
+        "任何一个行当",
+        "只好",
+        "埋头苦干"
+      ],
+      "translationVi": "Dấn thân vào bất cứ ngành nghề nào cũng đành phải vùi đầu chăm chỉ làm việc.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 148,
+      "fragments_in_order": [
+        "每一行",
+        "都有它的",
+        "艰难困苦"
+      ],
+      "translationVi": "Mỗi ngành nghề đều có những gian nan khổ cực của nó.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 148,
+      "fragments_in_order": [
+        "其实",
+        "干一行",
+        "应该",
+        "爱一行才对"
+      ],
+      "translationVi": "Thực ra làm nghề nào thì nên yêu nghề đó mới đúng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "fragments_in_order": [
+        "一条瘦狗",
+        "寸步不离地",
+        "跟随着",
+        "他"
+      ],
+      "translationVi": "Một con chó gầy đi theo sát ông ấy không rời nửa bước.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "fragments_in_order": [
+        "在儿女的眼光里",
+        "母亲应该是",
+        "最美最可爱的",
+        "一个人"
+      ],
+      "translationVi": "Trong mắt con cái, mẹ phải là người đẹp nhất và đáng yêu nhất.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "fragments_in_order": [
+        "每个人大概都会",
+        "为了他的母亲",
+        "而感觉",
+        "骄傲"
+      ],
+      "translationVi": "Mỗi người có lẽ đều sẽ cảm thấy tự hào vì mẹ của mình.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 152,
+      "fragments_in_order": [
+        "久之才",
+        "从侧面",
+        "打听出来",
+        "那老妪乃主人之生母"
+      ],
+      "translationVi": "Lâu sau mới dò hỏi gián tiếp biết được bà lão đó chính là mẹ ruột của chủ nhà.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "fragments_in_order": [
+        "他对",
+        "面试官的提问",
+        "回答得",
+        "很完满"
+      ],
+      "translationVi": "Anh ấy trả lời câu hỏi của người phỏng vấn rất viên mãn.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "fragments_in_order": [
+        "本届奥运会的开幕式",
+        "在欢快的乐曲声中",
+        "完满地",
+        "结束了"
+      ],
+      "translationVi": "Lễ khai mạc Thế vận hội kỳ này đã kết thúc viên mãn trong tiếng nhạc vui tươi.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "fragments_in_order": [
+        "大海",
+        "唤起了",
+        "我",
+        "甜蜜的回忆"
+      ],
+      "translationVi": "Biển cả đã gợi lại trong tôi những kỷ niệm ngọt ngào.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "fragments_in_order": [
+        "只要",
+        "调动起大家的积极性",
+        "就不愁",
+        "完不成任务"
+      ],
+      "translationVi": "Chỉ cần khơi dậy được tính tích cực của mọi người thì không lo không hoàn thành nhiệm vụ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "fragments_in_order": [
+        "他批评了",
+        "那些",
+        "一味守旧的",
+        "人"
+      ],
+      "translationVi": "Ông ấy đã phê bình những người cứ một mực bảo thủ.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "fragments_in_order": [
+        "除夕晚上",
+        "北方人一般都",
+        "照例地",
+        "包饺子"
+      ],
+      "translationVi": "Đêm giao thừa, người miền Bắc thường theo thông lệ gói sủi cảo.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 157,
+      "fragments_in_order": [
+        "你们的要求",
+        "公司",
+        "根本",
+        "不予考虑"
+      ],
+      "translationVi": "Yêu cầu của các anh công ty hoàn toàn không xem xét.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "phrase_function": [
+    {
+      "page": 148,
+      "sentence": "每一行都有它的艰难困苦。",
+      "targetPhrase": "每一行",
+      "answer": "Chủ ngữ (主语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Trạng ngữ (状语)",
+        "Định ngữ (定语)"
+      ],
+      "explanation": "「每一行」đứng trước động từ「有」, là đối tượng được trần thuật nên làm Chủ ngữ (主语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 148,
+      "sentence": "至少一件工作之完满的完成便是无上乐趣。",
+      "targetPhrase": "无上",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Vị ngữ (谓语)",
+        "Bổ ngữ trạng thái (状态补语)"
+      ],
+      "explanation": "「无上」đứng trước bổ nghĩa cho danh từ「乐趣」, nên là Định ngữ (定语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "sentence": "一条瘦狗寸步不离地跟随着他。",
+      "targetPhrase": "寸步不离地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「寸步不离地」đứng trước động từ「跟随」, miêu tả cách thức của hành động, nên là Trạng ngữ (状语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "sentence": "他对面试官的提问回答得很完满。",
+      "targetPhrase": "很完满",
+      "answer": "Bổ ngữ trạng thái (状态补语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Định ngữ (定语)",
+        "Bổ ngữ kết quả (结果补语)"
+      ],
+      "explanation": "「很完满」đứng sau「回答得」, đánh giá mức độ/trạng thái của hành động trả lời, là Bổ ngữ trạng thái (状态补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "sentence": "本届奥运会的开幕式在欢快的乐曲声中完满地结束了。",
+      "targetPhrase": "在欢快的乐曲声中",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Chủ ngữ (主语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "Cụm giới từ「在欢快的乐曲声中」đứng trước động từ trung tâm「结束」, chỉ bối cảnh diễn ra hành động, làm Trạng ngữ (状语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "sentence": "明天的马拉松比赛我一定能跑到终点，我相信自己。",
+      "targetPhrase": "到",
+      "answer": "Bổ ngữ kết quả (结果补语)",
+      "distractors": [
+        "Bổ ngữ xu hướng (趋向补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「到」đứng ngay sau động từ「跑」biểu thị kết quả đạt tới đích (终点), là Bổ ngữ kết quả (结果补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "sentence": "大海唤起了我甜蜜的回忆。",
+      "targetPhrase": "甜蜜的回忆",
+      "answer": "Tân ngữ (宾语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「甜蜜的回忆」đứng sau động từ「唤起了」, là đối tượng chịu tác động của hành động, làm Tân ngữ (宾语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 155,
+      "sentence": "只要你下功夫，就不愁学不会。",
+      "targetPhrase": "不会",
+      "answer": "Bổ ngữ khả năng (可能补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「学不会」có cấu trúc động từ +「不」+ bổ ngữ kết quả, nên「不会」là Bổ ngữ khả năng (可能补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "sentence": "十一月下旬的一天，爷爷照例一早起了床，去练太极拳。",
+      "targetPhrase": "照例",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Vị ngữ (谓语)",
+        "Chủ ngữ (主语)"
+      ],
+      "explanation": "Phó từ「照例」bổ nghĩa cho cụm động từ phía sau, làm Trạng ngữ (状语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 157,
+      "sentence": "关于这个问题我们反映了多次，但有关部门不予理睬。",
+      "targetPhrase": "多次",
+      "answer": "Bổ ngữ số lượng (数量补语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Bổ ngữ kết quả (结果补语)",
+        "Định ngữ (定语)"
+      ],
+      "explanation": "「多次」đứng sau động từ「反映了」chỉ số lần thực hiện hành động, là Bổ ngữ số lượng (数量补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 150,
+      "sentence": "照例有两位衣服破敝的老妇捧茶出来。",
+      "targetPhrase": "出来",
+      "answer": "Bổ ngữ xu hướng (趋向补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「出来」đứng sau「捧茶」biểu thị phương hướng di chuyển từ trong ra ngoài, là Bổ ngữ xu hướng (趋向补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 156,
+      "sentence": "他批评了那些一味守旧的人。",
+      "targetPhrase": "一味守旧的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Vị ngữ (谓语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「一味守旧的」đứng trước và bổ nghĩa cho danh từ trung tâm「人」, làm Định ngữ (定语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 153,
+      "sentence": "我们大学图书馆收藏的报刊资料相当完备。",
+      "targetPhrase": "相当完备",
+      "answer": "Vị ngữ (谓语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "Cụm tính từ「相当完备」miêu tả tính chất của chủ ngữ「我们大学图书馆收藏的报刊资料」, làm Vị ngữ (谓语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 154,
+      "sentence": "我们都相信你能克服困难。",
+      "targetPhrase": "你能克服困难",
+      "answer": "Tân ngữ (宾语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "Cụm chủ-vị「你能克服困难」đứng sau động từ「相信」, làm Tân ngữ (宾语) của câu.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ]
+}

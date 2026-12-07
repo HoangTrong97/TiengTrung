@@ -1,0 +1,1068 @@
+{
+  "synonym_antonym": [
+    {
+      "page": 106,
+      "target": "古怪",
+      "relation": "synonym",
+      "answer": "奇怪",
+      "distractors": [
+        "平常",
+        "普通",
+        "温柔"
+      ],
+      "explanation": "Sách liệt kê cặp gần nghĩa 古怪——奇怪 (tr.106, tr.112): đều mang nghĩa khác thường, khiến người ta thấy lạ.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 107,
+      "target": "束缚",
+      "relation": "synonym",
+      "answer": "约束",
+      "distractors": [
+        "释放",
+        "鼓励",
+        "启发"
+      ],
+      "explanation": "Sách liệt kê cặp gần nghĩa 束缚——约束 (tr.107, tr.113): đều có nghĩa hạn chế, kiểm soát.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 109,
+      "target": "踌躇",
+      "relation": "synonym",
+      "answer": "犹豫",
+      "distractors": [
+        "果断",
+        "迅速",
+        "慷慨"
+      ],
+      "explanation": "Sách liệt kê cặp gần nghĩa 踌躇——犹豫 (tr.109, tr.114): đều có nghĩa do dự, chưa quyết định được.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 109,
+      "target": "懊悔",
+      "relation": "synonym",
+      "answer": "懊恼",
+      "distractors": [
+        "欣慰",
+        "佩服",
+        "羡慕"
+      ],
+      "explanation": "Sách liệt kê cặp gần nghĩa 懊悔——懊恼 (tr.109, tr.115): đều diễn tả tâm trạng hối tiếc, buồn bực vì việc đã xảy ra.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "target": "视为",
+      "relation": "synonym",
+      "answer": "看成",
+      "distractors": [
+        "忽略",
+        "拒绝",
+        "代替"
+      ],
+      "explanation": "Theo mục Từ vựng (tr.106) và Ngôn ngữ điểm (tr.115), 视为 có nghĩa là 看成 / 看做 (coi là, xem như).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 116,
+      "target": "以免",
+      "relation": "synonym",
+      "answer": "免得",
+      "distractors": [
+        "既然",
+        "虽然",
+        "况且"
+      ],
+      "explanation": "Theo mục 【链接】 (tr.116), 以免 và 免得 đều là liên từ đứng đầu vế sau, chỉ mục đích tránh dẫn tới kết quả không mong muốn.",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "target": "均衡",
+      "relation": "synonym",
+      "answer": "平衡",
+      "distractors": [
+        "倾斜",
+        "混乱",
+        "狭窄"
+      ],
+      "explanation": "Trong bảng từ vựng (tr.110), 均衡 được giải thích trực tiếp là 平衡 (cân bằng).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 107,
+      "target": "厨子",
+      "relation": "synonym",
+      "answer": "厨师",
+      "distractors": [
+        "裁缝",
+        "画家",
+        "律师"
+      ],
+      "explanation": "Trong bảng từ vựng (tr.107), 厨子 được giải thích là 厨师 (đầu bếp).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "target": "衣裳",
+      "relation": "synonym",
+      "answer": "衣服",
+      "distractors": [
+        "家具",
+        "乐器",
+        "工具"
+      ],
+      "explanation": "Trong bảng từ vựng (tr.110), 衣裳 có nghĩa là 衣服 (quần áo).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "target": "狂想",
+      "relation": "synonym",
+      "answer": "幻想",
+      "distractors": [
+        "事实",
+        "记忆",
+        "规律"
+      ],
+      "explanation": "Trong bảng từ vựng (tr.106), 狂想 được giải thích là 幻想 (ảo tưởng, mộng tưởng).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 109,
+      "target": "俗气",
+      "relation": "synonym",
+      "answer": "庸俗",
+      "distractors": [
+        "高雅",
+        "宏大",
+        "幽默"
+      ],
+      "explanation": "Trong bảng từ vựng (tr.109), 俗气 được giải thích là 粗俗；庸俗 (thô tục, dung tục).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "target": "肥皂粉",
+      "relation": "synonym",
+      "answer": "洗衣粉",
+      "distractors": [
+        "毛线",
+        "霓虹灯",
+        "练习簿"
+      ],
+      "explanation": "Trong bảng từ vựng (tr.110), 肥皂粉 được giải thích là 洗衣粉 (bột giặt).",
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 119,
+      "target": "悲剧",
+      "relation": "antonym",
+      "answer": "喜剧",
+      "distractors": [
+        "童话",
+        "小说",
+        "诗歌"
+      ],
+      "explanation": "悲剧 (bi kịch) trái nghĩa trực tiếp với 喜剧 (hài kịch).",
+      "source": "generated",
+      "needs_review": true
+    },
+    {
+      "page": 119,
+      "target": "少量",
+      "relation": "antonym",
+      "answer": "大量",
+      "distractors": [
+        "微弱",
+        "稀少",
+        "短暂"
+      ],
+      "explanation": "少量 (số lượng ít) trái nghĩa trực tiếp với 大量 (số lượng lớn, nhiều).",
+      "source": "generated",
+      "needs_review": true
+    },
+    {
+      "page": 119,
+      "target": "自信",
+      "relation": "antonym",
+      "answer": "自卑",
+      "distractors": [
+        "认真",
+        "固执",
+        "坦率"
+      ],
+      "explanation": "自信 (tự tin) trái nghĩa với 自卑 (tự ti).",
+      "source": "generated",
+      "needs_review": true
+    },
+    {
+      "page": 119,
+      "target": "愚笨",
+      "relation": "antonym",
+      "answer": "聪明",
+      "distractors": [
+        "迟钝",
+        "茫然",
+        "散漫"
+      ],
+      "explanation": "愚笨 (ngu ngốc, chậm chạp) trái nghĩa với 聪明 (thông minh).",
+      "source": "generated",
+      "needs_review": true
+    },
+    {
+      "page": 119,
+      "target": "敏感",
+      "relation": "antonym",
+      "answer": "迟钝",
+      "distractors": [
+        "敏锐",
+        "活泼",
+        "坚强"
+      ],
+      "explanation": "敏感 (nhạy cảm, phản ứng nhanh) trái nghĩa với 迟钝 (chậm chạp, đờ đẫn).",
+      "source": "generated",
+      "needs_review": true
+    },
+    {
+      "page": 109,
+      "target": "穷困",
+      "relation": "antonym",
+      "answer": "富裕",
+      "distractors": [
+        "贫穷",
+        "艰难",
+        "简朴"
+      ],
+      "explanation": "穷困 (nghèo khổ, túng quẫn) trái nghĩa với 富裕 (giàu có, sung túc).",
+      "source": "generated",
+      "needs_review": true
+    }
+  ],
+  "explain": [
+    {
+      "page": 112,
+      "prompt": "Phân biệt ý nghĩa và cách dùng của cặp từ「古怪」và「奇怪」",
+      "referenceAnswer": "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
+      "acceptedKeywords": [
+        "khac thuong",
+        "tinh chat",
+        "cam nhan",
+        "che bai",
+        "trung tinh"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 113,
+      "prompt": "Phân biệt ý nghĩa và cách dùng của cặp động từ「束缚」và「约束」",
+      "referenceAnswer": "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+      "acceptedKeywords": [
+        "han che",
+        "troi buoc",
+        "tieu cuc",
+        "trung tinh",
+        "abab"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 114,
+      "prompt": "Phân biệt ý nghĩa, cách dùng và ngữ thể của「踌躇」và「犹豫」",
+      "referenceAnswer": "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
+      "acceptedKeywords": [
+        "do du",
+        "dac y",
+        "van viet",
+        "aabb"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "prompt": "Phân biệt cặp từ「懊悔」và「懊恼」",
+      "referenceAnswer": "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
+      "acceptedKeywords": [
+        "hoi han",
+        "phien muon",
+        "dong tu",
+        "tinh tu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "prompt": "Giải thích ý nghĩa và cách dùng của cấu trúc「被视为」",
+      "referenceAnswer": "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+      "acceptedKeywords": [
+        "coi la",
+        "tan ngu",
+        "tach",
+        "把"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 116,
+      "prompt": "Giải thích cách dùng của từ「式」trong bài (như「美国式的宣传」)",
+      "referenceAnswer": "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+      "acceptedKeywords": [
+        "kieu",
+        "danh tu",
+        "tinh tu",
+        "khong them",
+        "的"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 116,
+      "prompt": "Giải thích cách dùng của động từ「免」và liên từ liên quan「以免 / 免得」",
+      "referenceAnswer": "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
+      "acceptedKeywords": [
+        "mien",
+        "don am tiet",
+        "lien tu",
+        "ket qua"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 117,
+      "prompt": "Giải thích cách dùng của động từ「予」và từ liên quan「予以」",
+      "referenceAnswer": "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠).",
+      "acceptedKeywords": [
+        "cho",
+        "van viet",
+        "song am tiet",
+        "予以"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 111,
+      "prompt": "Giải thích khái niệm「满清遗老」trong phần chú thích của bài",
+      "referenceAnswer": "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+      "acceptedKeywords": [
+        "nha thanh",
+        "nguoi gia",
+        "trung thanh",
+        "trieu dai cu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 111,
+      "prompt": "Giải thích ý nghĩa và nguồn gốc của từ「乌托邦」theo chú thích trong bài",
+      "referenceAnswer": "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+      "acceptedKeywords": [
+        "utopia",
+        "xa hoi",
+        "ly tuong",
+        "khong tuong"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 112,
+      "prompt": "Giải thích ý nghĩa văn hóa của cụm từ「七月巧云」trong chú thích",
+      "referenceAnswer": "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
+      "acceptedKeywords": [
+        "that tich",
+        "nguu lang",
+        "chuc nu",
+        "kheo leo"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 109,
+      "prompt": "Giải thích nghĩa bóng của từ「堆砌」trong câu「因此常犯堆砌的毛病」",
+      "referenceAnswer": "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên.",
+      "acceptedKeywords": [
+        "viet van",
+        "tu ngu",
+        "hoa my",
+        "vo ich"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "prompt": "Giải thích thành ngữ「一无所有」và ý nghĩa của nó trong câu mở đầu bài khóa",
+      "referenceAnswer": "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+      "acceptedKeywords": [
+        "khong co gi",
+        "ngheo",
+        "giac mong",
+        "thien tai"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    },
+    {
+      "page": 120,
+      "prompt": "Giải thích nghĩa của cụm「咬啮性的小烦恼」trong câu cuối bài khóa",
+      "referenceAnswer": "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
+      "acceptedKeywords": [
+        "gam",
+        "can",
+        "phien muon",
+        "kho chiu"
+      ],
+      "source": "pdf",
+      "needs_review": false
+    }
+  ],
+  "error_find": [
+    {
+      "page": 116,
+      "template": "加上{A}{B}的宣传，{C}我会被誉为{D}。",
+      "segments": [
+        "一点",
+        "美国的式",
+        "也许",
+        "神童"
+      ],
+      "wrongIndex": 1,
+      "correction": "美国式",
+      "acceptedCorrections": [
+        "美国式"
+      ],
+      "explanation": "Theo Ngôn ngữ điểm tr.116, 「式」kết hợp trực tiếp với danh từ/tính từ, giữa không thêm「的」→ phải sửa「美国的式」thành「美国式」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 113,
+      "template": "叔叔家里{A}{B}带回来的{C}的{D}。",
+      "segments": [
+        "尽是些",
+        "从世界各地",
+        "稀奇奇怪",
+        "玩意儿"
+      ],
+      "wrongIndex": 2,
+      "correction": "稀奇古怪",
+      "acceptedCorrections": [
+        "稀奇古怪"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.113, 「古怪」kết hợp thành cụm cố định「稀奇古怪」, còn「奇怪」không có cách kết hợp này.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 113,
+      "template": "这座建筑物的墙是{A}的，屋顶是{B}的，看上去{C}，{D}。",
+      "segments": [
+        "欧洲风格",
+        "中国风格",
+        "古里奇怪",
+        "很特别"
+      ],
+      "wrongIndex": 2,
+      "correction": "古里古怪",
+      "acceptedCorrections": [
+        "古里古怪"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.113, chỉ có cách nói「古里古怪」, không dùng「古里奇怪」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 114,
+      "template": "你最近过得太懒散了，得赶快{A}自己，给自己{B}压力，{C}对今后的生活{D}有好处。",
+      "segments": [
+        "束缚束缚",
+        "加一点",
+        "这样",
+        "大"
+      ],
+      "wrongIndex": 0,
+      "correction": "约束约束",
+      "acceptedCorrections": [
+        "约束约束",
+        "约束"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.114, 「约束」có thể láy dạng ABAB (约束约束), còn「束缚」không thể láy và cũng không dùng để tự rèn giũa bản thân.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 113,
+      "template": "警察冲进屋子里，发现受害人的{A}都被{B}住了，全身都{C}，情况{D}。",
+      "segments": [
+        "手脚",
+        "约束",
+        "动弹不得",
+        "很危急"
+      ],
+      "wrongIndex": 1,
+      "correction": "束缚",
+      "acceptedCorrections": [
+        "束缚",
+        "捆绑"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.113, 「束缚」có nghĩa trói buộc vật lý (捆绑), còn「约束」không có nghĩa này.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 114,
+      "template": "他大学一毕业就{A}了理想的工作，又有了漂亮的女朋友，所以一副{B}的{C}，让人{D}。",
+      "segments": [
+        "找到",
+        "犹豫满志",
+        "样子",
+        "羡慕"
+      ],
+      "wrongIndex": 1,
+      "correction": "踌躇满志",
+      "acceptedCorrections": [
+        "踌躇满志"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.114, chỉ「踌躇」mới có nghĩa đắc ý (thành ngữ「踌躇满志」), 「犹豫」không có nghĩa này.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 114,
+      "template": "大家让他{A}，而他却{B}的，好像有什么{C}，一直{D}。",
+      "segments": [
+        "快说",
+        "踌踌躇躇",
+        "难言之隐",
+        "不肯开口"
+      ],
+      "wrongIndex": 1,
+      "correction": "犹犹豫豫",
+      "acceptedCorrections": [
+        "犹犹豫豫"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.114, 「犹豫」có thể láy dạng AABB (犹犹豫豫), còn「踌躇」không thể láy.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "template": "她一时冲动，说了一些{A}朋友的话，事后想想，心里{B}，真是{C}不该{D}。",
+      "segments": [
+        "冒犯",
+        "懊懊悔悔",
+        "自恨",
+        "那样说"
+      ],
+      "wrongIndex": 1,
+      "correction": "十分懊悔",
+      "acceptedCorrections": [
+        "十分懊悔",
+        "很懊悔",
+        "非常懊悔",
+        "懊悔"
+      ],
+      "explanation": "Theo mục 词语辨析 tr.115, cả「懊悔」và「懊恼」đều KHÔNG thể láy lại (không nói「懊懊悔悔」), mà dùng phó từ chỉ mức độ như「十分懊悔」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "template": "中国人一直{A}婚姻{B}人生中{C}重要的{D}。",
+      "segments": [
+        "被",
+        "视为",
+        "最",
+        "事情"
+      ],
+      "wrongIndex": 0,
+      "correction": "把",
+      "acceptedCorrections": [
+        "把"
+      ],
+      "explanation": "Theo Ngôn ngữ điểm tr.115, ở đây chủ ngữ「中国人」là chủ thể thực hiện hành động coi trọng, phải dùng cấu trúc chủ động「把……视为……」thay vì「被」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 116,
+      "template": "应该把汽车{A}在规定的地方，{B}影响{C}的正常{D}。",
+      "segments": [
+        "停放",
+        "免",
+        "道路",
+        "交通"
+      ],
+      "wrongIndex": 1,
+      "correction": "以免",
+      "acceptedCorrections": [
+        "以免",
+        "免得"
+      ],
+      "explanation": "Theo mục 【链接】 tr.116, để nối vế sau chỉ mục đích tránh kết quả xấu phải dùng liên từ「以免」hoặc「免得」, không dùng động từ đơn「免」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 117,
+      "template": "对身体有残疾的人士，我们{A}应该{B}照顾，不能{C}轻视{D}。",
+      "segments": [
+        "都",
+        "予",
+        "随意",
+        "他们"
+      ],
+      "wrongIndex": 1,
+      "correction": "予以",
+      "acceptedCorrections": [
+        "予以",
+        "给予"
+      ],
+      "explanation": "Theo Ngôn ngữ điểm tr.117, trong văn viết hiện đại trước động từ song âm tiết「照顾」phải dùng「予以」(hoặc「给予」), không dùng đơn độc chữ「予」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 120,
+      "template": "这{A}老照片上的人{B}我的{C}，照片保存得{D}。",
+      "segments": [
+        "篇",
+        "就是",
+        "爷爷奶奶",
+        "很好"
+      ],
+      "wrongIndex": 0,
+      "correction": "帧",
+      "acceptedCorrections": [
+        "帧",
+        "张",
+        "幅"
+      ],
+      "explanation": "Theo bảng từ vựng tr.109 và bài tập tr.120, lượng từ cho tranh/ảnh là「帧」(hoặc「张/幅」), còn「篇」dùng cho bài văn.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 120,
+      "template": "他向我们{A}了一个{B}，大家都{C}地各自{D}了。",
+      "segments": [
+        "使",
+        "脸色",
+        "心领神会",
+        "走开"
+      ],
+      "wrongIndex": 1,
+      "correction": "眼色",
+      "acceptedCorrections": [
+        "眼色"
+      ],
+      "explanation": "Theo bài tập tr.120 và từ vựng tr.110, 「使眼色」nghĩa là nháy mắt/đưa mắt ra hiệu, không dùng「使脸色」.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 120,
+      "template": "在那次战争中，全村人都{A}进了深山里，过起了{B}的{C}生活，外界毫不知{D}。",
+      "segments": [
+        "逃",
+        "与世间隔",
+        "平静",
+        "情"
+      ],
+      "wrongIndex": 1,
+      "correction": "与世隔绝",
+      "acceptedCorrections": [
+        "与世隔绝"
+      ],
+      "explanation": "Theo từ vựng tr.107 và bài tập tr.120, thành ngữ cố định là「与世隔绝」(cách biệt với thế giới bên ngoài), không dùng「与世间隔」.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "sentence_order": [
+    {
+      "page": 106,
+      "fragments_in_order": [
+        "我是一个古怪的女孩",
+        "从小被视为天才",
+        "除了发展我的天才外",
+        "别无生存的目标"
+      ],
+      "translationVi": "Tôi là một cô bé kỳ quặc, từ nhỏ đã được coi là thiên tài, ngoài việc phát triển tài năng của mình ra không có mục tiêu sống nào khác.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "fragments_in_order": [
+        "加上一点",
+        "美国式的宣传",
+        "也许我会",
+        "被誉为神童"
+      ],
+      "translationVi": "Thêm một chút quảng bá kiểu Mỹ, có lẽ tôi sẽ được ca ngợi là thần đồng.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "fragments_in_order": [
+        "遇到笔画复杂的字",
+        "我常常跑去问厨子",
+        "怎样写"
+      ],
+      "translationVi": "Gặp chữ có nhiều nét phức tạp, tôi thường chạy đi hỏi người đầu bếp cách viết.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "fragments_in_order": [
+        "我仅有的课外读物",
+        "是《西游记》与少量的童话",
+        "但我的思想",
+        "并不为它们所束缚"
+      ],
+      "translationVi": "Sách đọc thêm ít ỏi của tôi chỉ là Tây Du Ký và một ít truyện cổ tích, nhưng tư tưởng của tôi không hề bị chúng trói buộc.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "fragments_in_order": [
+        "我特地将半打练习簿",
+        "缝在一起",
+        "预期一本洋洋大作",
+        "然而不久我就对这伟大的题材失去了兴趣"
+      ],
+      "translationVi": "Tôi cố ý khâu nửa tá vở bài tập lại với nhau, kỳ vọng một tác phẩm đồ sộ, thế nhưng chẳng bao lâu tôi đã mất hứng thú với đề tài vĩ đại ấy.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "fragments_in_order": [
+        "看了一部描写穷困的画家的影片后",
+        "我哭了一场",
+        "决定做一个钢琴家",
+        "在富丽堂皇的音乐厅里演奏"
+      ],
+      "translationVi": "Sau khi xem một bộ phim kể về người họa sĩ nghèo khổ, tôi khóc một trận và quyết định trở thành nghệ sĩ piano, biểu diễn trong phòng hòa nhạc lộng lẫy.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "fragments_in_order": [
+        "当我弹奏钢琴时",
+        "我想象",
+        "那八个音符",
+        "有不同的个性"
+      ],
+      "translationVi": "Khi tôi chơi đàn piano, tôi tưởng tượng tám nốt nhạc đó có những cá tính khác nhau.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "fragments_in_order": [
+        "经过艰苦的努力",
+        "我才学会",
+        "补袜子"
+      ],
+      "translationVi": "Trải qua nỗ lực gian khổ, tôi mới học được cách vá tất.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "fragments_in_order": [
+        "在待人接物的常识方面",
+        "我显露",
+        "惊人的愚笨"
+      ],
+      "translationVi": "Về kiến thức thường thức trong đối nhân xử thế, tôi bộc lộ sự ngu ngốc đến kinh ngạc.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "fragments_in_order": [
+        "在没有人与人交接的场合",
+        "我充满了",
+        "生命的欢悦"
+      ],
+      "translationVi": "Trong những hoàn cảnh không phải giao tiếp giữa người với người, tôi tràn ngập niềm hân hoan của sự sống.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "fragments_in_order": [
+        "在中国的小学",
+        "语文和数学",
+        "被视为",
+        "最重要的课程"
+      ],
+      "translationVi": "Ở trường tiểu học Trung Quốc, Ngữ văn và Toán học được coi là những môn học quan trọng nhất.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 116,
+      "fragments_in_order": [
+        "每逢“五一”、“十一”这样的重大节日",
+        "北京各大公园",
+        "都可以",
+        "免票进入"
+      ],
+      "translationVi": "Mỗi dịp lễ lớn như 1/5 hay 1/10, các công viên lớn ở Bắc Kinh đều có thể vào cửa miễn phí.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 117,
+      "fragments_in_order": [
+        "应该把汽车停放在规定的地方",
+        "以免",
+        "影响交通"
+      ],
+      "translationVi": "Nên đỗ xe ô tô ở nơi quy định để tránh làm ảnh hưởng giao thông.",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 117,
+      "fragments_in_order": [
+        "由于他出色的工作表现",
+        "公司授予他",
+        "“优秀员工”的称号"
+      ],
+      "translationVi": "Do thành tích công việc xuất sắc của anh ấy, công ty đã trao tặng anh danh hiệu 'Nhân viên ưu tú'.",
+      "source": "generated",
+      "needs_review": false
+    }
+  ],
+  "phrase_function": [
+    {
+      "page": 106,
+      "sentence": "我是一个古怪的女孩，从小被视为天才。",
+      "targetPhrase": "古怪的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Vị ngữ (谓语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「古怪的」đứng trước danh từ「女孩」để bổ nghĩa cho danh từ đó → Định ngữ (定语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "sentence": "我是一个古怪的女孩，从小被视为天才。",
+      "targetPhrase": "从小",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Chủ ngữ (主语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「从小」biểu thị thời gian, đứng trước động từ「被视为」để bổ nghĩa cho hành động → Trạng ngữ (状语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "sentence": "我是一个古怪的女孩，从小被视为天才。",
+      "targetPhrase": "天才",
+      "answer": "Tân ngữ (宾语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「天才」đứng sau động từ「被视为」làm đối tượng của động từ → Tân ngữ (宾语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "sentence": "眼看着他的泪珠滚下来。",
+      "targetPhrase": "下来",
+      "answer": "Bổ ngữ xu hướng (趋向补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「下来」đứng sau động từ「滚」chỉ phương hướng chuyển động đi xuống → Bổ ngữ xu hướng (趋向补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 106,
+      "sentence": "可是我因为西湖诗意的背景，终于固执地保存了这一点。",
+      "targetPhrase": "固执地",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Định ngữ (定语)",
+        "Bổ ngữ trạng thái (状态补语)",
+        "Vị ngữ (谓语)"
+      ],
+      "explanation": "「固执地」đứng trước động từ「保存」miêu tả thái độ thực hiện hành động → Trạng ngữ (状语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "sentence": "看了一部描写穷困的画家的影片后，我哭了一场。",
+      "targetPhrase": "一场",
+      "answer": "Bổ ngữ số lượng (数量补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Tân ngữ (宾语)",
+        "Định ngữ (定语)"
+      ],
+      "explanation": "「一场」đứng sau động từ「哭了」biểu thị số lần/lượng của động tác → Bổ ngữ số lượng (数量补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "sentence": "我的自信心日益坚强。",
+      "targetPhrase": "我的自信心",
+      "answer": "Chủ ngữ (主语)",
+      "distractors": [
+        "Tân ngữ (宾语)",
+        "Vị ngữ (谓语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「我的自信心」là đối tượng được trần thuật ở đầu câu → Chủ ngữ (主语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 108,
+      "sentence": "经过艰苦的努力我才学会补袜子。",
+      "targetPhrase": "会",
+      "answer": "Bổ ngữ kết quả (结果补语)",
+      "distractors": [
+        "Bổ ngữ khả năng (可能补语)",
+        "Bổ ngữ xu hướng (趋向补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「会」đứng ngay sau động từ「学」biểu thị kết quả của việc học (học đến mức biết làm) → Bổ ngữ kết quả (结果补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "sentence": "在待人接物的常识方面，我显露惊人的愚笨。",
+      "targetPhrase": "在待人接物的常识方面",
+      "answer": "Trạng ngữ (状语)",
+      "distractors": [
+        "Chủ ngữ (主语)",
+        "Định ngữ (定语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "Cụm giới từ「在……方面」đứng đầu câu giới hạn phạm vi cho vị ngữ phía sau → Trạng ngữ (状语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 110,
+      "sentence": "在没有人与人交接的场合，我充满了生命的欢悦。",
+      "targetPhrase": "生命的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Chủ ngữ (主语)",
+        "Tân ngữ (宾语)"
+      ],
+      "explanation": "「生命的」đứng trước danh từ trung tâm「欢悦」để hạn định ý nghĩa → Định ngữ (定语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 113,
+      "sentence": "警察冲进屋子里，发现受害人的手脚都被束缚住了。",
+      "targetPhrase": "住",
+      "answer": "Bổ ngữ kết quả (结果补语)",
+      "distractors": [
+        "Bổ ngữ xu hướng (趋向补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Bổ ngữ số lượng (数量补语)"
+      ],
+      "explanation": "「住」đứng sau động từ「束缚」chỉ kết quả trói chặt không nhúc nhích được → Bổ ngữ kết quả (结果补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 114,
+      "sentence": "你最近过得太懒散了，得赶快约束约束自己。",
+      "targetPhrase": "太懒散了",
+      "answer": "Bổ ngữ trạng thái (状态补语)",
+      "distractors": [
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ khả năng (可能补语)",
+        "Trạng ngữ (状语)"
+      ],
+      "explanation": "「太懒散了」đứng sau「过得」miêu tả trạng thái, mức độ của việc sống/trải qua → Bổ ngữ trạng thái (状态补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 114,
+      "sentence": "从他那踌躇的表情可以看得出来，他还没有想好。",
+      "targetPhrase": "得出来",
+      "answer": "Bổ ngữ khả năng (可能补语)",
+      "distractors": [
+        "Bổ ngữ trạng thái (状态补语)",
+        "Bổ ngữ kết quả (结果补语)",
+        "Bổ ngữ số lượng (数量补语)"
+      ],
+      "explanation": "「看得出来」có dạng V + 得 + 出来 biểu thị khả năng nhìn ra được → 「得出来」là Bổ ngữ khả năng (可能补语).",
+      "source": "generated",
+      "needs_review": false
+    },
+    {
+      "page": 115,
+      "sentence": "在中国的小学，语文和数学被视为最重要的课程。",
+      "targetPhrase": "最重要的",
+      "answer": "Định ngữ (定语)",
+      "distractors": [
+        "Trạng ngữ (状语)",
+        "Vị ngữ (谓语)",
+        "Bổ ngữ trạng thái (状态补语)"
+      ],
+      "explanation": "「最重要的」đứng trước danh từ「课程」bổ nghĩa cho danh từ đó → Định ngữ (定语).",
+      "source": "generated",
+      "needs_review": false
+    }
+  ]
+}

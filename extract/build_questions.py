@@ -1,0 +1,427 @@
+"""Gộp dữ liệu trích xuất (data/raw/lesson_*.json) và seed (extract/content/lesson_*_seeds.json)
+để sinh bộ câu hỏi hoàn chỉnh:
+  - data/questions.json
+  - data/questions.js  (window.LESSON_META, window.QUESTIONS)
+Chạy: py extract/build_questions.py
+"""
+import glob
+import itertools
+import json
+import os
+import random
+import re
+import sys
+import unicodedata
+
+import jieba
+from pypinyin import Style, pinyin as get_pinyin
+
+jieba.setLogLevel(60)  # tắt log khởi tạo jieba
+
+sys.stdout.reconfigure(encoding="utf-8")
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW_DIR = os.path.join(ROOT, "data", "raw")
+SEED_DIR = os.path.join(ROOT, "extract", "content")
+OUT_JSON = os.path.join(ROOT, "data", "questions.json")
+OUT_JS = os.path.join(ROOT, "data", "questions.js")
+
+LETTERS = ["A", "B", "C", "D", "E"]
+
+
+def nfc(obj):
+    if isinstance(obj, str):
+        return unicodedata.normalize("NFC", obj).strip()
+    if isinstance(obj, list):
+        return [nfc(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: nfc(v) for k, v in obj.items()}
+    return obj
+
+
+def strip_vi(s: str) -> str:
+    s = unicodedata.normalize("NFD", str(s or ""))
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    return s.replace("đ", "d").replace("Đ", "D")
+
+
+def norm_kw(s: str) -> str:
+    s = strip_vi(s).lower()
+    s = re.sub(r"[^\w\s\u3400-\u9fff]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def meaning_tokens(s: str) -> set:
+    t = norm_kw(s)
+    stop = {"su", "viec", "cai", "nguoi", "mot", "cac", "cua", "co", "la", "va", "hay", "hoac", "bi", "duoc", "rat", "lam", "ra", "vao", "len", "xuong"}
+    return {w for w in t.split() if len(w) > 1 and w not in stop}
+
+
+def to_pinyin(text: str) -> str:
+    parts = get_pinyin(text, style=Style.TONE, heteronym=False, errors="default")
+    out = []
+    for p in parts:
+        tok = p[0]
+        if tok in "，。！？、；：""''（）《》—…,.!?;:()":
+            if out:
+                out[-1] = out[-1] + tok
+            else:
+                out.append(tok)
+        else:
+            out.append(tok)
+    return unicodedata.normalize("NFC", " ".join(out))
+
+
+def load_lessons():
+    files = sorted(
+        glob.glob(os.path.join(RAW_DIR, "lesson_*.json")),
+        key=lambda p: int(re.search(r"lesson_(\d+)\.json$", p).group(1)),
+    )
+    lessons = []
+    for fp in files:
+        with open(fp, "r", encoding="utf-8") as fh:
+            lessons.append(nfc(json.load(fh)))
+    return lessons
+
+
+def pick_vocab_distractors(item, all_vocab, rng):
+    """Chọn 3 đáp án nhiễu tiếng Việt: ưu tiên cùng loại từ, cùng bài/bài lân cận,
+    độ dài tương đương, không trùng nghĩa với đáp án đúng hoặc từ gần nghĩa."""
+    ans = item["meaning_vi"]
+    ans_norm = norm_kw(ans)
+    ans_toks = meaning_tokens(ans)
+    ans_len = len(ans)
+    rel = item.get("related") or ""
+
+    candidates = []
+    for other in all_vocab:
+        if other["hanzi"] == item["hanzi"]:
+            continue
+        if rel and other["hanzi"] == rel:
+            continue
+        if (other.get("related") or "") == item["hanzi"]:
+            continue
+        m = other["meaning_vi"]
+        mn = norm_kw(m)
+        if not mn or mn == ans_norm:
+            continue
+        # Tránh nhiễu vô tình đúng nghĩa (trùng quá nhiều từ khoá nội dung)
+        otoks = meaning_tokens(m)
+        if ans_toks and otoks:
+            overlap = len(ans_toks & otoks) / min(len(ans_toks), len(otoks))
+            if overlap >= 0.6:
+                continue
+        if ans_norm in mn or mn in ans_norm:
+            continue
+
+        same_pos = 1 if (item.get("pos") and other.get("pos") == item.get("pos")) else 0
+        same_lesson = 1 if other["lesson"] == item["lesson"] else 0
+        lesson_dist = abs(other["lesson"] - item["lesson"])
+        len_diff = abs(len(m) - ans_len)
+        score = (
+            same_pos * 100
+            + same_lesson * 40
+            - lesson_dist * 5
+            - min(len_diff, 30) * 1.2
+            + rng.uniform(0, 8)
+        )
+        candidates.append((score, m, mn))
+
+    candidates.sort(key=lambda x: x[0], reverse=True)
+    chosen = []
+    seen_norms = {ans_norm}
+    for _, m, mn in candidates:
+        if mn in seen_norms:
+            continue
+        # Tránh 2 nhiễu trùng nghĩa nhau
+        if any(mn in s or s in mn for s in seen_norms):
+            continue
+        chosen.append(m)
+        seen_norms.add(mn)
+        if len(chosen) == 3:
+            break
+    return chosen
+
+
+def build_vocab_questions(lessons, rng):
+    all_vocab = []
+    for les in lessons:
+        for v in les.get("vocab", []):
+            entry = dict(v)
+            entry["lesson"] = les["lesson"]
+            all_vocab.append(entry)
+
+    questions = []
+    for les in lessons:
+        lno = les["lesson"]
+        idx = 0
+        seen_hanzi = set()
+        for v in les.get("vocab", []):
+            hz = v["hanzi"]
+            if hz in seen_hanzi or not v.get("meaning_vi"):
+                continue
+            seen_hanzi.add(hz)
+            idx += 1
+            item = dict(v)
+            item["lesson"] = lno
+            distractors = pick_vocab_distractors(item, all_vocab, rng)
+            if len(distractors) < 3:
+                continue
+            options = [v["meaning_vi"]] + distractors
+            rng.shuffle(options)
+            ans_idx = options.index(v["meaning_vi"])
+            expl = f"{hz} ({v.get('pinyin', '')})"
+            if v.get("pos"):
+                expl += f" [{v['pos']}]"
+            expl += f": {v['meaning_vi']}."
+            if v.get("definition_zh"):
+                expl += f" Chú giải sách: {v['definition_zh']}"
+            questions.append({
+                "id": f"L{lno}-vocab-{idx:03d}",
+                "lesson": lno,
+                "type": "vocab",
+                "source": "pdf" if v.get("vi_source") == "pdf" else "generated",
+                "page": v.get("page"),
+                "needs_review": bool(v.get("needs_review", False)),
+                "explanation": expl,
+                "hanzi": hz,
+                "pinyin": v.get("pinyin", ""),
+                "pos": v.get("pos", ""),
+                "definition_zh": v.get("definition_zh", ""),
+                "options": options,
+                "answerIndex": ans_idx,
+            })
+    return questions
+
+
+def build_seed_questions(lessons, rng):
+    # Từ điển pinyin chuẩn theo sách in từ bảng từ vựng của các bài + nạp vào jieba
+    vocab_py = {}
+    for les in lessons:
+        for v in les.get("vocab", []):
+            hz = v.get("hanzi")
+            py = v.get("pinyin")
+            if hz:
+                jieba.add_word(hz)
+                if py and hz not in vocab_py:
+                    vocab_py[hz] = py
+
+    PUNCT_RE = re.compile(r"^[\s，。！？、；：“”‘’（）《》—…,.!?;:()\"'·]+$")
+
+    def tokenize_words(sentence: str):
+        toks = [t.strip() for t in jieba.lcut(sentence, cut_all=False)]
+        return [t for t in toks if t and not PUNCT_RE.match(t)]
+
+    def word_pinyin(w: str) -> str:
+        if w in vocab_py:
+            return vocab_py[w]
+        return to_pinyin(w)
+
+    questions = []
+    for les in lessons:
+        lno = les["lesson"]
+        seed_path = os.path.join(SEED_DIR, f"lesson_{lno}_seeds.json")
+        if not os.path.exists(seed_path):
+            print(f"[CẢNH BÁO] Thiếu file seed: {seed_path}")
+            continue
+        with open(seed_path, "r", encoding="utf-8") as fh:
+            seeds = nfc(json.load(fh))
+
+        # 2) synonym_antonym
+        for i, item in enumerate(seeds.get("synonym_antonym", []), 1):
+            opts = [item["answer"]] + list(item["distractors"][:3])
+            rng.shuffle(opts)
+            questions.append({
+                "id": f"L{lno}-syn-{i:03d}",
+                "lesson": lno,
+                "type": "synonym_antonym",
+                "source": item.get("source", "generated"),
+                "page": item.get("page"),
+                "needs_review": bool(item.get("needs_review", False)),
+                "explanation": item.get("explanation", ""),
+                "target": item["target"],
+                "targetPinyin": word_pinyin(item["target"]),
+                "answerPinyin": word_pinyin(item["answer"]),
+                "relation": item.get("relation", "synonym"),
+                "options": opts,
+                "answerIndex": opts.index(item["answer"]),
+            })
+
+        # 3) explain
+        for i, item in enumerate(seeds.get("explain", []), 1):
+            kws = []
+            seen = set()
+            for k in item.get("acceptedKeywords", []):
+                nk = norm_kw(k)
+                if nk and nk not in seen:
+                    seen.add(nk)
+                    kws.append(nk)
+            questions.append({
+                "id": f"L{lno}-exp-{i:03d}",
+                "lesson": lno,
+                "type": "explain",
+                "source": item.get("source", "generated"),
+                "page": item.get("page"),
+                "needs_review": bool(item.get("needs_review", False)),
+                "explanation": item.get("explanation") or item["referenceAnswer"],
+                "prompt": item["prompt"],
+                "referenceAnswer": item["referenceAnswer"],
+                "acceptedKeywords": kws,
+            })
+
+        # 4) error_find
+        for i, item in enumerate(seeds.get("error_find", []), 1):
+            tpl = item["template"]
+            segs = item["segments"]
+            widx = int(item["wrongIndex"])
+            corr = item["correction"]
+            acc = list(item.get("acceptedCorrections") or [corr])
+            if corr not in acc:
+                acc.insert(0, corr)
+            marked = tpl
+            corrected = tpl
+            for k, ltr in enumerate(["A", "B", "C", "D"]):
+                marked = marked.replace("{" + ltr + "}", f"({ltr}){segs[k]}")
+                corrected = corrected.replace("{" + ltr + "}", corr if k == widx else segs[k])
+            questions.append({
+                "id": f"L{lno}-err-{i:03d}",
+                "lesson": lno,
+                "type": "error_find",
+                "source": item.get("source", "generated"),
+                "page": item.get("page"),
+                "needs_review": bool(item.get("needs_review", False)),
+                "explanation": item.get("explanation", ""),
+                "template": tpl,
+                "segments": segs,
+                "sentenceWithMarks": marked,
+                "correctedSentence": corrected,
+                "wrongIndex": widx,
+                "correction": corr,
+                "acceptedCorrections": acc,
+            })
+
+        # 5) sentence_order
+        for i, item in enumerate(seeds.get("sentence_order", []), 1):
+            ordered = list(item["fragments_in_order"])
+            k = len(ordered)
+            assert 3 <= k <= 5, f"L{lno} sentence_order #{i} phải có 3-5 mảnh"
+
+            full_sent = item.get("fullSentence") or "".join(ordered)
+            end_punct = full_sent[-1] if full_sent[-1] in "。！？" else "。"
+            if full_sent[-1] not in "。！？":
+                full_sent += end_punct
+
+            # Tách câu thành từng từ và xáo trộn cho phần đề (ngăn cách bằng '/')
+            words = tokenize_words(full_sent)
+            fragments = list(words)
+            if len(fragments) > 1:
+                for _ in range(20):
+                    rng.shuffle(fragments)
+                    if fragments != words:
+                        break
+
+            def join_frags(seq):
+                s = "".join(seq)
+                return s if s[-1] in "。！？" else s + end_punct
+
+            correct_opt = join_frags(ordered)
+            # Sinh 3 phương án câu sai từ các hoán vị khác của các mảnh
+            all_perms = list(itertools.permutations(range(k)))
+            rng.shuffle(all_perms)
+            wrong_opts = []
+            seen_opts = {correct_opt}
+            for p in all_perms:
+                cand = join_frags([ordered[idx] for idx in p])
+                if cand not in seen_opts:
+                    seen_opts.add(cand)
+                    wrong_opts.append(cand)
+                    if len(wrong_opts) == 3:
+                        break
+            opts = [correct_opt] + wrong_opts
+            rng.shuffle(opts)
+
+            py_str = item.get("pinyin") or to_pinyin(full_sent)
+            questions.append({
+                "id": f"L{lno}-ord-{i:03d}",
+                "lesson": lno,
+                "type": "sentence_order",
+                "source": item.get("source", "generated"),
+                "page": item.get("page"),
+                "needs_review": bool(item.get("needs_review", False)),
+                "explanation": item.get("explanation", "Thứ tự đúng: " + " → ".join(ordered)),
+                "fragments": fragments,
+                "options": opts,
+                "answerIndex": opts.index(correct_opt),
+                "fullSentence": full_sent,
+                "pinyin": py_str,
+                "translationVi": item["translationVi"],
+            })
+
+        # 6) phrase_function
+        for i, item in enumerate(seeds.get("phrase_function", []), 1):
+            opts = [item["answer"]] + list(item["distractors"][:3])
+            rng.shuffle(opts)
+            questions.append({
+                "id": f"L{lno}-phr-{i:03d}",
+                "lesson": lno,
+                "type": "phrase_function",
+                "source": item.get("source", "generated"),
+                "page": item.get("page"),
+                "needs_review": bool(item.get("needs_review", False)),
+                "explanation": item.get("explanation", ""),
+                "sentence": item["sentence"],
+                "targetPhrase": item["targetPhrase"],
+                "options": opts,
+                "answerIndex": opts.index(item["answer"]),
+            })
+    return questions
+
+
+def main():
+    rng = random.Random(20261207)
+    lessons = load_lessons()
+    if not lessons:
+        print("Không tìm thấy data/raw/lesson_*.json")
+        sys.exit(1)
+
+    vocab_qs = build_vocab_questions(lessons, rng)
+    seed_qs = build_seed_questions(lessons, rng)
+    questions = vocab_qs + seed_qs
+
+    meta = [
+        {
+            "lesson": les["lesson"],
+            "title": les["title"],
+            "title_pinyin": les.get("title_pinyin", ""),
+            "book_pages": les.get("book_pages", []),
+            "vocab_count": len(les.get("vocab", [])),
+        }
+        for les in lessons
+    ]
+
+    os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
+    with open(OUT_JSON, "w", encoding="utf-8") as fh:
+        json.dump(questions, fh, ensure_ascii=False, indent=2)
+
+    with open(OUT_JS, "w", encoding="utf-8") as fh:
+        fh.write("// Tự động sinh bởi extract/build_questions.py — chạy offline không cần server.\n")
+        fh.write("window.LESSON_META = ")
+        json.dump(meta, fh, ensure_ascii=False, indent=2)
+        fh.write(";\nwindow.QUESTIONS = ")
+        json.dump(questions, fh, ensure_ascii=False, indent=2)
+        fh.write(";\n")
+
+    print(f"Đã xuất {len(questions)} câu hỏi -> {OUT_JSON} và {OUT_JS}")
+
+    # In 3 câu mẫu mỗi dạng
+    types = ["vocab", "synonym_antonym", "explain", "error_find", "sentence_order", "phrase_function"]
+    print("\n=== 3 CÂU MẪU MỖI DẠNG ===")
+    for t in types:
+        print(f"\n--- {t} ---")
+        samples = [q for q in questions if q["type"] == t][:3]
+        for s in samples:
+            print(json.dumps(s, ensure_ascii=False))
+
+
+if __name__ == "__main__":
+    main()
