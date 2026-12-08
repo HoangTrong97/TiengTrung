@@ -1,0 +1,632 @@
+[
+  {
+    "lesson": 1,
+    "phrase": "苦思冥想",
+    "pinyin": "kǔ sī míng xiǎng",
+    "meaning_vi": "Vắt óc suy nghĩ, suy nghĩ sâu xa",
+    "simple_zh": "非常努力地想办法",
+    "source": "pdf",
+    "page": 2
+  },
+  {
+    "lesson": 1,
+    "phrase": "饱经忧患",
+    "pinyin": "bǎo jīng yōuhuàn",
+    "meaning_vi": "Trải qua nhiều gian khổ, ưu phiền",
+    "simple_zh": "经历了很多苦难和忧愁",
+    "source": "pdf",
+    "page": 2
+  },
+  {
+    "lesson": 1,
+    "phrase": "一张一合",
+    "pinyin": "yī zhāng yī hé",
+    "meaning_vi": "Lúc mở lúc khép, chớp mở liên tục",
+    "simple_zh": "一会儿睁开，一会儿闭上",
+    "source": "pdf",
+    "page": 2
+  },
+  {
+    "lesson": 1,
+    "phrase": "神神秘秘",
+    "pinyin": "shénshén mìmì",
+    "meaning_vi": "Thần bí, ra vẻ bí mật",
+    "simple_zh": "显得很神秘的样子",
+    "source": "pdf",
+    "page": 2
+  },
+  {
+    "lesson": 1,
+    "phrase": "许许多多",
+    "pinyin": "xǔxǔ duōduō",
+    "meaning_vi": "Rất nhiều, vô số",
+    "simple_zh": "非常多，数不清",
+    "source": "pdf",
+    "page": 2
+  },
+  {
+    "lesson": 1,
+    "phrase": "全然不知",
+    "pinyin": "quánrán bù zhī",
+    "meaning_vi": "Hoàn toàn không hay biết gì",
+    "simple_zh": "一点儿也不知道",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 1,
+    "phrase": "无论如何",
+    "pinyin": "wúlùn rúhé",
+    "meaning_vi": "Dù thế nào đi nữa, bất kể ra sao",
+    "simple_zh": "不管怎么样",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 1,
+    "phrase": "想尽办法",
+    "pinyin": "xiǎng jìn bànfǎ",
+    "meaning_vi": "Nghĩ hết mọi cách",
+    "simple_zh": "用尽一切办法",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 1,
+    "phrase": "急急忙忙",
+    "pinyin": "jíjí mángmáng",
+    "meaning_vi": "Vội vội vàng vàng, hấp tấp",
+    "simple_zh": "非常着急、匆匆忙忙",
+    "source": "pdf",
+    "page": 6
+  },
+  {
+    "lesson": 1,
+    "phrase": "吧嗒吧嗒",
+    "pinyin": "bādā bādā",
+    "meaning_vi": "Tí tách, lã chã (tiếng nước mắt rơi)",
+    "simple_zh": "形容眼泪一滴一滴落下来",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "一无所有",
+    "pinyin": "yī wú suǒ yǒu",
+    "meaning_vi": "Không có gì cả, trắng tay",
+    "simple_zh": "什么都没有",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "摇摇摆摆",
+    "pinyin": "yáoyáo bǎibǎi",
+    "meaning_vi": "Lắc lư, đi đứng không vững",
+    "simple_zh": "晃来晃去 / 走得不稳",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "自耕自织",
+    "pinyin": "zì gēng zì zhī",
+    "meaning_vi": "Tự cày tự dệt (tự cung tự cấp)",
+    "simple_zh": "自己种地、自己织布",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "洋洋大作",
+    "pinyin": "yángyáng dàzuò",
+    "meaning_vi": "Tác phẩm lớn, chữ nghĩa đồ sộ",
+    "simple_zh": "字数很多的大作品",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "富丽堂皇",
+    "pinyin": "fùlì tánghuáng",
+    "meaning_vi": "Tráng lệ, huy hoàng, lộng lẫy",
+    "simple_zh": "非常华丽高大",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "音韵铿锵",
+    "pinyin": "yīnyùn kēngqiāng",
+    "meaning_vi": "Âm điệu vang dội, nhịp nhàng",
+    "simple_zh": "声音响亮有节奏",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "总而言之",
+    "pinyin": "zǒng ér yán zhī",
+    "meaning_vi": "Nói tóm lại",
+    "simple_zh": "总的来说 / 总之",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 6,
+    "phrase": "待人接物",
+    "pinyin": "dài rén jiē wù",
+    "meaning_vi": "Đối nhân xử thế",
+    "simple_zh": "跟人打交道 / 与人相处",
+    "source": "pdf",
+    "page": 4
+  },
+  {
+    "lesson": 7,
+    "phrase": "心智平平",
+    "pinyin": "xīnzhì píngpíng",
+    "meaning_vi": "Trí tuệ tầm thường",
+    "simple_zh": "智力很普通",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "双目失明",
+    "pinyin": "shuāngmù shīmíng",
+    "meaning_vi": "Mù cả hai mắt",
+    "simple_zh": "两只眼睛看不见",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "重见光明",
+    "pinyin": "chóng jiàn guāngmíng",
+    "meaning_vi": "Nhìn thấy ánh sáng trở lại",
+    "simple_zh": "眼睛重新能看见",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "百病全消",
+    "pinyin": "bǎi bìng quán xiāo",
+    "meaning_vi": "Mọi bệnh tật đều tiêu tan",
+    "simple_zh": "所有的病都好了",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "弱听弱视",
+    "pinyin": "ruòtīng ruòshì",
+    "meaning_vi": "Thính lực và thị lực yếu",
+    "simple_zh": "听不清也看不清",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "荆棘布道",
+    "pinyin": "jīngjí bù dào",
+    "meaning_vi": "Gai góc mọc đầy đường",
+    "simple_zh": "路上长满有刺的植物",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "密林蔽日",
+    "pinyin": "mì lín bì rì",
+    "meaning_vi": "Rừng rậm che khuất mặt trời",
+    "simple_zh": "树林很密，挡住了太阳",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "猿啼狼啸",
+    "pinyin": "yuán tí láng xiào",
+    "meaning_vi": "Vượn hú sói tru",
+    "simple_zh": "野兽在森林里大声叫",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "峰回路转",
+    "pinyin": "fēng huí lù zhuǎn",
+    "meaning_vi": "Đường núi quanh co (bước ngoặt)",
+    "simple_zh": "山路弯曲 / 困境中出现转机",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "面黄肌瘦",
+    "pinyin": "miàn huáng jī shòu",
+    "meaning_vi": "Mặt vàng gầy gò, ốm yếu",
+    "simple_zh": "脸色发黄，身体很瘦",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "瘦骨嶙峋",
+    "pinyin": "shòugǔ línxún",
+    "meaning_vi": "Gầy trơ xương",
+    "simple_zh": "瘦得只剩骨头",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "十度春秋",
+    "pinyin": "shí dù chūnqiū",
+    "meaning_vi": "Mười năm ròng rã",
+    "simple_zh": "十年",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "风餐露宿",
+    "pinyin": "fēng cān lù sù",
+    "meaning_vi": "Ăn gió nằm sương",
+    "simple_zh": "在野外吃饭睡觉，很辛苦",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "朝不保夕",
+    "pinyin": "zhāo bù bǎo xī",
+    "meaning_vi": "Sớm không giữ nổi tối (nguy cấp)",
+    "simple_zh": "情况很危险，随时可能出事",
+    "source": "pdf",
+    "page": 15
+  },
+  {
+    "lesson": 7,
+    "phrase": "衣食无虞",
+    "pinyin": "yī shí wú yú",
+    "meaning_vi": "Không lo cơm ăn áo mặc",
+    "simple_zh": "不愁吃穿",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "荒无人烟",
+    "pinyin": "huāng wú rényān",
+    "meaning_vi": "Hoang vu không bóng người",
+    "simple_zh": "非常荒凉，没有人住",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "辗转难眠",
+    "pinyin": "zhǎnzhuǎn nán mián",
+    "meaning_vi": "Trằn trọc khó ngủ",
+    "simple_zh": "翻来覆去睡不着",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "绿草如茵",
+    "pinyin": "lǜ cǎo rú yīn",
+    "meaning_vi": "Cỏ xanh mượt như thảm",
+    "simple_zh": "绿草像地毯一样茂密",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "茹毛饮血",
+    "pinyin": "rú máo yǐn xuè",
+    "meaning_vi": "Ăn lông ở lỗ (thời nguyên thủy)",
+    "simple_zh": "吃生肉喝生血的原始生活",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "安定有序",
+    "pinyin": "āndìng yǒuxù",
+    "meaning_vi": "Ổn định và có trật tự",
+    "simple_zh": "稳定而且有秩序",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "黯淡无光",
+    "pinyin": "àndàn wú guāng",
+    "meaning_vi": "Tối sầm vô hồn",
+    "simple_zh": "没有光彩，没精神",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "热闹非凡",
+    "pinyin": "rènào fēifán",
+    "meaning_vi": "Náo nhiệt phi thường",
+    "simple_zh": "非常热闹",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "吞吞吐吐",
+    "pinyin": "tūntūntǔtǔ",
+    "meaning_vi": "Ấp úng, ngập ngừng",
+    "simple_zh": "说话不敢直接说出来",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "无怨无悔",
+    "pinyin": "wú yuàn wú huǐ",
+    "meaning_vi": "Không oán không hối",
+    "simple_zh": "不抱怨也不后悔",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "毅然决然",
+    "pinyin": "yìrán juérán",
+    "meaning_vi": "Kiên quyết, dứt khoát",
+    "simple_zh": "毫不犹豫，非常坚决",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "披荆斩棘",
+    "pinyin": "pī jīng zhǎn jí",
+    "meaning_vi": "Vượt mọi chông gai",
+    "simple_zh": "克服前进中的各种困难",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "死里逃生",
+    "pinyin": "sǐ lǐ táo shēng",
+    "meaning_vi": "Thoát chết trong gang tấc",
+    "simple_zh": "从极危险的地方活下来",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "破土而出",
+    "pinyin": "pò tǔ ér chū",
+    "meaning_vi": "Đội đất vươn lên",
+    "simple_zh": "从土里长出来",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "神采奕奕",
+    "pinyin": "shéncǎi yìyì",
+    "meaning_vi": "Tinh thần phấn chấn, rạng rỡ",
+    "simple_zh": "精神非常好",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "身轻如燕",
+    "pinyin": "shēn qīng rú yàn",
+    "meaning_vi": "Thân nhẹ như chim én",
+    "simple_zh": "身体轻巧，动作灵活",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "健步如飞",
+    "pinyin": "jiàn bù rú fēi",
+    "meaning_vi": "Bước đi nhanh như bay",
+    "simple_zh": "走路又快又有力",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "白发苍苍",
+    "pinyin": "báifà cāngcāng",
+    "meaning_vi": "Tóc bạc phơ",
+    "simple_zh": "头发全白了，年纪很大",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 7,
+    "phrase": "面面相觑",
+    "pinyin": "miànmiàn xiāng qù",
+    "meaning_vi": "Nhìn nhau không nói nên lời",
+    "simple_zh": "你看我我看你，不知怎么办",
+    "source": "pdf",
+    "page": 16
+  },
+  {
+    "lesson": 8,
+    "phrase": "出人头地",
+    "pinyin": "chū rén tóu dì",
+    "meaning_vi": "Vượt trội hơn người, thành đạt",
+    "simple_zh": "比一般人更优秀、更成功",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "艰难困苦",
+    "pinyin": "jiānnán kùnkǔ",
+    "meaning_vi": "Gian nan khổ cực",
+    "simple_zh": "非常困难和辛苦",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "坎坷多舛",
+    "pinyin": "kǎnkě duō chuǎn",
+    "meaning_vi": "Gập ghềnh lắm truân chuyên",
+    "simple_zh": "经历很多困难和不幸",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "埋头苦干",
+    "pinyin": "máitóu kǔgàn",
+    "meaning_vi": "Cắm đầu chăm chỉ làm việc",
+    "simple_zh": "专心努力地工作",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "唉声叹气",
+    "pinyin": "āi shēng tàn qì",
+    "meaning_vi": "Than ngắn thở dài",
+    "simple_zh": "难过或发愁地叹气",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "谆谆告诫",
+    "pinyin": "zhūnzhūn gàojiè",
+    "meaning_vi": "Ân cần răn dạy",
+    "simple_zh": "耐心恳切地提醒",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "安分守己",
+    "pinyin": "ānfèn shǒujǐ",
+    "meaning_vi": "An phận thủ thường",
+    "simple_zh": "规矩老实，不做过分的事",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "无可奈何",
+    "pinyin": "wúkě nàihé",
+    "meaning_vi": "Bất lực, không biết làm sao",
+    "simple_zh": "没有办法",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "克绍箕裘",
+    "pinyin": "kè shào jī qiú",
+    "meaning_vi": "Nối nghiệp cha ông",
+    "simple_zh": "继承父辈的事业",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "寸步不离",
+    "pinyin": "cùn bù bù lí",
+    "meaning_vi": "Không rời nửa bước",
+    "simple_zh": "紧紧跟着，一点儿也不离开",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "残羹剩炙",
+    "pinyin": "cán gēng shèng zhì",
+    "meaning_vi": "Cơm thừa canh cặn",
+    "simple_zh": "吃剩下的饭菜",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "分而食之",
+    "pinyin": "fēn ér shí zhī",
+    "meaning_vi": "Chia nhau cùng ăn",
+    "simple_zh": "分开一起吃",
+    "source": "pdf",
+    "page": 24
+  },
+  {
+    "lesson": 8,
+    "phrase": "乌鸦反哺",
+    "pinyin": "wūyā fǎnbǔ",
+    "meaning_vi": "Quạ con mớm mồi (báo hiếu)",
+    "simple_zh": "子女长大后照顾父母",
+    "source": "pdf",
+    "page": 25
+  },
+  {
+    "lesson": 8,
+    "phrase": "嫌贫爱富",
+    "pinyin": "xián pín ài fù",
+    "meaning_vi": "Ghét nghèo chuộng giàu",
+    "simple_zh": "嫌弃穷人，喜欢富人",
+    "source": "pdf",
+    "page": 25
+  },
+  {
+    "lesson": 8,
+    "phrase": "人之常情",
+    "pinyin": "rén zhī chángqíng",
+    "meaning_vi": "Lẽ thường tình của con người",
+    "simple_zh": "一般人都会有的正常感情",
+    "source": "pdf",
+    "page": 25
+  },
+  {
+    "lesson": 8,
+    "phrase": "无独有偶",
+    "pinyin": "wú dú yǒu ǒu",
+    "meaning_vi": "Trùng hợp có đôi (thường chê)",
+    "simple_zh": "不止一个，刚好有两个一样的",
+    "source": "pdf",
+    "page": 25
+  },
+  {
+    "lesson": 8,
+    "phrase": "安然受之",
+    "pinyin": "ānrán shòu zhī",
+    "meaning_vi": "Bình thản đón nhận",
+    "simple_zh": "平静自然地接受",
+    "source": "pdf",
+    "page": 25
+  },
+  {
+    "lesson": 8,
+    "phrase": "有失体面",
+    "pinyin": "yǒu shī tǐmiàn",
+    "meaning_vi": "Làm mất thể diện",
+    "simple_zh": "丢面子，不好看",
+    "source": "pdf",
+    "page": 25
+  },
+  {
+    "lesson": 8,
+    "phrase": "言过其实",
+    "pinyin": "yán guò qí shí",
+    "meaning_vi": "Nói quá sự thật",
+    "simple_zh": "说话太夸张，不符合事实",
+    "source": "pdf",
+    "page": 25
+  }
+]

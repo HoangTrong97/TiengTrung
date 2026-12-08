@@ -247,27 +247,9 @@ def build_seed_questions(lessons, rng):
                 "answerIndex": opts.index(item["answer"]),
             })
 
-        # 3) explain
-        for i, item in enumerate(seeds.get("explain", []), 1):
-            kws = []
-            seen = set()
-            for k in item.get("acceptedKeywords", []):
-                nk = norm_kw(k)
-                if nk and nk not in seen:
-                    seen.add(nk)
-                    kws.append(nk)
-            questions.append({
-                "id": f"L{lno}-exp-{i:03d}",
-                "lesson": lno,
-                "type": "explain",
-                "source": item.get("source", "generated"),
-                "page": item.get("page"),
-                "needs_review": bool(item.get("needs_review", False)),
-                "explanation": item.get("explanation") or item["referenceAnswer"],
-                "prompt": item["prompt"],
-                "referenceAnswer": item["referenceAnswer"],
-                "acceptedKeywords": kws,
-            })
+        # 3) explain (đổi sang trắc nghiệm 4 đáp án)
+        # Lưu tạm để sinh nhiễu từ toàn bộ ngân hàng explain sau vòng lặp
+        pass
 
         # 4) error_find
         for i, item in enumerate(seeds.get("error_find", []), 1):
@@ -357,9 +339,14 @@ def build_seed_questions(lessons, rng):
                 "translationVi": item["translationVi"],
             })
 
-        # 6) phrase_function
+        # 6) phrase_function (đáp án chỉ hiển thị tiếng Trung; tiếng Việt hiện trong giải thích)
+        def zh_func_label(s: str) -> str:
+            m = re.search(r"[（(]([^（）()]+)[）)]", s)
+            return m.group(1).strip() if m else s
+
         for i, item in enumerate(seeds.get("phrase_function", []), 1):
-            opts = [item["answer"]] + list(item["distractors"][:3])
+            ans_zh = zh_func_label(item["answer"])
+            opts = [ans_zh] + [zh_func_label(d) for d in item["distractors"][:3]]
             rng.shuffle(opts)
             questions.append({
                 "id": f"L{lno}-phr-{i:03d}",
@@ -371,9 +358,179 @@ def build_seed_questions(lessons, rng):
                 "explanation": item.get("explanation", ""),
                 "sentence": item["sentence"],
                 "targetPhrase": item["targetPhrase"],
+                "answerVi": item["answer"],
                 "options": opts,
-                "answerIndex": opts.index(item["answer"]),
+                "answerIndex": opts.index(ans_zh),
             })
+    return questions
+
+
+def build_explain_questions(lessons, rng):
+    """Sinh toàn bộ câu hỏi dạng 'explain' (Cụm từ 4 chữ & Giải thích) theo dạng 4 đáp án."""
+    questions = []
+
+    # Phần A: 70 cụm từ 4 chữ (từ tài liệu Ôn Tập Bài 6, 7, 8 + Bài 1)
+    four_path = os.path.join(SEED_DIR, "four_char_phrases.json")
+    four_items = []
+    if os.path.exists(four_path):
+        with open(four_path, "r", encoding="utf-8") as fh:
+            four_items = nfc(json.load(fh))
+
+    def fmt_four_opt(it):
+        return it["simple_zh"]
+
+    per_lesson_idx = {}
+    for it in four_items:
+        lno = it["lesson"]
+        per_lesson_idx[lno] = per_lesson_idx.get(lno, 0) + 1
+        idx = per_lesson_idx[lno]
+        correct_opt = fmt_four_opt(it)
+        ans_norm = norm_kw(it["meaning_vi"])
+        ans_toks = meaning_tokens(it["meaning_vi"])
+
+        cands = []
+        for other in four_items:
+            if other["phrase"] == it["phrase"]:
+                continue
+            onorm = norm_kw(other["meaning_vi"])
+            if not onorm or onorm == ans_norm or ans_norm in onorm or onorm in ans_norm:
+                continue
+            otoks = meaning_tokens(other["meaning_vi"])
+            if ans_toks and otoks:
+                if len(ans_toks & otoks) / min(len(ans_toks), len(otoks)) >= 0.6:
+                    continue
+            same_l = 1 if other["lesson"] == lno else 0
+            score = same_l * 50 - abs(len(other["meaning_vi"]) - len(it["meaning_vi"])) + rng.uniform(0, 15)
+            cands.append((score, fmt_four_opt(other), onorm))
+        cands.sort(key=lambda x: x[0], reverse=True)
+        dists = []
+        seen = {ans_norm}
+        for _, opt_txt, onorm in cands:
+            if onorm in seen:
+                continue
+            dists.append(opt_txt)
+            seen.add(onorm)
+            if len(dists) == 3:
+                break
+        opts = [correct_opt] + dists
+        rng.shuffle(opts)
+        expl = f"{it['phrase']} ({it['pinyin']}): {it['meaning_vi']}. Cách diễn đạt dễ hơn: {it['simple_zh']}."
+        questions.append({
+            "id": f"L{lno}-exp-{idx:03d}",
+            "lesson": lno,
+            "type": "explain",
+            "isFourChar": True,
+            "source": it.get("source", "pdf"),
+            "page": it.get("page"),
+            "needs_review": False,
+            "explanation": expl,
+            "prompt": it["phrase"],
+            "phrase": it["phrase"],
+            "pinyin": it["pinyin"],
+            "meaningVi": it["meaning_vi"],
+            "simpleZh": it["simple_zh"],
+            "referenceAnswer": f"{it['meaning_vi']} ({it['simple_zh']})",
+            "options": opts,
+            "answerIndex": opts.index(correct_opt),
+        })
+
+    # Phần B: Các câu giải thích ngữ pháp / phân biệt từ trong lesson_*_seeds.json (chuyển sang 4 đáp án)
+    raw_explains = []
+    for les in lessons:
+        lno = les["lesson"]
+        seed_path = os.path.join(SEED_DIR, f"lesson_{lno}_seeds.json")
+        if not os.path.exists(seed_path):
+            continue
+        with open(seed_path, "r", encoding="utf-8") as fh:
+            seeds = nfc(json.load(fh))
+        for item in seeds.get("explain", []):
+            entry = dict(item)
+            entry["lesson"] = lno
+            raw_explains.append(entry)
+
+    for item in raw_explains:
+        lno = item["lesson"]
+        per_lesson_idx[lno] = per_lesson_idx.get(lno, 0) + 1
+        idx = per_lesson_idx[lno]
+        ans = item["referenceAnswer"]
+        ans_norm = norm_kw(ans)
+        is_diff = item["prompt"].startswith("Phân biệt")
+
+        cands = []
+        for other in raw_explains:
+            if other["prompt"] == item["prompt"]:
+                continue
+            oans = other["referenceAnswer"]
+            onorm = norm_kw(oans)
+            if not onorm or onorm == ans_norm:
+                continue
+            same_kind = 1 if (other["prompt"].startswith("Phân biệt") == is_diff) else 0
+            same_l = 1 if other["lesson"] == lno else 0
+            score = same_kind * 60 + same_l * 30 - abs(len(oans) - len(ans)) * 0.2 + rng.uniform(0, 12)
+            cands.append((score, oans, onorm))
+        cands.sort(key=lambda x: x[0], reverse=True)
+        dists = []
+        seen = {ans_norm}
+        for _, oans, onorm in cands:
+            if onorm in seen:
+                continue
+            dists.append(oans)
+            seen.add(onorm)
+            if len(dists) == 3:
+                break
+        opts = [ans] + dists
+        rng.shuffle(opts)
+        questions.append({
+            "id": f"L{lno}-exp-{idx:03d}",
+            "lesson": lno,
+            "type": "explain",
+            "isFourChar": False,
+            "source": item.get("source", "generated"),
+            "page": item.get("page"),
+            "needs_review": bool(item.get("needs_review", False)),
+            "explanation": item.get("explanation") or ans,
+            "prompt": item["prompt"],
+            "referenceAnswer": ans,
+            "options": opts,
+            "answerIndex": opts.index(ans),
+        })
+
+    return questions
+
+
+def build_fill_blank_questions(rng):
+    """Sinh câu hỏi dạng 'fill_blank' (Điền vào chỗ trống) từ extract/content/fill_blank_seeds.json."""
+    fp = os.path.join(SEED_DIR, "fill_blank_seeds.json")
+    if not os.path.exists(fp):
+        return []
+    with open(fp, "r", encoding="utf-8") as fh:
+        raw_items = nfc(json.load(fh))
+
+    questions = []
+    per_lesson = {}
+    for item in raw_items:
+        lno = item["lesson"]
+        per_lesson[lno] = per_lesson.get(lno, 0) + 1
+        idx = per_lesson[lno]
+        ans = item["answer"]
+        opts = [ans] + list(item["distractors"][:3])
+        rng.shuffle(opts)
+        full_sent = item["sentence"].replace("（ ）", ans)
+        questions.append({
+            "id": f"L{lno}-fib-{idx:03d}",
+            "lesson": lno,
+            "type": "fill_blank",
+            "source": item.get("source", "pdf"),
+            "page": item.get("page"),
+            "needs_review": bool(item.get("needs_review", False)),
+            "explanation": item["explanation"],
+            "sentence": item["sentence"],
+            "answer": ans,
+            "options": opts,
+            "answerIndex": opts.index(ans),
+            "fullSentence": full_sent,
+            "pinyin": to_pinyin(full_sent),
+        })
     return questions
 
 
@@ -386,7 +543,9 @@ def main():
 
     vocab_qs = build_vocab_questions(lessons, rng)
     seed_qs = build_seed_questions(lessons, rng)
-    questions = vocab_qs + seed_qs
+    explain_qs = build_explain_questions(lessons, rng)
+    fib_qs = build_fill_blank_questions(rng)
+    questions = vocab_qs + seed_qs + explain_qs + fib_qs
 
     meta = [
         {
@@ -414,7 +573,7 @@ def main():
     print(f"Đã xuất {len(questions)} câu hỏi -> {OUT_JSON} và {OUT_JS}")
 
     # In 3 câu mẫu mỗi dạng
-    types = ["vocab", "synonym_antonym", "explain", "error_find", "sentence_order", "phrase_function"]
+    types = ["vocab", "synonym_antonym", "explain", "error_find", "sentence_order", "phrase_function", "fill_blank"]
     print("\n=== 3 CÂU MẪU MỖI DẠNG ===")
     for t in types:
         print(f"\n--- {t} ---")

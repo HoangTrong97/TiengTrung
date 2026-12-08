@@ -13,8 +13,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 Q_JSON = os.path.join(ROOT, "data", "questions.json")
 Q_JS = os.path.join(ROOT, "data", "questions.js")
 
-ALL_TYPES = ["vocab", "synonym_antonym", "explain", "error_find", "sentence_order", "phrase_function"]
-CHOICE_TYPES = {"vocab", "synonym_antonym", "sentence_order", "phrase_function"}
+ALL_TYPES = ["vocab", "synonym_antonym", "explain", "fill_blank", "error_find", "sentence_order", "phrase_function"]
+CHOICE_TYPES = {"vocab", "synonym_antonym", "explain", "fill_blank", "sentence_order", "phrase_function"}
 COMMON_REQUIRED = ["id", "lesson", "type", "source", "explanation"]
 
 
@@ -101,9 +101,15 @@ def main():
             for f in ("prompt", "referenceAnswer"):
                 if not str(q.get(f, "")).strip():
                     errors.append(f"{qid}: thiếu '{f}'")
-            kws = q.get("acceptedKeywords")
-            if not isinstance(kws, list) or len(kws) < 1 or any(not str(k).strip() for k in kws):
-                errors.append(f"{qid}: acceptedKeywords không hợp lệ")
+        elif qtype == "fill_blank":
+            sent = str(q.get("sentence", ""))
+            if "（ ）" not in sent:
+                errors.append(f"{qid}: sentence phải chứa chỗ trống '（ ）'")
+            for f in ("answer", "fullSentence", "pinyin"):
+                if not str(q.get(f, "")).strip():
+                    errors.append(f"{qid}: thiếu '{f}'")
+            if q.get("answer") not in (q.get("options") or []):
+                errors.append(f"{qid}: answer không nằm trong options")
         elif qtype == "error_find":
             segs = q.get("segments")
             if not isinstance(segs, list) or len(segs) != 4 or any(not str(s).strip() for s in segs):

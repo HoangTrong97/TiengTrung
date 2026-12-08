@@ -681,3 +681,31 @@ mark.target {
   .actions { justify-content: stretch; }
   .actions .btn { flex: 1; }
 }
+
+/* Fill-in-the-blank slot */
+.blank-slot {
+  display: inline-block;
+  min-width: 3.4em;
+  padding: 1px 10px;
+  margin: 0 4px;
+  border-bottom: 2.5px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 700;
+  text-align: center;
+}
+.blank-slot.filled {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.blank-slot.ok {
+  border-color: var(--ok);
+  background: var(--ok-bg);
+  color: var(--ok);
+}
+.blank-slot.bad {
+  border-color: var(--bad);
+  background: var(--bad-bg);
+  color: var(--bad);
+}

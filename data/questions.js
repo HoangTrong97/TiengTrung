@@ -6903,265 +6903,6 @@ window.QUESTIONS = [
     "answerIndex": 3
   },
   {
-    "id": "L1-exp-001",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 11,
-    "needs_review": false,
-    "explanation": "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
-    "prompt": "Giải thích ý nghĩa và cách dùng của động từ「给予」",
-    "referenceAnswer": "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
-    "acceptedKeywords": [
-      "van viet",
-      "cho",
-      "dong tu",
-      "hai am tiet",
-      "给",
-      "双音节"
-    ]
-  },
-  {
-    "id": "L1-exp-002",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 12,
-    "needs_review": false,
-    "explanation": "「一……一……」đặt trước hai động từ đơn âm tiết có nghĩa đối lập, biểu thị hai hành động phối hợp nhịp nhàng hoặc diễn ra luân phiên (VD: 一张一合, 一问一答, 一唱一和). Ngoài ra còn đặt trước phương vị từ hoặc tính từ trái nghĩa để biểu thị sự đối ứng, đối lập (VD: 一左一右, 一大一小).",
-    "prompt": "Giải thích cấu trúc「一……一……」trong câu「把眼睛一张一合地去启发他们」",
-    "referenceAnswer": "「一……一……」đặt trước hai động từ đơn âm tiết có nghĩa đối lập, biểu thị hai hành động phối hợp nhịp nhàng hoặc diễn ra luân phiên (VD: 一张一合, 一问一答, 一唱一和). Ngoài ra còn đặt trước phương vị từ hoặc tính từ trái nghĩa để biểu thị sự đối ứng, đối lập (VD: 一左一右, 一大一小).",
-    "acceptedKeywords": [
-      "don am tiet",
-      "doi lap",
-      "luan phien",
-      "phoi hop",
-      "trai nghia",
-      "doi ung"
-    ]
-  },
-  {
-    "id": "L1-exp-003",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 12,
-    "needs_review": false,
-    "explanation": "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
-    "prompt": "Giải thích cách dùng lượng từ「副」",
-    "referenceAnswer": "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
-    "acceptedKeywords": [
-      "luong tu",
-      "do vat",
-      "bieu cam",
-      "net mat",
-      "dang ve"
-    ]
-  },
-  {
-    "id": "L1-exp-004",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 12,
-    "needs_review": false,
-    "explanation": "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
-    "prompt": "Giải thích cấu trúc「动词1+也+动词1+不+动词2/形容词」(VD: 抹也抹不掉)",
-    "referenceAnswer": "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
-    "acceptedKeywords": [
-      "du",
-      "cung khong",
-      "khong the",
-      "即使",
-      "ket qua"
-    ]
-  },
-  {
-    "id": "L1-exp-005",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 13,
-    "needs_review": false,
-    "explanation": "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
-    "prompt": "Giải thích ý nghĩa và cách dùng của「陡然」",
-    "referenceAnswer": "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
-    "acceptedKeywords": [
-      "pho tu",
-      "van viet",
-      "dot nhien",
-      "dong tu",
-      "突然"
-    ]
-  },
-  {
-    "id": "L1-exp-006",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 13,
-    "needs_review": false,
-    "explanation": "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
-    "prompt": "Giải thích nghĩa và cách dùng của từ「中」trong câu「女大不中留啊」",
-    "referenceAnswer": "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
-    "acceptedKeywords": [
-      "dong tu",
-      "thich hop",
-      "don am tiet",
-      "适合",
-      "中用"
-    ]
-  },
-  {
-    "id": "L1-exp-007",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 7,
-    "needs_review": false,
-    "explanation": "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
-    "prompt": "Phân biệt sự khác nhau giữa「深邃」và「深刻」",
-    "referenceAnswer": "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
-    "acceptedKeywords": [
-      "khong gian",
-      "anh mat",
-      "trang ngu",
-      "muc do",
-      "cam nhan",
-      "van viet"
-    ]
-  },
-  {
-    "id": "L1-exp-008",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 8,
-    "needs_review": false,
-    "explanation": "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
-    "prompt": "Phân biệt sự khác nhau giữa「提示」và「提醒」",
-    "referenceAnswer": "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
-    "acceptedKeywords": [
-      "goi y",
-      "chua biet",
-      "nhac nho",
-      "da biet",
-      "de quen",
-      "hoc tap"
-    ]
-  },
-  {
-    "id": "L1-exp-009",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 8,
-    "needs_review": false,
-    "explanation": "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
-    "prompt": "Phân biệt sự khác nhau giữa「得意」và「满意」",
-    "referenceAnswer": "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
-    "acceptedKeywords": [
-      "ban than",
-      "tu man",
-      "che",
-      "trung tinh",
-      "nguoi khac",
-      "mong muon"
-    ]
-  },
-  {
-    "id": "L1-exp-010",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 9,
-    "needs_review": false,
-    "explanation": "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn.",
-    "prompt": "Phân biệt sự khác nhau giữa「烦恼」và「苦恼」",
-    "referenceAnswer": "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn.",
-    "acceptedKeywords": [
-      "phien muon",
-      "dau kho",
-      "khong lay",
-      "tinh tu",
-      "自寻烦恼"
-    ]
-  },
-  {
-    "id": "L1-exp-011",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 10,
-    "needs_review": false,
-    "explanation": "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
-    "prompt": "Phân biệt sự khác nhau giữa「忧郁」và「忧愁」",
-    "referenceAnswer": "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
-    "acceptedKeywords": [
-      "kho khan",
-      "cu the",
-      "tinh cach",
-      "u uat",
-      "忧郁症"
-    ]
-  },
-  {
-    "id": "L1-exp-012",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 10,
-    "needs_review": false,
-    "explanation": "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
-    "prompt": "Phân biệt sự khác nhau giữa「嘲笑」và「讥笑」",
-    "referenceAnswer": "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
-    "acceptedKeywords": [
-      "nhe hon",
-      "chinh minh",
-      "cay nghiet",
-      "khinh miet",
-      "ac y",
-      "nguoi khac"
-    ]
-  },
-  {
-    "id": "L1-exp-013",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 6,
-    "needs_review": false,
-    "explanation": "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
-    "prompt": "Giải thích câu tục ngữ「女大不中留」trong bài khóa",
-    "referenceAnswer": "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
-    "acceptedKeywords": [
-      "tuc ngu",
-      "con gai",
-      "lon",
-      "ga",
-      "khong thich hop",
-      "o nha"
-    ]
-  },
-  {
-    "id": "L1-exp-014",
-    "lesson": 1,
-    "type": "explain",
-    "source": "pdf",
-    "page": 6,
-    "needs_review": false,
-    "explanation": "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích.",
-    "prompt": "Giải thích nghĩa của「细妹子」và「臭小子」trong bài khóa",
-    "referenceAnswer": "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích.",
-    "acceptedKeywords": [
-      "phuong ngu",
-      "co be",
-      "be gai",
-      "than mat",
-      "dang ghet"
-    ]
-  },
-  {
     "id": "L1-err-001",
     "lesson": 1,
     "type": "error_find",
@@ -7926,11 +7667,12 @@ window.QUESTIONS = [
     "explanation": "「笑眯眯地」đứng trước động từ「看着」có trợ từ kết cấu「地」, bổ nghĩa cho động tác → là trạng ngữ.",
     "sentence": "父亲笑眯眯地看着我，悠悠地念着他的谜语。",
     "targetPhrase": "笑眯眯地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Vị ngữ (谓语)"
+      "定语",
+      "状语",
+      "状态补语",
+      "谓语"
     ],
     "answerIndex": 1
   },
@@ -7944,11 +7686,12 @@ window.QUESTIONS = [
     "explanation": "「巧妙的」đứng trước danh từ「提示」để miêu tả tính chất của danh từ → là định ngữ.",
     "sentence": "当我苦思冥想，觉得小脑瓜子发涨的时候，父亲便会给予巧妙的提示。",
     "targetPhrase": "巧妙的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Bổ ngữ trạng thái (状态补语)",
-      "Định ngữ (定语)",
-      "Tân ngữ (宾语)",
-      "Trạng ngữ (状语)"
+      "状态补语",
+      "定语",
+      "宾语",
+      "状语"
     ],
     "answerIndex": 1
   },
@@ -7962,11 +7705,12 @@ window.QUESTIONS = [
     "explanation": "「起来」đứng sau động từ「叫」, biểu thị hành động bắt đầu và tiếp diễn (nghĩa mở rộng của bổ ngữ xu hướng).",
     "sentence": "直到我得意地叫起来，他也“嘿嘿”地笑了。",
     "targetPhrase": "起来",
+    "answerVi": "Bổ ngữ xu hướng (趋向补语)",
     "options": [
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Trạng ngữ (状语)"
+      "趋向补语",
+      "可能补语",
+      "结果补语",
+      "状语"
     ],
     "answerIndex": 0
   },
@@ -7980,11 +7724,12 @@ window.QUESTIONS = [
     "explanation": "「倒」đứng ngay sau động từ「难」, biểu thị kết quả của hành động làm khó (làm cho bí/không giải được) → bổ ngữ kết quả.",
     "sentence": "渐渐地，父亲的谜语很少能够难倒我了。",
     "targetPhrase": "倒",
+    "answerVi": "Bổ ngữ kết quả (结果补语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ khả năng (可能补语)"
+      "宾语",
+      "结果补语",
+      "趋向补语",
+      "可能补语"
     ],
     "answerIndex": 1
   },
@@ -7998,11 +7743,12 @@ window.QUESTIONS = [
     "explanation": "「想不出」có dạng 动词+不+趋向词, biểu thị không có khả năng nghĩ ra →「不出」là bổ ngữ khả năng.",
     "sentence": "我想了半天想不出，问父亲：“怎么镜子里面有个细妹子呢？”",
     "targetPhrase": "不出",
+    "answerVi": "Bổ ngữ khả năng (可能补语)",
     "options": [
-      "Bổ ngữ khả năng (可能补语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "可能补语",
+      "状语",
+      "趋向补语",
+      "结果补语"
     ],
     "answerIndex": 0
   },
@@ -8016,11 +7762,12 @@ window.QUESTIONS = [
     "explanation": "「咽不下去」biểu thị không thể nuốt xuống nổi (dạng phủ định của bổ ngữ khả năng).",
     "sentence": "父亲做的饭菜也不香了，涩涩地咽不下去。",
     "targetPhrase": "不下去",
+    "answerVi": "Bổ ngữ khả năng (可能补语)",
     "options": [
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ khả năng (可能补语)"
+      "结果补语",
+      "趋向补语",
+      "状态补语",
+      "可能补语"
     ],
     "answerIndex": 3
   },
@@ -8034,11 +7781,12 @@ window.QUESTIONS = [
     "explanation": "「不行」đứng sau「委屈得」, miêu tả mức độ tủi thân cực độ (委屈得不得了) → bổ ngữ trạng thái (mức độ).",
     "sentence": "我忽然觉得委屈得不行，眼泪吧嗒吧嗒掉下来。",
     "targetPhrase": "不行",
+    "answerVi": "Bổ ngữ trạng thái (状态补语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ trạng thái (状态补语)"
+      "谓语",
+      "可能补语",
+      "结果补语",
+      "状态补语"
     ],
     "answerIndex": 3
   },
@@ -8052,11 +7800,12 @@ window.QUESTIONS = [
     "explanation": "「下来」đứng sau động từ「掉」, chỉ hướng rơi từ trên xuống dưới → bổ ngữ xu hướng.",
     "sentence": "我忽然觉得委屈得不行，眼泪吧嗒吧嗒掉下来。",
     "targetPhrase": "下来",
+    "answerVi": "Bổ ngữ xu hướng (趋向补语)",
     "options": [
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ xu hướng (趋向补语)"
+      "可能补语",
+      "状态补语",
+      "结果补语",
+      "趋向补语"
     ],
     "answerIndex": 3
   },
@@ -8070,11 +7819,12 @@ window.QUESTIONS = [
     "explanation": "Trong vế「原来父亲的力量也是有限的」,「父亲的力量」là đối tượng được trần thuật → là chủ ngữ.",
     "sentence": "我感到和父亲一下子遥远起来，原来父亲的力量也是有限的。",
     "targetPhrase": "父亲的力量",
+    "answerVi": "Chủ ngữ (主语)",
     "options": [
-      "Chủ ngữ (主语)",
-      "Tân ngữ (宾语)",
-      "Vị ngữ (谓语)",
-      "Định ngữ (定语)"
+      "主语",
+      "宾语",
+      "谓语",
+      "定语"
     ],
     "answerIndex": 0
   },
@@ -8088,11 +7838,12 @@ window.QUESTIONS = [
     "explanation": "「一个荒诞的想法」đứng sau động từ「生出」, là đối tượng mà động tác tác động/tạo ra → là tân ngữ.",
     "sentence": "信投进邮筒后，我忽然生出一个荒诞的想法。",
     "targetPhrase": "一个荒诞的想法",
+    "answerVi": "Tân ngữ (宾语)",
     "options": [
-      "Chủ ngữ (主语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)"
+      "主语",
+      "数量补语",
+      "宾语",
+      "定语"
     ],
     "answerIndex": 2
   },
@@ -8106,11 +7857,12 @@ window.QUESTIONS = [
     "explanation": "「日益深刻地」bổ nghĩa cho động từ「感受到」ở phía sau → là trạng ngữ.",
     "sentence": "人们日益深刻地感受到了改革给社会和家庭带来的影响。",
     "targetPhrase": "日益深刻地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Chủ ngữ (主语)",
-      "Định ngữ (定语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Trạng ngữ (状语)"
+      "主语",
+      "定语",
+      "状态补语",
+      "状语"
     ],
     "answerIndex": 3
   },
@@ -8124,11 +7876,12 @@ window.QUESTIONS = [
     "explanation": "「一下」đứng sau động từ「提示了」, biểu thị số lần/thời lượng ngắn của động tác → bổ ngữ số lượng (động lượng bổ ngữ).",
     "sentence": "老师给大家提示了一下考试的要点。",
     "targetPhrase": "一下",
+    "answerVi": "Bổ ngữ số lượng (数量补语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Trạng ngữ (状语)"
+      "宾语",
+      "结果补语",
+      "数量补语",
+      "状语"
     ],
     "answerIndex": 2
   },
@@ -8142,11 +7895,12 @@ window.QUESTIONS = [
     "explanation": "「几句」đứng sau「嘲笑他」, biểu thị số lượng lời nói của hành động chế giễu → bổ ngữ số lượng.",
     "sentence": "因为他常常不懂装懂，所以有时候大家免不了要嘲笑他几句。",
     "targetPhrase": "几句",
+    "answerVi": "Bổ ngữ số lượng (数量补语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "宾语",
+      "定语",
+      "数量补语",
+      "结果补语"
     ],
     "answerIndex": 2
   },
@@ -8160,11 +7914,12 @@ window.QUESTIONS = [
     "explanation": "「非常好」đứng sau「配合得」, đánh giá trạng thái/mức độ của hành động phối hợp → bổ ngữ trạng thái.",
     "sentence": "这两位主持人一问一答，配合得非常好。",
     "targetPhrase": "非常好",
+    "answerVi": "Bổ ngữ trạng thái (状态补语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Định ngữ (定语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "状语",
+      "定语",
+      "状态补语",
+      "结果补语"
     ],
     "answerIndex": 2
   },
@@ -8527,247 +8282,6 @@ window.QUESTIONS = [
       "艰难"
     ],
     "answerIndex": 2
-  },
-  {
-    "id": "L6-exp-001",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 112,
-    "needs_review": false,
-    "explanation": "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
-    "prompt": "Phân biệt ý nghĩa và cách dùng của cặp từ「古怪」và「奇怪」",
-    "referenceAnswer": "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
-    "acceptedKeywords": [
-      "khac thuong",
-      "tinh chat",
-      "cam nhan",
-      "che bai",
-      "trung tinh"
-    ]
-  },
-  {
-    "id": "L6-exp-002",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 113,
-    "needs_review": false,
-    "explanation": "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
-    "prompt": "Phân biệt ý nghĩa và cách dùng của cặp động từ「束缚」và「约束」",
-    "referenceAnswer": "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
-    "acceptedKeywords": [
-      "han che",
-      "troi buoc",
-      "tieu cuc",
-      "trung tinh",
-      "abab"
-    ]
-  },
-  {
-    "id": "L6-exp-003",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 114,
-    "needs_review": false,
-    "explanation": "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
-    "prompt": "Phân biệt ý nghĩa, cách dùng và ngữ thể của「踌躇」và「犹豫」",
-    "referenceAnswer": "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
-    "acceptedKeywords": [
-      "do du",
-      "dac y",
-      "van viet",
-      "aabb"
-    ]
-  },
-  {
-    "id": "L6-exp-004",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 115,
-    "needs_review": false,
-    "explanation": "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
-    "prompt": "Phân biệt cặp từ「懊悔」và「懊恼」",
-    "referenceAnswer": "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
-    "acceptedKeywords": [
-      "hoi han",
-      "phien muon",
-      "dong tu",
-      "tinh tu"
-    ]
-  },
-  {
-    "id": "L6-exp-005",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 115,
-    "needs_review": false,
-    "explanation": "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
-    "prompt": "Giải thích ý nghĩa và cách dùng của cấu trúc「被视为」",
-    "referenceAnswer": "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
-    "acceptedKeywords": [
-      "coi la",
-      "tan ngu",
-      "tach",
-      "把"
-    ]
-  },
-  {
-    "id": "L6-exp-006",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 116,
-    "needs_review": false,
-    "explanation": "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
-    "prompt": "Giải thích cách dùng của từ「式」trong bài (như「美国式的宣传」)",
-    "referenceAnswer": "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
-    "acceptedKeywords": [
-      "kieu",
-      "danh tu",
-      "tinh tu",
-      "khong them",
-      "的"
-    ]
-  },
-  {
-    "id": "L6-exp-007",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 116,
-    "needs_review": false,
-    "explanation": "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
-    "prompt": "Giải thích cách dùng của động từ「免」và liên từ liên quan「以免 / 免得」",
-    "referenceAnswer": "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
-    "acceptedKeywords": [
-      "mien",
-      "don am tiet",
-      "lien tu",
-      "ket qua"
-    ]
-  },
-  {
-    "id": "L6-exp-008",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 117,
-    "needs_review": false,
-    "explanation": "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠).",
-    "prompt": "Giải thích cách dùng của động từ「予」và từ liên quan「予以」",
-    "referenceAnswer": "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠).",
-    "acceptedKeywords": [
-      "cho",
-      "van viet",
-      "song am tiet",
-      "予以"
-    ]
-  },
-  {
-    "id": "L6-exp-009",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 111,
-    "needs_review": false,
-    "explanation": "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
-    "prompt": "Giải thích khái niệm「满清遗老」trong phần chú thích của bài",
-    "referenceAnswer": "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
-    "acceptedKeywords": [
-      "nha thanh",
-      "nguoi gia",
-      "trung thanh",
-      "trieu dai cu"
-    ]
-  },
-  {
-    "id": "L6-exp-010",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 111,
-    "needs_review": false,
-    "explanation": "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
-    "prompt": "Giải thích ý nghĩa và nguồn gốc của từ「乌托邦」theo chú thích trong bài",
-    "referenceAnswer": "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
-    "acceptedKeywords": [
-      "utopia",
-      "xa hoi",
-      "ly tuong",
-      "khong tuong"
-    ]
-  },
-  {
-    "id": "L6-exp-011",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 112,
-    "needs_review": false,
-    "explanation": "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
-    "prompt": "Giải thích ý nghĩa văn hóa của cụm từ「七月巧云」trong chú thích",
-    "referenceAnswer": "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
-    "acceptedKeywords": [
-      "that tich",
-      "nguu lang",
-      "chuc nu",
-      "kheo leo"
-    ]
-  },
-  {
-    "id": "L6-exp-012",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 109,
-    "needs_review": false,
-    "explanation": "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên.",
-    "prompt": "Giải thích nghĩa bóng của từ「堆砌」trong câu「因此常犯堆砌的毛病」",
-    "referenceAnswer": "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên.",
-    "acceptedKeywords": [
-      "viet van",
-      "tu ngu",
-      "hoa my",
-      "vo ich"
-    ]
-  },
-  {
-    "id": "L6-exp-013",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 106,
-    "needs_review": false,
-    "explanation": "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
-    "prompt": "Giải thích thành ngữ「一无所有」và ý nghĩa của nó trong câu mở đầu bài khóa",
-    "referenceAnswer": "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
-    "acceptedKeywords": [
-      "khong co gi",
-      "ngheo",
-      "giac mong",
-      "thien tai"
-    ]
-  },
-  {
-    "id": "L6-exp-014",
-    "lesson": 6,
-    "type": "explain",
-    "source": "pdf",
-    "page": 120,
-    "needs_review": false,
-    "explanation": "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
-    "prompt": "Giải thích nghĩa của cụm「咬啮性的小烦恼」trong câu cuối bài khóa",
-    "referenceAnswer": "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
-    "acceptedKeywords": [
-      "gam",
-      "can",
-      "phien muon",
-      "kho chiu"
-    ]
   },
   {
     "id": "L6-err-001",
@@ -9612,11 +9126,12 @@ window.QUESTIONS = [
     "explanation": "「古怪的」đứng trước danh từ「女孩」để bổ nghĩa cho danh từ đó → Định ngữ (定语).",
     "sentence": "我是一个古怪的女孩，从小被视为天才。",
     "targetPhrase": "古怪的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Vị ngữ (谓语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)"
+      "宾语",
+      "谓语",
+      "定语",
+      "状语"
     ],
     "answerIndex": 2
   },
@@ -9630,11 +9145,12 @@ window.QUESTIONS = [
     "explanation": "「从小」biểu thị thời gian, đứng trước động từ「被视为」để bổ nghĩa cho hành động → Trạng ngữ (状语).",
     "sentence": "我是一个古怪的女孩，从小被视为天才。",
     "targetPhrase": "从小",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Định ngữ (定语)",
-      "Tân ngữ (宾语)",
-      "Chủ ngữ (主语)",
-      "Trạng ngữ (状语)"
+      "定语",
+      "宾语",
+      "主语",
+      "状语"
     ],
     "answerIndex": 3
   },
@@ -9648,11 +9164,12 @@ window.QUESTIONS = [
     "explanation": "「天才」đứng sau động từ「被视为」làm đối tượng của động từ → Tân ngữ (宾语).",
     "sentence": "我是一个古怪的女孩，从小被视为天才。",
     "targetPhrase": "天才",
+    "answerVi": "Tân ngữ (宾语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Chủ ngữ (主语)",
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)"
+      "状语",
+      "主语",
+      "宾语",
+      "定语"
     ],
     "answerIndex": 2
   },
@@ -9666,11 +9183,12 @@ window.QUESTIONS = [
     "explanation": "「下来」đứng sau động từ「滚」chỉ phương hướng chuyển động đi xuống → Bổ ngữ xu hướng (趋向补语).",
     "sentence": "眼看着他的泪珠滚下来。",
     "targetPhrase": "下来",
+    "answerVi": "Bổ ngữ xu hướng (趋向补语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ xu hướng (趋向补语)"
+      "状语",
+      "结果补语",
+      "状态补语",
+      "趋向补语"
     ],
     "answerIndex": 3
   },
@@ -9684,11 +9202,12 @@ window.QUESTIONS = [
     "explanation": "「固执地」đứng trước động từ「保存」miêu tả thái độ thực hiện hành động → Trạng ngữ (状语).",
     "sentence": "可是我因为西湖诗意的背景，终于固执地保存了这一点。",
     "targetPhrase": "固执地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Bổ ngữ trạng thái (状态补语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Vị ngữ (谓语)"
+      "状态补语",
+      "定语",
+      "状语",
+      "谓语"
     ],
     "answerIndex": 2
   },
@@ -9702,11 +9221,12 @@ window.QUESTIONS = [
     "explanation": "「一场」đứng sau động từ「哭了」biểu thị số lần/lượng của động tác → Bổ ngữ số lượng (数量补语).",
     "sentence": "看了一部描写穷困的画家的影片后，我哭了一场。",
     "targetPhrase": "一场",
+    "answerVi": "Bổ ngữ số lượng (数量补语)",
     "options": [
-      "Định ngữ (定语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Tân ngữ (宾语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "定语",
+      "数量补语",
+      "宾语",
+      "结果补语"
     ],
     "answerIndex": 1
   },
@@ -9720,11 +9240,12 @@ window.QUESTIONS = [
     "explanation": "「我的自信心」là đối tượng được trần thuật ở đầu câu → Chủ ngữ (主语).",
     "sentence": "我的自信心日益坚强。",
     "targetPhrase": "我的自信心",
+    "answerVi": "Chủ ngữ (主语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Vị ngữ (谓语)",
-      "Tân ngữ (宾语)",
-      "Chủ ngữ (主语)"
+      "状语",
+      "谓语",
+      "宾语",
+      "主语"
     ],
     "answerIndex": 3
   },
@@ -9738,11 +9259,12 @@ window.QUESTIONS = [
     "explanation": "「会」đứng ngay sau động từ「学」biểu thị kết quả của việc học (học đến mức biết làm) → Bổ ngữ kết quả (结果补语).",
     "sentence": "经过艰苦的努力我才学会补袜子。",
     "targetPhrase": "会",
+    "answerVi": "Bổ ngữ kết quả (结果补语)",
     "options": [
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Trạng ngữ (状语)"
+      "可能补语",
+      "趋向补语",
+      "结果补语",
+      "状语"
     ],
     "answerIndex": 2
   },
@@ -9756,11 +9278,12 @@ window.QUESTIONS = [
     "explanation": "Cụm giới từ「在……方面」đứng đầu câu giới hạn phạm vi cho vị ngữ phía sau → Trạng ngữ (状语).",
     "sentence": "在待人接物的常识方面，我显露惊人的愚笨。",
     "targetPhrase": "在待人接物的常识方面",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Chủ ngữ (主语)",
-      "Trạng ngữ (状语)",
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)"
+      "主语",
+      "状语",
+      "宾语",
+      "定语"
     ],
     "answerIndex": 1
   },
@@ -9774,11 +9297,12 @@ window.QUESTIONS = [
     "explanation": "「生命的」đứng trước danh từ trung tâm「欢悦」để hạn định ý nghĩa → Định ngữ (定语).",
     "sentence": "在没有人与人交接的场合，我充满了生命的欢悦。",
     "targetPhrase": "生命的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Chủ ngữ (主语)"
+      "宾语",
+      "定语",
+      "状语",
+      "主语"
     ],
     "answerIndex": 1
   },
@@ -9792,11 +9316,12 @@ window.QUESTIONS = [
     "explanation": "「住」đứng sau động từ「束缚」chỉ kết quả trói chặt không nhúc nhích được → Bổ ngữ kết quả (结果补语).",
     "sentence": "警察冲进屋子里，发现受害人的手脚都被束缚住了。",
     "targetPhrase": "住",
+    "answerVi": "Bổ ngữ kết quả (结果补语)",
     "options": [
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Bổ ngữ khả năng (可能补语)"
+      "结果补语",
+      "趋向补语",
+      "数量补语",
+      "可能补语"
     ],
     "answerIndex": 0
   },
@@ -9810,11 +9335,12 @@ window.QUESTIONS = [
     "explanation": "「太懒散了」đứng sau「过得」miêu tả trạng thái, mức độ của việc sống/trải qua → Bổ ngữ trạng thái (状态补语).",
     "sentence": "你最近过得太懒散了，得赶快约束约束自己。",
     "targetPhrase": "太懒散了",
+    "answerVi": "Bổ ngữ trạng thái (状态补语)",
     "options": [
-      "Bổ ngữ trạng thái (状态补语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ khả năng (可能补语)"
+      "状态补语",
+      "状语",
+      "结果补语",
+      "可能补语"
     ],
     "answerIndex": 0
   },
@@ -9828,11 +9354,12 @@ window.QUESTIONS = [
     "explanation": "「看得出来」có dạng V + 得 + 出来 biểu thị khả năng nhìn ra được → 「得出来」là Bổ ngữ khả năng (可能补语).",
     "sentence": "从他那踌躇的表情可以看得出来，他还没有想好。",
     "targetPhrase": "得出来",
+    "answerVi": "Bổ ngữ khả năng (可能补语)",
     "options": [
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "可能补语",
+      "数量补语",
+      "状态补语",
+      "结果补语"
     ],
     "answerIndex": 0
   },
@@ -9846,11 +9373,12 @@ window.QUESTIONS = [
     "explanation": "「最重要的」đứng trước danh từ「课程」bổ nghĩa cho danh từ đó → Định ngữ (定语).",
     "sentence": "在中国的小学，语文和数学被视为最重要的课程。",
     "targetPhrase": "最重要的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Vị ngữ (谓语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Định ngữ (定语)"
+      "状语",
+      "谓语",
+      "状态补语",
+      "定语"
     ],
     "answerIndex": 3
   },
@@ -10153,249 +9681,6 @@ window.QUESTIONS = [
       "朝阳"
     ],
     "answerIndex": 3
-  },
-  {
-    "id": "L7-exp-001",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 133,
-    "needs_review": false,
-    "explanation": "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
-    "prompt": "Phân biệt sự khác nhau về nghĩa và cách dùng giữa「屈服」và「服从」",
-    "referenceAnswer": "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
-    "acceptedKeywords": [
-      "ap luc",
-      "tieu cuc",
-      "trung tinh",
-      "tan ngu",
-      "yu",
-      "于",
-      "menh lenh"
-    ]
-  },
-  {
-    "id": "L7-exp-002",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 134,
-    "needs_review": false,
-    "explanation": "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
-    "prompt": "Phân biệt sự khác nhau về nghĩa giữa「险峻」và「险恶」",
-    "referenceAnswer": "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
-    "acceptedKeywords": [
-      "nui",
-      "cao",
-      "doc",
-      "hung hiem",
-      "benh tinh",
-      "hoan canh",
-      "gian ac"
-    ]
-  },
-  {
-    "id": "L7-exp-003",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 135,
-    "needs_review": false,
-    "explanation": "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
-    "prompt": "Phân biệt sự khác nhau giữa「摸索」và「探索」",
-    "referenceAnswer": "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
-    "acceptedKeywords": [
-      "do dam",
-      "phuong huong",
-      "kinh nghiem",
-      "nghien cuu sau",
-      "ao bi",
-      "quy luat"
-    ]
-  },
-  {
-    "id": "L7-exp-004",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 135,
-    "needs_review": false,
-    "explanation": "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
-    "prompt": "Phân biệt sự khác nhau giữa「历程」và「过程」",
-    "referenceAnswer": "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
-    "acceptedKeywords": [
-      "chang duong",
-      "trang trong",
-      "van viet",
-      "qua khu",
-      "tuong lai",
-      "pham vi rong"
-    ]
-  },
-  {
-    "id": "L7-exp-005",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 136,
-    "needs_review": false,
-    "explanation": "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
-    "prompt": "Giải thích ý nghĩa và cấu trúc của「比起……（来）」",
-    "referenceAnswer": "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
-    "acceptedKeywords": [
-      "so voi",
-      "so sanh",
-      "跟",
-      "相比"
-    ]
-  },
-  {
-    "id": "L7-exp-006",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 137,
-    "needs_review": false,
-    "explanation": "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
-    "prompt": "Giải thích ý nghĩa và hai cách kết hợp của「无比」trong bài",
-    "referenceAnswer": "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
-    "acceptedKeywords": [
-      "khong gi sanh bang",
-      "song am tiet",
-      "vo cung",
-      "rat",
-      "tinh tu",
-      "dong tu"
-    ]
-  },
-  {
-    "id": "L7-exp-007",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 137,
-    "needs_review": false,
-    "explanation": "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
-    "prompt": "Giải thích ý nghĩa và sắc thái biểu cảm của「非凡」",
-    "referenceAnswer": "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
-    "acceptedKeywords": [
-      "tinh tu",
-      "tich cuc",
-      "phi thuong",
-      "khac thuong",
-      "vuot troi"
-    ]
-  },
-  {
-    "id": "L7-exp-008",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 137,
-    "needs_review": false,
-    "explanation": "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
-    "prompt": "Giải thích ý nghĩa và đặc điểm của cấu trúc「V1了V2，V2了V1」（như「结了落，落了结」）",
-    "referenceAnswer": "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
-    "acceptedKeywords": [
-      "luan phien",
-      "lap di lap lai",
-      "hoan thanh",
-      "don am tiet",
-      "dong tu"
-    ]
-  },
-  {
-    "id": "L7-exp-009",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 138,
-    "needs_review": false,
-    "explanation": "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
-    "prompt": "Giải thích cách dùng lượng từ「枚」",
-    "referenceAnswer": "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
-    "acceptedKeywords": [
-      "luong tu",
-      "vat nho",
-      "vu khi",
-      "van viet",
-      "trang trong",
-      "个"
-    ]
-  },
-  {
-    "id": "L7-exp-010",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 138,
-    "needs_review": false,
-    "explanation": "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
-    "prompt": "Giải thích ý nghĩa của phó từ「一时」và từ liên kết「一时半会儿」",
-    "referenceAnswer": "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
-    "acceptedKeywords": [
-      "pho tu",
-      "thoi gian ngan",
-      "tam thoi",
-      "choc lat",
-      "khau ngu"
-    ]
-  },
-  {
-    "id": "L7-exp-011",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 133,
-    "needs_review": false,
-    "explanation": "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
-    "prompt": "Giải thích quán dụng ngữ「耍小聪明」theo chú thích ① của bài",
-    "referenceAnswer": "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
-    "acceptedKeywords": [
-      "quan dung ngu",
-      "loi ich ca nhan",
-      "muu meo",
-      "tieu cuc",
-      "khon vat"
-    ]
-  },
-  {
-    "id": "L7-exp-012",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 133,
-    "needs_review": false,
-    "explanation": "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
-    "prompt": "Giải thích xuất xứ và hình ảnh của câu thơ「千山鸟飞绝，万径人踪灭」",
-    "referenceAnswer": "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
-    "acceptedKeywords": [
-      "lieu tong nguyen",
-      "duong",
-      "giang tuyet",
-      "mua dong",
-      "chim",
-      "dau chan"
-    ]
-  },
-  {
-    "id": "L7-exp-013",
-    "lesson": 7,
-    "type": "explain",
-    "source": "pdf",
-    "page": 133,
-    "needs_review": false,
-    "explanation": "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
-    "prompt": "Giải thích điển cố và ý nghĩa của từ「南柯」trong bài",
-    "referenceAnswer": "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
-    "acceptedKeywords": [
-      "nam kha",
-      "giac mong",
-      "to kien",
-      "danh loi",
-      "cong coc",
-      "南柯一梦"
-    ]
   },
   {
     "id": "L7-err-001",
@@ -11132,11 +10417,12 @@ window.QUESTIONS = [
     "explanation": "「传说中神奇的」đứng trước và bổ nghĩa cho danh từ trung tâm「仙果」, làm định ngữ.",
     "sentence": "他们一起去寻找传说中神奇的仙果。",
     "targetPhrase": "传说中神奇的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Chủ ngữ (主语)",
-      "Tân ngữ (宾语)"
+      "定语",
+      "状语",
+      "主语",
+      "宾语"
     ],
     "answerIndex": 0
   },
@@ -11150,11 +10436,12 @@ window.QUESTIONS = [
     "explanation": "「耐心地」đứng trước động từ「等待」để miêu tả trạng thái của hành động, làm trạng ngữ.",
     "sentence": "“每个人”决定留在渔村，耐心地等待，等待。",
     "targetPhrase": "耐心地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Định ngữ (定语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Tân ngữ (宾语)"
+      "状语",
+      "定语",
+      "状态补语",
+      "宾语"
     ],
     "answerIndex": 0
   },
@@ -11168,11 +10455,12 @@ window.QUESTIONS = [
     "explanation": "「成碎片」đứng ngay sau động từ「撕」để chỉ kết quả của hành động xé, làm bổ ngữ kết quả.",
     "sentence": "寒风把他们的衣服撕成碎片。",
     "targetPhrase": "成碎片",
+    "answerVi": "Bổ ngữ kết quả (结果补语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "宾语",
+      "趋向补语",
+      "状语",
+      "结果补语"
     ],
     "answerIndex": 3
   },
@@ -11186,11 +10474,12 @@ window.QUESTIONS = [
     "explanation": "「长期的劳累奔波」là chủ thể gây ra kết quả ở đầu câu trước động từ「使」, làm chủ ngữ.",
     "sentence": "长期的劳累奔波使四人面黄肌瘦，瘦骨嶙峋。",
     "targetPhrase": "长期的劳累奔波",
+    "answerVi": "Chủ ngữ (主语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Trạng ngữ (状语)",
-      "Định ngữ (定语)",
-      "Chủ ngữ (主语)"
+      "宾语",
+      "状语",
+      "定语",
+      "主语"
     ],
     "answerIndex": 3
   },
@@ -11204,11 +10493,12 @@ window.QUESTIONS = [
     "explanation": "「毅然决然地」có trợ từ「地」đứng trước động từ「上了路」, làm trạng ngữ.",
     "sentence": "“没有人”毅然决然地上了路。",
     "targetPhrase": "毅然决然地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Định ngữ (定语)"
+      "谓语",
+      "状语",
+      "状态补语",
+      "定语"
     ],
     "answerIndex": 1
   },
@@ -11222,11 +10512,12 @@ window.QUESTIONS = [
     "explanation": "「失去了知觉」đứng sau「苍老得」để miêu tả mức độ/trạng thái già nua, làm bổ ngữ trạng thái.",
     "sentence": "他的手和脸已苍老得失去了知觉。",
     "targetPhrase": "失去了知觉",
+    "answerVi": "Bổ ngữ trạng thái (状态补语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ trạng thái (状态补语)"
+      "宾语",
+      "可能补语",
+      "结果补语",
+      "状态补语"
     ],
     "answerIndex": 3
   },
@@ -11240,11 +10531,12 @@ window.QUESTIONS = [
     "explanation": "「一枚软果」đứng sau động từ「摘下」, là đối tượng chịu tác động của hành động hái, làm tân ngữ.",
     "sentence": "他吃力地摘下一枚软果。",
     "targetPhrase": "一枚软果",
+    "answerVi": "Tân ngữ (宾语)",
     "options": [
-      "Định ngữ (定语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Chủ ngữ (主语)",
-      "Tân ngữ (宾语)"
+      "定语",
+      "数量补语",
+      "主语",
+      "宾语"
     ],
     "answerIndex": 3
   },
@@ -11258,11 +10550,12 @@ window.QUESTIONS = [
     "explanation": "「清晰地」bổ nghĩa cho động từ「看见」, làm trạng ngữ.",
     "sentence": "他清晰地看见果树成行，花红草绿。",
     "targetPhrase": "清晰地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)"
+      "谓语",
+      "状态补语",
+      "定语",
+      "状语"
     ],
     "answerIndex": 3
   },
@@ -11276,11 +10569,12 @@ window.QUESTIONS = [
     "explanation": "「下去」đứng sau động từ「坚持」chỉ sự tiếp diễn của hành động, làm bổ ngữ xu hướng.",
     "sentence": "不管遇到多大的压力，我们都会坚持下去，绝不屈服。",
     "targetPhrase": "下去",
+    "answerVi": "Bổ ngữ xu hướng (趋向补语)",
     "options": [
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ khả năng (可能补语)",
-      "Tân ngữ (宾语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "趋向补语",
+      "可能补语",
+      "宾语",
+      "结果补语"
     ],
     "answerIndex": 0
   },
@@ -11294,11 +10588,12 @@ window.QUESTIONS = [
     "explanation": "「十分钟」đứng sau động từ「写了」chỉ thời lượng kéo dài của hành động viết, làm bổ ngữ số lượng (thời lượng).",
     "sentence": "她擦了写，写了擦，一句话足足写了十分钟。",
     "targetPhrase": "十分钟",
+    "answerVi": "Bổ ngữ số lượng (数量补语)",
     "options": [
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ số lượng (数量补语)",
-      "Tân ngữ (宾语)"
+      "定语",
+      "状语",
+      "数量补语",
+      "宾语"
     ],
     "answerIndex": 2
   },
@@ -11312,11 +10607,12 @@ window.QUESTIONS = [
     "explanation": "「不透」trong「猜不透」dùng cấu trúc「V + 不 + kết quả」biểu thị không thể đoán thấu, làm bổ ngữ khả năng.",
     "sentence": "吴越试探地瞧着芳芳，一时猜不透芳芳心里的谜。",
     "targetPhrase": "不透",
+    "answerVi": "Bổ ngữ khả năng (可能补语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "状语",
+      "可能补语",
+      "状态补语",
+      "结果补语"
     ],
     "answerIndex": 1
   },
@@ -11330,11 +10626,12 @@ window.QUESTIONS = [
     "explanation": "「巧克力的生产制作过程」đứng sau động từ「了解了」, là đối tượng của hành động tìm hiểu, làm tân ngữ.",
     "sentence": "在这家工厂里，我们了解了巧克力的生产制作过程。",
     "targetPhrase": "巧克力的生产制作过程",
+    "answerVi": "Tân ngữ (宾语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Định ngữ (定语)",
-      "Tân ngữ (宾语)",
-      "Chủ ngữ (主语)"
+      "状语",
+      "定语",
+      "宾语",
+      "主语"
     ],
     "answerIndex": 2
   },
@@ -11348,11 +10645,12 @@ window.QUESTIONS = [
     "explanation": "「公司的」đứng trước và giới hạn phạm vi cho danh từ「安排」, làm định ngữ.",
     "sentence": "李先生服从公司的安排，调换了工作岗位。",
     "targetPhrase": "公司的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Chủ ngữ (主语)",
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)"
+      "状语",
+      "主语",
+      "宾语",
+      "定语"
     ],
     "answerIndex": 3
   },
@@ -11366,11 +10664,12 @@ window.QUESTIONS = [
     "explanation": "Trong cụm chủ-vị「心智平平」, tính từ「平平」nêu đặc điểm của chủ ngữ「心智」, làm vị ngữ.",
     "sentence": "“每个人”心智平平，他希望更加聪明。",
     "targetPhrase": "平平",
+    "answerVi": "Vị ngữ (谓语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Trạng ngữ (状语)",
-      "Tân ngữ (宾语)",
-      "Định ngữ (定语)"
+      "谓语",
+      "状语",
+      "宾语",
+      "定语"
     ],
     "answerIndex": 0
   },
@@ -11653,238 +10952,6 @@ window.QUESTIONS = [
       "夸夸其谈"
     ],
     "answerIndex": 1
-  },
-  {
-    "id": "L8-exp-001",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 153,
-    "needs_review": false,
-    "explanation": "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
-    "prompt": "Phân biệt ý nghĩa và cách dùng của「完满」「完美」「完备」.",
-    "referenceAnswer": "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
-    "acceptedKeywords": [
-      "vien man",
-      "khong khuyet diem",
-      "day du",
-      "cong viec",
-      "hinh thuc",
-      "thiet bi",
-      "thu tuc",
-      "trung tinh"
-    ]
-  },
-  {
-    "id": "L8-exp-002",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 154,
-    "needs_review": false,
-    "explanation": "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
-    "prompt": "Phân biệt ý nghĩa và cách dùng của「信赖」「信任」「相信」.",
-    "referenceAnswer": "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
-    "acceptedKeywords": [
-      "tin tuong",
-      "dua vao",
-      "giao pho",
-      "ban than",
-      "su vat",
-      "tan ngu",
-      "van viet",
-      "khau ngu"
-    ]
-  },
-  {
-    "id": "L8-exp-003",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 154,
-    "needs_review": false,
-    "explanation": "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ.",
-    "prompt": "Phân biệt sự khác nhau giữa「回想」và「回忆」.",
-    "referenceAnswer": "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ.",
-    "acceptedKeywords": [
-      "qua khu",
-      "ngu nghia",
-      "co y thuc",
-      "danh tu",
-      "dong tu",
-      "nho lai"
-    ]
-  },
-  {
-    "id": "L8-exp-004",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 155,
-    "needs_review": false,
-    "explanation": "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
-    "prompt": "Giải thích ý nghĩa và cách dùng của cấu trúc「只要X，（就）不愁Y」, so sánh với「只要……，就……」.",
-    "referenceAnswer": "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
-    "acceptedKeywords": [
-      "dieu kien",
-      "khong lo",
-      "phu dinh",
-      "lo ngai",
-      "只要",
-      "不愁"
-    ]
-  },
-  {
-    "id": "L8-exp-005",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 155,
-    "needs_review": false,
-    "explanation": "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
-    "prompt": "Giải thích ý nghĩa và sắc thái biểu cảm của phó từ「一味」.",
-    "referenceAnswer": "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
-    "acceptedKeywords": [
-      "pho tu",
-      "mot muc",
-      "co chap",
-      "khong thay doi",
-      "nghia xau",
-      "biem nghia"
-    ]
-  },
-  {
-    "id": "L8-exp-006",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 156,
-    "needs_review": false,
-    "explanation": "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
-    "prompt": "Giải thích cách dùng của lượng từ「分」trong câu「虽然它有那么一分义气」.",
-    "referenceAnswer": "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
-    "acceptedKeywords": [
-      "luong tu",
-      "muc do",
-      "phan tram",
-      "10",
-      "so tu",
-      "几"
-    ]
-  },
-  {
-    "id": "L8-exp-007",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 156,
-    "needs_review": false,
-    "explanation": "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
-    "prompt": "Giải thích ý nghĩa và cách dùng của phó từ「照例」.",
-    "referenceAnswer": "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
-    "acceptedKeywords": [
-      "pho tu",
-      "thong le",
-      "thuong le",
-      "thoi quen",
-      "cum dong tu"
-    ]
-  },
-  {
-    "id": "L8-exp-008",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 157,
-    "needs_review": false,
-    "explanation": "「予」là động từ nghĩa là cho/trao, còn「不予」là dạng phủ định (không cho, không chấp nhận, không giải quyết), dùng trong văn viết trang trọng. Các kết hợp thường gặp: 不予解释 (không giải thích), 不予考虑 (không xem xét), 不予通报 (không thông báo), 不予理睬 (không đoái hoài), 不予答复 (không trả lời), 不予批准 (không phê duyệt).",
-    "prompt": "Giải thích cách dùng của「不予」và nêu một số cụm kết hợp thường gặp.",
-    "referenceAnswer": "「予」là động từ nghĩa là cho/trao, còn「不予」là dạng phủ định (không cho, không chấp nhận, không giải quyết), dùng trong văn viết trang trọng. Các kết hợp thường gặp: 不予解释 (không giải thích), 不予考虑 (không xem xét), 不予通报 (không thông báo), 不予理睬 (không đoái hoài), 不予答复 (không trả lời), 不予批准 (không phê duyệt).",
-    "acceptedKeywords": [
-      "phu dinh",
-      "khong cho",
-      "van viet",
-      "不予理睬",
-      "不予考虑",
-      "不予批准"
-    ]
-  },
-  {
-    "id": "L8-exp-009",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 157,
-    "needs_review": false,
-    "explanation": "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
-    "prompt": "Giải thích cách dùng của「不得」đặt sau động từ hoặc tính từ.",
-    "referenceAnswer": "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
-    "acceptedKeywords": [
-      "sau dong tu",
-      "tinh tu",
-      "khong the",
-      "khong duoc",
-      "khong thich hop",
-      "tan ngu"
-    ]
-  },
-  {
-    "id": "L8-exp-010",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 152,
-    "needs_review": false,
-    "explanation": "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác.",
-    "prompt": "Giải thích ý nghĩa của thành ngữ/tục ngữ「这山望着那山高」.",
-    "referenceAnswer": "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác.",
-    "acceptedKeywords": [
-      "khong hai long",
-      "hoan canh",
-      "hien tai",
-      "nguong mo",
-      "nguoi khac",
-      "nui nay",
-      "nui no"
-    ]
-  },
-  {
-    "id": "L8-exp-011",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 152,
-    "needs_review": false,
-    "explanation": "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
-    "prompt": "Giải thích ý nghĩa và điển cố của thành ngữ「克绍箕裘」.",
-    "referenceAnswer": "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
-    "acceptedKeywords": [
-      "ke thua",
-      "su nghiep",
-      "cha ong",
-      "礼记",
-      "tu de den kho"
-    ]
-  },
-  {
-    "id": "L8-exp-012",
-    "lesson": 8,
-    "type": "explain",
-    "source": "pdf",
-    "page": 151,
-    "needs_review": false,
-    "explanation": "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
-    "prompt": "Giải thích nghĩa gốc và nghĩa bóng của từ「反哺」.",
-    "referenceAnswer": "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
-    "acceptedKeywords": [
-      "qua",
-      "kiem moi",
-      "mom tra",
-      "con cai",
-      "phung duong",
-      "bao hieu",
-      "cha me"
-    ]
   },
   {
     "id": "L8-err-001",
@@ -12600,11 +11667,12 @@ window.QUESTIONS = [
     "explanation": "「每一行」đứng trước động từ「有」, là đối tượng được trần thuật nên làm Chủ ngữ (主语).",
     "sentence": "每一行都有它的艰难困苦。",
     "targetPhrase": "每一行",
+    "answerVi": "Chủ ngữ (主语)",
     "options": [
-      "Định ngữ (定语)",
-      "Chủ ngữ (主语)",
-      "Trạng ngữ (状语)",
-      "Tân ngữ (宾语)"
+      "定语",
+      "主语",
+      "状语",
+      "宾语"
     ],
     "answerIndex": 1
   },
@@ -12618,11 +11686,12 @@ window.QUESTIONS = [
     "explanation": "「无上」đứng trước bổ nghĩa cho danh từ「乐趣」, nên là Định ngữ (定语).",
     "sentence": "至少一件工作之完满的完成便是无上乐趣。",
     "targetPhrase": "无上",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)"
+      "谓语",
+      "状态补语",
+      "定语",
+      "状语"
     ],
     "answerIndex": 2
   },
@@ -12636,11 +11705,12 @@ window.QUESTIONS = [
     "explanation": "「寸步不离地」đứng trước động từ「跟随」, miêu tả cách thức của hành động, nên là Trạng ngữ (状语).",
     "sentence": "一条瘦狗寸步不离地跟随着他。",
     "targetPhrase": "寸步不离地",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Vị ngữ (谓语)"
+      "定语",
+      "状语",
+      "状态补语",
+      "谓语"
     ],
     "answerIndex": 1
   },
@@ -12654,11 +11724,12 @@ window.QUESTIONS = [
     "explanation": "「很完满」đứng sau「回答得」, đánh giá mức độ/trạng thái của hành động trả lời, là Bổ ngữ trạng thái (状态补语).",
     "sentence": "他对面试官的提问回答得很完满。",
     "targetPhrase": "很完满",
+    "answerVi": "Bổ ngữ trạng thái (状态补语)",
     "options": [
-      "Bổ ngữ kết quả (结果补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Trạng ngữ (状语)",
-      "Định ngữ (定语)"
+      "结果补语",
+      "状态补语",
+      "状语",
+      "定语"
     ],
     "answerIndex": 1
   },
@@ -12672,11 +11743,12 @@ window.QUESTIONS = [
     "explanation": "Cụm giới từ「在欢快的乐曲声中」đứng trước động từ trung tâm「结束」, chỉ bối cảnh diễn ra hành động, làm Trạng ngữ (状语).",
     "sentence": "本届奥运会的开幕式在欢快的乐曲声中完满地结束了。",
     "targetPhrase": "在欢快的乐曲声中",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Chủ ngữ (主语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Tân ngữ (宾语)"
+      "主语",
+      "定语",
+      "状语",
+      "宾语"
     ],
     "answerIndex": 2
   },
@@ -12690,11 +11762,12 @@ window.QUESTIONS = [
     "explanation": "「到」đứng ngay sau động từ「跑」biểu thị kết quả đạt tới đích (终点), là Bổ ngữ kết quả (结果补语).",
     "sentence": "明天的马拉松比赛我一定能跑到终点，我相信自己。",
     "targetPhrase": "到",
+    "answerVi": "Bổ ngữ kết quả (结果补语)",
     "options": [
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Vị ngữ (谓语)",
-      "Bổ ngữ xu hướng (趋向补语)"
+      "可能补语",
+      "结果补语",
+      "谓语",
+      "趋向补语"
     ],
     "answerIndex": 1
   },
@@ -12708,11 +11781,12 @@ window.QUESTIONS = [
     "explanation": "「甜蜜的回忆」đứng sau động từ「唤起了」, là đối tượng chịu tác động của hành động, làm Tân ngữ (宾语).",
     "sentence": "大海唤起了我甜蜜的回忆。",
     "targetPhrase": "甜蜜的回忆",
+    "answerVi": "Tân ngữ (宾语)",
     "options": [
-      "Định ngữ (定语)",
-      "Vị ngữ (谓语)",
-      "Tân ngữ (宾语)",
-      "Chủ ngữ (主语)"
+      "定语",
+      "谓语",
+      "宾语",
+      "主语"
     ],
     "answerIndex": 2
   },
@@ -12726,11 +11800,12 @@ window.QUESTIONS = [
     "explanation": "「学不会」có cấu trúc động từ +「不」+ bổ ngữ kết quả, nên「不会」là Bổ ngữ khả năng (可能补语).",
     "sentence": "只要你下功夫，就不愁学不会。",
     "targetPhrase": "不会",
+    "answerVi": "Bổ ngữ khả năng (可能补语)",
     "options": [
-      "Bổ ngữ khả năng (可能补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Trạng ngữ (状语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "可能补语",
+      "状态补语",
+      "状语",
+      "结果补语"
     ],
     "answerIndex": 0
   },
@@ -12744,11 +11819,12 @@ window.QUESTIONS = [
     "explanation": "Phó từ「照例」bổ nghĩa cho cụm động từ phía sau, làm Trạng ngữ (状语).",
     "sentence": "十一月下旬的一天，爷爷照例一早起了床，去练太极拳。",
     "targetPhrase": "照例",
+    "answerVi": "Trạng ngữ (状语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Chủ ngữ (主语)"
+      "谓语",
+      "定语",
+      "状语",
+      "主语"
     ],
     "answerIndex": 2
   },
@@ -12762,11 +11838,12 @@ window.QUESTIONS = [
     "explanation": "「多次」đứng sau động từ「反映了」chỉ số lần thực hiện hành động, là Bổ ngữ số lượng (数量补语).",
     "sentence": "关于这个问题我们反映了多次，但有关部门不予理睬。",
     "targetPhrase": "多次",
+    "answerVi": "Bổ ngữ số lượng (数量补语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Bổ ngữ kết quả (结果补语)",
-      "Định ngữ (定语)",
-      "Bổ ngữ số lượng (数量补语)"
+      "宾语",
+      "结果补语",
+      "定语",
+      "数量补语"
     ],
     "answerIndex": 3
   },
@@ -12780,11 +11857,12 @@ window.QUESTIONS = [
     "explanation": "「出来」đứng sau「捧茶」biểu thị phương hướng di chuyển từ trong ra ngoài, là Bổ ngữ xu hướng (趋向补语).",
     "sentence": "照例有两位衣服破敝的老妇捧茶出来。",
     "targetPhrase": "出来",
+    "answerVi": "Bổ ngữ xu hướng (趋向补语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Bổ ngữ xu hướng (趋向补语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Bổ ngữ kết quả (结果补语)"
+      "谓语",
+      "趋向补语",
+      "状态补语",
+      "结果补语"
     ],
     "answerIndex": 1
   },
@@ -12798,11 +11876,12 @@ window.QUESTIONS = [
     "explanation": "「一味守旧的」đứng trước và bổ nghĩa cho danh từ trung tâm「人」, làm Định ngữ (定语).",
     "sentence": "他批评了那些一味守旧的人。",
     "targetPhrase": "一味守旧的",
+    "answerVi": "Định ngữ (定语)",
     "options": [
-      "Vị ngữ (谓语)",
-      "Định ngữ (定语)",
-      "Trạng ngữ (状语)",
-      "Tân ngữ (宾语)"
+      "谓语",
+      "定语",
+      "状语",
+      "宾语"
     ],
     "answerIndex": 1
   },
@@ -12816,11 +11895,12 @@ window.QUESTIONS = [
     "explanation": "Cụm tính từ「相当完备」miêu tả tính chất của chủ ngữ「我们大学图书馆收藏的报刊资料」, làm Vị ngữ (谓语).",
     "sentence": "我们大学图书馆收藏的报刊资料相当完备。",
     "targetPhrase": "相当完备",
+    "answerVi": "Vị ngữ (谓语)",
     "options": [
-      "Tân ngữ (宾语)",
-      "Chủ ngữ (主语)",
-      "Vị ngữ (谓语)",
-      "Định ngữ (定语)"
+      "宾语",
+      "主语",
+      "谓语",
+      "定语"
     ],
     "answerIndex": 2
   },
@@ -12834,12 +11914,4750 @@ window.QUESTIONS = [
     "explanation": "Cụm chủ-vị「你能克服困难」đứng sau động từ「相信」, làm Tân ngữ (宾语) của câu.",
     "sentence": "我们都相信你能克服困难。",
     "targetPhrase": "你能克服困难",
+    "answerVi": "Tân ngữ (宾语)",
     "options": [
-      "Trạng ngữ (状语)",
-      "Bổ ngữ trạng thái (状态补语)",
-      "Chủ ngữ (主语)",
-      "Tân ngữ (宾语)"
+      "状语",
+      "状态补语",
+      "主语",
+      "宾语"
     ],
     "answerIndex": 3
+  },
+  {
+    "id": "L1-exp-001",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 2,
+    "needs_review": false,
+    "explanation": "苦思冥想 (kǔ sī míng xiǎng): Vắt óc suy nghĩ, suy nghĩ sâu xa. Cách diễn đạt dễ hơn: 非常努力地想办法.",
+    "prompt": "苦思冥想",
+    "phrase": "苦思冥想",
+    "pinyin": "kǔ sī míng xiǎng",
+    "meaningVi": "Vắt óc suy nghĩ, suy nghĩ sâu xa",
+    "simpleZh": "非常努力地想办法",
+    "referenceAnswer": "Vắt óc suy nghĩ, suy nghĩ sâu xa (非常努力地想办法)",
+    "options": [
+      "形容眼泪一滴一滴落下来",
+      "经历了很多苦难和忧愁",
+      "不管怎么样",
+      "非常努力地想办法"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L1-exp-002",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 2,
+    "needs_review": false,
+    "explanation": "饱经忧患 (bǎo jīng yōuhuàn): Trải qua nhiều gian khổ, ưu phiền. Cách diễn đạt dễ hơn: 经历了很多苦难和忧愁.",
+    "prompt": "饱经忧患",
+    "phrase": "饱经忧患",
+    "pinyin": "bǎo jīng yōuhuàn",
+    "meaningVi": "Trải qua nhiều gian khổ, ưu phiền",
+    "simpleZh": "经历了很多苦难和忧愁",
+    "referenceAnswer": "Trải qua nhiều gian khổ, ưu phiền (经历了很多苦难和忧愁)",
+    "options": [
+      "一会儿睁开，一会儿闭上",
+      "经历了很多苦难和忧愁",
+      "形容眼泪一滴一滴落下来",
+      "非常努力地想办法"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-003",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 2,
+    "needs_review": false,
+    "explanation": "一张一合 (yī zhāng yī hé): Lúc mở lúc khép, chớp mở liên tục. Cách diễn đạt dễ hơn: 一会儿睁开，一会儿闭上.",
+    "prompt": "一张一合",
+    "phrase": "一张一合",
+    "pinyin": "yī zhāng yī hé",
+    "meaningVi": "Lúc mở lúc khép, chớp mở liên tục",
+    "simpleZh": "一会儿睁开，一会儿闭上",
+    "referenceAnswer": "Lúc mở lúc khép, chớp mở liên tục (一会儿睁开，一会儿闭上)",
+    "options": [
+      "不管怎么样",
+      "经历了很多苦难和忧愁",
+      "一会儿睁开，一会儿闭上",
+      "形容眼泪一滴一滴落下来"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L1-exp-004",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 2,
+    "needs_review": false,
+    "explanation": "神神秘秘 (shénshén mìmì): Thần bí, ra vẻ bí mật. Cách diễn đạt dễ hơn: 显得很神秘的样子.",
+    "prompt": "神神秘秘",
+    "phrase": "神神秘秘",
+    "pinyin": "shénshén mìmì",
+    "meaningVi": "Thần bí, ra vẻ bí mật",
+    "simpleZh": "显得很神秘的样子",
+    "referenceAnswer": "Thần bí, ra vẻ bí mật (显得很神秘的样子)",
+    "options": [
+      "一点儿也不知道",
+      "显得很神秘的样子",
+      "用尽一切办法",
+      "非常着急、匆匆忙忙"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-005",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 2,
+    "needs_review": false,
+    "explanation": "许许多多 (xǔxǔ duōduō): Rất nhiều, vô số. Cách diễn đạt dễ hơn: 非常多，数不清.",
+    "prompt": "许许多多",
+    "phrase": "许许多多",
+    "pinyin": "xǔxǔ duōduō",
+    "meaningVi": "Rất nhiều, vô số",
+    "simpleZh": "非常多，数不清",
+    "referenceAnswer": "Rất nhiều, vô số (非常多，数不清)",
+    "options": [
+      "用尽一切办法",
+      "非常着急、匆匆忙忙",
+      "非常多，数不清",
+      "一点儿也不知道"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L1-exp-006",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "全然不知 (quánrán bù zhī): Hoàn toàn không hay biết gì. Cách diễn đạt dễ hơn: 一点儿也不知道.",
+    "prompt": "全然不知",
+    "phrase": "全然不知",
+    "pinyin": "quánrán bù zhī",
+    "meaningVi": "Hoàn toàn không hay biết gì",
+    "simpleZh": "一点儿也不知道",
+    "referenceAnswer": "Hoàn toàn không hay biết gì (一点儿也不知道)",
+    "options": [
+      "非常努力地想办法",
+      "显得很神秘的样子",
+      "非常着急、匆匆忙忙",
+      "一点儿也不知道"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L1-exp-007",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "无论如何 (wúlùn rúhé): Dù thế nào đi nữa, bất kể ra sao. Cách diễn đạt dễ hơn: 不管怎么样.",
+    "prompt": "无论如何",
+    "phrase": "无论如何",
+    "pinyin": "wúlùn rúhé",
+    "meaningVi": "Dù thế nào đi nữa, bất kể ra sao",
+    "simpleZh": "不管怎么样",
+    "referenceAnswer": "Dù thế nào đi nữa, bất kể ra sao (不管怎么样)",
+    "options": [
+      "一点儿也不知道",
+      "不管怎么样",
+      "一会儿睁开，一会儿闭上",
+      "非常努力地想办法"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-008",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "想尽办法 (xiǎng jìn bànfǎ): Nghĩ hết mọi cách. Cách diễn đạt dễ hơn: 用尽一切办法.",
+    "prompt": "想尽办法",
+    "phrase": "想尽办法",
+    "pinyin": "xiǎng jìn bànfǎ",
+    "meaningVi": "Nghĩ hết mọi cách",
+    "simpleZh": "用尽一切办法",
+    "referenceAnswer": "Nghĩ hết mọi cách (用尽一切办法)",
+    "options": [
+      "一点儿也不知道",
+      "非常多，数不清",
+      "显得很神秘的样子",
+      "用尽一切办法"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L1-exp-009",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 6,
+    "needs_review": false,
+    "explanation": "急急忙忙 (jíjí mángmáng): Vội vội vàng vàng, hấp tấp. Cách diễn đạt dễ hơn: 非常着急、匆匆忙忙.",
+    "prompt": "急急忙忙",
+    "phrase": "急急忙忙",
+    "pinyin": "jíjí mángmáng",
+    "meaningVi": "Vội vội vàng vàng, hấp tấp",
+    "simpleZh": "非常着急、匆匆忙忙",
+    "referenceAnswer": "Vội vội vàng vàng, hấp tấp (非常着急、匆匆忙忙)",
+    "options": [
+      "显得很神秘的样子",
+      "非常着急、匆匆忙忙",
+      "用尽一切办法",
+      "非常努力地想办法"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-010",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "吧嗒吧嗒 (bādā bādā): Tí tách, lã chã (tiếng nước mắt rơi). Cách diễn đạt dễ hơn: 形容眼泪一滴一滴落下来.",
+    "prompt": "吧嗒吧嗒",
+    "phrase": "吧嗒吧嗒",
+    "pinyin": "bādā bādā",
+    "meaningVi": "Tí tách, lã chã (tiếng nước mắt rơi)",
+    "simpleZh": "形容眼泪一滴一滴落下来",
+    "referenceAnswer": "Tí tách, lã chã (tiếng nước mắt rơi) (形容眼泪一滴一滴落下来)",
+    "options": [
+      "一会儿睁开，一会儿闭上",
+      "经历了很多苦难和忧愁",
+      "不管怎么样",
+      "形容眼泪一滴一滴落下来"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-001",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "一无所有 (yī wú suǒ yǒu): Không có gì cả, trắng tay. Cách diễn đạt dễ hơn: 什么都没有.",
+    "prompt": "一无所有",
+    "phrase": "一无所有",
+    "pinyin": "yī wú suǒ yǒu",
+    "meaningVi": "Không có gì cả, trắng tay",
+    "simpleZh": "什么都没有",
+    "referenceAnswer": "Không có gì cả, trắng tay (什么都没有)",
+    "options": [
+      "字数很多的大作品",
+      "什么都没有",
+      "非常华丽高大",
+      "声音响亮有节奏"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L6-exp-002",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "摇摇摆摆 (yáoyáo bǎibǎi): Lắc lư, đi đứng không vững. Cách diễn đạt dễ hơn: 晃来晃去 / 走得不稳.",
+    "prompt": "摇摇摆摆",
+    "phrase": "摇摇摆摆",
+    "pinyin": "yáoyáo bǎibǎi",
+    "meaningVi": "Lắc lư, đi đứng không vững",
+    "simpleZh": "晃来晃去 / 走得不稳",
+    "referenceAnswer": "Lắc lư, đi đứng không vững (晃来晃去 / 走得不稳)",
+    "options": [
+      "什么都没有",
+      "字数很多的大作品",
+      "晃来晃去 / 走得不稳",
+      "声音响亮有节奏"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-003",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "自耕自织 (zì gēng zì zhī): Tự cày tự dệt (tự cung tự cấp). Cách diễn đạt dễ hơn: 自己种地、自己织布.",
+    "prompt": "自耕自织",
+    "phrase": "自耕自织",
+    "pinyin": "zì gēng zì zhī",
+    "meaningVi": "Tự cày tự dệt (tự cung tự cấp)",
+    "simpleZh": "自己种地、自己织布",
+    "referenceAnswer": "Tự cày tự dệt (tự cung tự cấp) (自己种地、自己织布)",
+    "options": [
+      "非常华丽高大",
+      "晃来晃去 / 走得不稳",
+      "自己种地、自己织布",
+      "声音响亮有节奏"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-004",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "洋洋大作 (yángyáng dàzuò): Tác phẩm lớn, chữ nghĩa đồ sộ. Cách diễn đạt dễ hơn: 字数很多的大作品.",
+    "prompt": "洋洋大作",
+    "phrase": "洋洋大作",
+    "pinyin": "yángyáng dàzuò",
+    "meaningVi": "Tác phẩm lớn, chữ nghĩa đồ sộ",
+    "simpleZh": "字数很多的大作品",
+    "referenceAnswer": "Tác phẩm lớn, chữ nghĩa đồ sộ (字数很多的大作品)",
+    "options": [
+      "非常华丽高大",
+      "声音响亮有节奏",
+      "字数很多的大作品",
+      "什么都没有"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-005",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "富丽堂皇 (fùlì tánghuáng): Tráng lệ, huy hoàng, lộng lẫy. Cách diễn đạt dễ hơn: 非常华丽高大.",
+    "prompt": "富丽堂皇",
+    "phrase": "富丽堂皇",
+    "pinyin": "fùlì tánghuáng",
+    "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy",
+    "simpleZh": "非常华丽高大",
+    "referenceAnswer": "Tráng lệ, huy hoàng, lộng lẫy (非常华丽高大)",
+    "options": [
+      "声音响亮有节奏",
+      "非常华丽高大",
+      "晃来晃去 / 走得不稳",
+      "字数很多的大作品"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L6-exp-006",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "音韵铿锵 (yīnyùn kēngqiāng): Âm điệu vang dội, nhịp nhàng. Cách diễn đạt dễ hơn: 声音响亮有节奏.",
+    "prompt": "音韵铿锵",
+    "phrase": "音韵铿锵",
+    "pinyin": "yīnyùn kēngqiāng",
+    "meaningVi": "Âm điệu vang dội, nhịp nhàng",
+    "simpleZh": "声音响亮有节奏",
+    "referenceAnswer": "Âm điệu vang dội, nhịp nhàng (声音响亮有节奏)",
+    "options": [
+      "自己种地、自己织布",
+      "什么都没有",
+      "声音响亮有节奏",
+      "非常华丽高大"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-007",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "总而言之 (zǒng ér yán zhī): Nói tóm lại. Cách diễn đạt dễ hơn: 总的来说 / 总之.",
+    "prompt": "总而言之",
+    "phrase": "总而言之",
+    "pinyin": "zǒng ér yán zhī",
+    "meaningVi": "Nói tóm lại",
+    "simpleZh": "总的来说 / 总之",
+    "referenceAnswer": "Nói tóm lại (总的来说 / 总之)",
+    "options": [
+      "声音响亮有节奏",
+      "跟人打交道 / 与人相处",
+      "自己种地、自己织布",
+      "总的来说 / 总之"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-008",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 4,
+    "needs_review": false,
+    "explanation": "待人接物 (dài rén jiē wù): Đối nhân xử thế. Cách diễn đạt dễ hơn: 跟人打交道 / 与人相处.",
+    "prompt": "待人接物",
+    "phrase": "待人接物",
+    "pinyin": "dài rén jiē wù",
+    "meaningVi": "Đối nhân xử thế",
+    "simpleZh": "跟人打交道 / 与人相处",
+    "referenceAnswer": "Đối nhân xử thế (跟人打交道 / 与人相处)",
+    "options": [
+      "跟人打交道 / 与人相处",
+      "总的来说 / 总之",
+      "晃来晃去 / 走得不稳",
+      "非常华丽高大"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-001",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "心智平平 (xīnzhì píngpíng): Trí tuệ tầm thường. Cách diễn đạt dễ hơn: 智力很普通.",
+    "prompt": "心智平平",
+    "phrase": "心智平平",
+    "pinyin": "xīnzhì píngpíng",
+    "meaningVi": "Trí tuệ tầm thường",
+    "simpleZh": "智力很普通",
+    "referenceAnswer": "Trí tuệ tầm thường (智力很普通)",
+    "options": [
+      "没有光彩，没精神",
+      "脸色发黄，身体很瘦",
+      "非常热闹",
+      "智力很普通"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-002",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "双目失明 (shuāngmù shīmíng): Mù cả hai mắt. Cách diễn đạt dễ hơn: 两只眼睛看不见.",
+    "prompt": "双目失明",
+    "phrase": "双目失明",
+    "pinyin": "shuāngmù shīmíng",
+    "meaningVi": "Mù cả hai mắt",
+    "simpleZh": "两只眼睛看不见",
+    "referenceAnswer": "Mù cả hai mắt (两只眼睛看不见)",
+    "options": [
+      "两只眼睛看不见",
+      "野兽在森林里大声叫",
+      "瘦得只剩骨头",
+      "身体轻巧，动作灵活"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-003",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "重见光明 (chóng jiàn guāngmíng): Nhìn thấy ánh sáng trở lại. Cách diễn đạt dễ hơn: 眼睛重新能看见.",
+    "prompt": "重见光明",
+    "phrase": "重见光明",
+    "pinyin": "chóng jiàn guāngmíng",
+    "meaningVi": "Nhìn thấy ánh sáng trở lại",
+    "simpleZh": "眼睛重新能看见",
+    "referenceAnswer": "Nhìn thấy ánh sáng trở lại (眼睛重新能看见)",
+    "options": [
+      "树林很密，挡住了太阳",
+      "脸色发黄，身体很瘦",
+      "眼睛重新能看见",
+      "你看我我看你，不知怎么办"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-004",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "百病全消 (bǎi bìng quán xiāo): Mọi bệnh tật đều tiêu tan. Cách diễn đạt dễ hơn: 所有的病都好了.",
+    "prompt": "百病全消",
+    "phrase": "百病全消",
+    "pinyin": "bǎi bìng quán xiāo",
+    "meaningVi": "Mọi bệnh tật đều tiêu tan",
+    "simpleZh": "所有的病都好了",
+    "referenceAnswer": "Mọi bệnh tật đều tiêu tan (所有的病都好了)",
+    "options": [
+      "所有的病都好了",
+      "毫不犹豫，非常坚决",
+      "绿草像地毯一样茂密",
+      "听不清也看不清"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-005",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "弱听弱视 (ruòtīng ruòshì): Thính lực và thị lực yếu. Cách diễn đạt dễ hơn: 听不清也看不清.",
+    "prompt": "弱听弱视",
+    "phrase": "弱听弱视",
+    "pinyin": "ruòtīng ruòshì",
+    "meaningVi": "Thính lực và thị lực yếu",
+    "simpleZh": "听不清也看不清",
+    "referenceAnswer": "Thính lực và thị lực yếu (听不清也看不清)",
+    "options": [
+      "树林很密，挡住了太阳",
+      "毫不犹豫，非常坚决",
+      "你看我我看你，不知怎么办",
+      "听不清也看不清"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-006",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "荆棘布道 (jīngjí bù dào): Gai góc mọc đầy đường. Cách diễn đạt dễ hơn: 路上长满有刺的植物.",
+    "prompt": "荆棘布道",
+    "phrase": "荆棘布道",
+    "pinyin": "jīngjí bù dào",
+    "meaningVi": "Gai góc mọc đầy đường",
+    "simpleZh": "路上长满有刺的植物",
+    "referenceAnswer": "Gai góc mọc đầy đường (路上长满有刺的植物)",
+    "options": [
+      "眼睛重新能看见",
+      "在野外吃饭睡觉，很辛苦",
+      "说话不敢直接说出来",
+      "路上长满有刺的植物"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-007",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "密林蔽日 (mì lín bì rì): Rừng rậm che khuất mặt trời. Cách diễn đạt dễ hơn: 树林很密，挡住了太阳.",
+    "prompt": "密林蔽日",
+    "phrase": "密林蔽日",
+    "pinyin": "mì lín bì rì",
+    "meaningVi": "Rừng rậm che khuất mặt trời",
+    "simpleZh": "树林很密，挡住了太阳",
+    "referenceAnswer": "Rừng rậm che khuất mặt trời (树林很密，挡住了太阳)",
+    "options": [
+      "树林很密，挡住了太阳",
+      "不愁吃穿",
+      "听不清也看不清",
+      "吃生肉喝生血的原始生活"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-008",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "猿啼狼啸 (yuán tí láng xiào): Vượn hú sói tru. Cách diễn đạt dễ hơn: 野兽在森林里大声叫.",
+    "prompt": "猿啼狼啸",
+    "phrase": "猿啼狼啸",
+    "pinyin": "yuán tí láng xiào",
+    "meaningVi": "Vượn hú sói tru",
+    "simpleZh": "野兽在森林里大声叫",
+    "referenceAnswer": "Vượn hú sói tru (野兽在森林里大声叫)",
+    "options": [
+      "十年",
+      "说话不敢直接说出来",
+      "不抱怨也不后悔",
+      "野兽在森林里大声叫"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-009",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "峰回路转 (fēng huí lù zhuǎn): Đường núi quanh co (bước ngoặt). Cách diễn đạt dễ hơn: 山路弯曲 / 困境中出现转机.",
+    "prompt": "峰回路转",
+    "phrase": "峰回路转",
+    "pinyin": "fēng huí lù zhuǎn",
+    "meaningVi": "Đường núi quanh co (bước ngoặt)",
+    "simpleZh": "山路弯曲 / 困境中出现转机",
+    "referenceAnswer": "Đường núi quanh co (bước ngoặt) (山路弯曲 / 困境中出现转机)",
+    "options": [
+      "树林很密，挡住了太阳",
+      "山路弯曲 / 困境中出现转机",
+      "吃生肉喝生血的原始生活",
+      "情况很危险，随时可能出事"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-010",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "面黄肌瘦 (miàn huáng jī shòu): Mặt vàng gầy gò, ốm yếu. Cách diễn đạt dễ hơn: 脸色发黄，身体很瘦.",
+    "prompt": "面黄肌瘦",
+    "phrase": "面黄肌瘦",
+    "pinyin": "miàn huáng jī shòu",
+    "meaningVi": "Mặt vàng gầy gò, ốm yếu",
+    "simpleZh": "脸色发黄，身体很瘦",
+    "referenceAnswer": "Mặt vàng gầy gò, ốm yếu (脸色发黄，身体很瘦)",
+    "options": [
+      "不愁吃穿",
+      "路上长满有刺的植物",
+      "脸色发黄，身体很瘦",
+      "绿草像地毯一样茂密"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-011",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "瘦骨嶙峋 (shòugǔ línxún): Gầy trơ xương. Cách diễn đạt dễ hơn: 瘦得只剩骨头.",
+    "prompt": "瘦骨嶙峋",
+    "phrase": "瘦骨嶙峋",
+    "pinyin": "shòugǔ línxún",
+    "meaningVi": "Gầy trơ xương",
+    "simpleZh": "瘦得只剩骨头",
+    "referenceAnswer": "Gầy trơ xương (瘦得只剩骨头)",
+    "options": [
+      "两只眼睛看不见",
+      "没有光彩，没精神",
+      "瘦得只剩骨头",
+      "说话不敢直接说出来"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-012",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "十度春秋 (shí dù chūnqiū): Mười năm ròng rã. Cách diễn đạt dễ hơn: 十年.",
+    "prompt": "十度春秋",
+    "phrase": "十度春秋",
+    "pinyin": "shí dù chūnqiū",
+    "meaningVi": "Mười năm ròng rã",
+    "simpleZh": "十年",
+    "referenceAnswer": "Mười năm ròng rã (十年)",
+    "options": [
+      "说话不敢直接说出来",
+      "没有光彩，没精神",
+      "从土里长出来",
+      "十年"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-013",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "风餐露宿 (fēng cān lù sù): Ăn gió nằm sương. Cách diễn đạt dễ hơn: 在野外吃饭睡觉，很辛苦.",
+    "prompt": "风餐露宿",
+    "phrase": "风餐露宿",
+    "pinyin": "fēng cān lù sù",
+    "meaningVi": "Ăn gió nằm sương",
+    "simpleZh": "在野外吃饭睡觉，很辛苦",
+    "referenceAnswer": "Ăn gió nằm sương (在野外吃饭睡觉，很辛苦)",
+    "options": [
+      "从土里长出来",
+      "十年",
+      "不抱怨也不后悔",
+      "在野外吃饭睡觉，很辛苦"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-014",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "朝不保夕 (zhāo bù bǎo xī): Sớm không giữ nổi tối (nguy cấp). Cách diễn đạt dễ hơn: 情况很危险，随时可能出事.",
+    "prompt": "朝不保夕",
+    "phrase": "朝不保夕",
+    "pinyin": "zhāo bù bǎo xī",
+    "meaningVi": "Sớm không giữ nổi tối (nguy cấp)",
+    "simpleZh": "情况很危险，随时可能出事",
+    "referenceAnswer": "Sớm không giữ nổi tối (nguy cấp) (情况很危险，随时可能出事)",
+    "options": [
+      "山路弯曲 / 困境中出现转机",
+      "非常荒凉，没有人住",
+      "情况很危险，随时可能出事",
+      "吃生肉喝生血的原始生活"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-015",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "衣食无虞 (yī shí wú yú): Không lo cơm ăn áo mặc. Cách diễn đạt dễ hơn: 不愁吃穿.",
+    "prompt": "衣食无虞",
+    "phrase": "衣食无虞",
+    "pinyin": "yī shí wú yú",
+    "meaningVi": "Không lo cơm ăn áo mặc",
+    "simpleZh": "不愁吃穿",
+    "referenceAnswer": "Không lo cơm ăn áo mặc (不愁吃穿)",
+    "options": [
+      "走路又快又有力",
+      "稳定而且有秩序",
+      "不愁吃穿",
+      "路上长满有刺的植物"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-016",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "荒无人烟 (huāng wú rényān): Hoang vu không bóng người. Cách diễn đạt dễ hơn: 非常荒凉，没有人住.",
+    "prompt": "荒无人烟",
+    "phrase": "荒无人烟",
+    "pinyin": "huāng wú rényān",
+    "meaningVi": "Hoang vu không bóng người",
+    "simpleZh": "非常荒凉，没有人住",
+    "referenceAnswer": "Hoang vu không bóng người (非常荒凉，没有人住)",
+    "options": [
+      "身体轻巧，动作灵活",
+      "走路又快又有力",
+      "非常荒凉，没有人住",
+      "山路弯曲 / 困境中出现转机"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-017",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "辗转难眠 (zhǎnzhuǎn nán mián): Trằn trọc khó ngủ. Cách diễn đạt dễ hơn: 翻来覆去睡不着.",
+    "prompt": "辗转难眠",
+    "phrase": "辗转难眠",
+    "pinyin": "zhǎnzhuǎn nán mián",
+    "meaningVi": "Trằn trọc khó ngủ",
+    "simpleZh": "翻来覆去睡不着",
+    "referenceAnswer": "Trằn trọc khó ngủ (翻来覆去睡不着)",
+    "options": [
+      "野兽在森林里大声叫",
+      "在野外吃饭睡觉，很辛苦",
+      "两只眼睛看不见",
+      "翻来覆去睡不着"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-018",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "绿草如茵 (lǜ cǎo rú yīn): Cỏ xanh mượt như thảm. Cách diễn đạt dễ hơn: 绿草像地毯一样茂密.",
+    "prompt": "绿草如茵",
+    "phrase": "绿草如茵",
+    "pinyin": "lǜ cǎo rú yīn",
+    "meaningVi": "Cỏ xanh mượt như thảm",
+    "simpleZh": "绿草像地毯一样茂密",
+    "referenceAnswer": "Cỏ xanh mượt như thảm (绿草像地毯一样茂密)",
+    "options": [
+      "毫不犹豫，非常坚决",
+      "绿草像地毯一样茂密",
+      "稳定而且有秩序",
+      "在野外吃饭睡觉，很辛苦"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-019",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "茹毛饮血 (rú máo yǐn xuè): Ăn lông ở lỗ (thời nguyên thủy). Cách diễn đạt dễ hơn: 吃生肉喝生血的原始生活.",
+    "prompt": "茹毛饮血",
+    "phrase": "茹毛饮血",
+    "pinyin": "rú máo yǐn xuè",
+    "meaningVi": "Ăn lông ở lỗ (thời nguyên thủy)",
+    "simpleZh": "吃生肉喝生血的原始生活",
+    "referenceAnswer": "Ăn lông ở lỗ (thời nguyên thủy) (吃生肉喝生血的原始生活)",
+    "options": [
+      "山路弯曲 / 困境中出现转机",
+      "精神非常好",
+      "你看我我看你，不知怎么办",
+      "吃生肉喝生血的原始生活"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-020",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "安定有序 (āndìng yǒuxù): Ổn định và có trật tự. Cách diễn đạt dễ hơn: 稳定而且有秩序.",
+    "prompt": "安定有序",
+    "phrase": "安定有序",
+    "pinyin": "āndìng yǒuxù",
+    "meaningVi": "Ổn định và có trật tự",
+    "simpleZh": "稳定而且有秩序",
+    "referenceAnswer": "Ổn định và có trật tự (稳定而且有秩序)",
+    "options": [
+      "稳定而且有秩序",
+      "脸色发黄，身体很瘦",
+      "智力很普通",
+      "路上长满有刺的植物"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-021",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "黯淡无光 (àndàn wú guāng): Tối sầm vô hồn. Cách diễn đạt dễ hơn: 没有光彩，没精神.",
+    "prompt": "黯淡无光",
+    "phrase": "黯淡无光",
+    "pinyin": "àndàn wú guāng",
+    "meaningVi": "Tối sầm vô hồn",
+    "simpleZh": "没有光彩，没精神",
+    "referenceAnswer": "Tối sầm vô hồn (没有光彩，没精神)",
+    "options": [
+      "没有光彩，没精神",
+      "说话不敢直接说出来",
+      "十年",
+      "两只眼睛看不见"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-022",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "热闹非凡 (rènào fēifán): Náo nhiệt phi thường. Cách diễn đạt dễ hơn: 非常热闹.",
+    "prompt": "热闹非凡",
+    "phrase": "热闹非凡",
+    "pinyin": "rènào fēifán",
+    "meaningVi": "Náo nhiệt phi thường",
+    "simpleZh": "非常热闹",
+    "referenceAnswer": "Náo nhiệt phi thường (非常热闹)",
+    "options": [
+      "毫不犹豫，非常坚决",
+      "不抱怨也不后悔",
+      "路上长满有刺的植物",
+      "非常热闹"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-023",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "吞吞吐吐 (tūntūntǔtǔ): Ấp úng, ngập ngừng. Cách diễn đạt dễ hơn: 说话不敢直接说出来.",
+    "prompt": "吞吞吐吐",
+    "phrase": "吞吞吐吐",
+    "pinyin": "tūntūntǔtǔ",
+    "meaningVi": "Ấp úng, ngập ngừng",
+    "simpleZh": "说话不敢直接说出来",
+    "referenceAnswer": "Ấp úng, ngập ngừng (说话不敢直接说出来)",
+    "options": [
+      "说话不敢直接说出来",
+      "身体轻巧，动作灵活",
+      "走路又快又有力",
+      "克服前进中的各种困难"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-024",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "无怨无悔 (wú yuàn wú huǐ): Không oán không hối. Cách diễn đạt dễ hơn: 不抱怨也不后悔.",
+    "prompt": "无怨无悔",
+    "phrase": "无怨无悔",
+    "pinyin": "wú yuàn wú huǐ",
+    "meaningVi": "Không oán không hối",
+    "simpleZh": "不抱怨也不后悔",
+    "referenceAnswer": "Không oán không hối (不抱怨也不后悔)",
+    "options": [
+      "非常热闹",
+      "十年",
+      "不抱怨也不后悔",
+      "不愁吃穿"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-025",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "毅然决然 (yìrán juérán): Kiên quyết, dứt khoát. Cách diễn đạt dễ hơn: 毫不犹豫，非常坚决.",
+    "prompt": "毅然决然",
+    "phrase": "毅然决然",
+    "pinyin": "yìrán juérán",
+    "meaningVi": "Kiên quyết, dứt khoát",
+    "simpleZh": "毫不犹豫，非常坚决",
+    "referenceAnswer": "Kiên quyết, dứt khoát (毫不犹豫，非常坚决)",
+    "options": [
+      "听不清也看不清",
+      "毫不犹豫，非常坚决",
+      "走路又快又有力",
+      "绿草像地毯一样茂密"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-026",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "披荆斩棘 (pī jīng zhǎn jí): Vượt mọi chông gai. Cách diễn đạt dễ hơn: 克服前进中的各种困难.",
+    "prompt": "披荆斩棘",
+    "phrase": "披荆斩棘",
+    "pinyin": "pī jīng zhǎn jí",
+    "meaningVi": "Vượt mọi chông gai",
+    "simpleZh": "克服前进中的各种困难",
+    "referenceAnswer": "Vượt mọi chông gai (克服前进中的各种困难)",
+    "options": [
+      "身体轻巧，动作灵活",
+      "没有光彩，没精神",
+      "不抱怨也不后悔",
+      "克服前进中的各种困难"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-027",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "死里逃生 (sǐ lǐ táo shēng): Thoát chết trong gang tấc. Cách diễn đạt dễ hơn: 从极危险的地方活下来.",
+    "prompt": "死里逃生",
+    "phrase": "死里逃生",
+    "pinyin": "sǐ lǐ táo shēng",
+    "meaningVi": "Thoát chết trong gang tấc",
+    "simpleZh": "从极危险的地方活下来",
+    "referenceAnswer": "Thoát chết trong gang tấc (从极危险的地方活下来)",
+    "options": [
+      "听不清也看不清",
+      "绿草像地毯一样茂密",
+      "身体轻巧，动作灵活",
+      "从极危险的地方活下来"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-028",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "破土而出 (pò tǔ ér chū): Đội đất vươn lên. Cách diễn đạt dễ hơn: 从土里长出来.",
+    "prompt": "破土而出",
+    "phrase": "破土而出",
+    "pinyin": "pò tǔ ér chū",
+    "meaningVi": "Đội đất vươn lên",
+    "simpleZh": "从土里长出来",
+    "referenceAnswer": "Đội đất vươn lên (从土里长出来)",
+    "options": [
+      "野兽在森林里大声叫",
+      "从土里长出来",
+      "头发全白了，年纪很大",
+      "智力很普通"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-029",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "神采奕奕 (shéncǎi yìyì): Tinh thần phấn chấn, rạng rỡ. Cách diễn đạt dễ hơn: 精神非常好.",
+    "prompt": "神采奕奕",
+    "phrase": "神采奕奕",
+    "pinyin": "shéncǎi yìyì",
+    "meaningVi": "Tinh thần phấn chấn, rạng rỡ",
+    "simpleZh": "精神非常好",
+    "referenceAnswer": "Tinh thần phấn chấn, rạng rỡ (精神非常好)",
+    "options": [
+      "非常荒凉，没有人住",
+      "精神非常好",
+      "情况很危险，随时可能出事",
+      "你看我我看你，不知怎么办"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-030",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "身轻如燕 (shēn qīng rú yàn): Thân nhẹ như chim én. Cách diễn đạt dễ hơn: 身体轻巧，动作灵活.",
+    "prompt": "身轻如燕",
+    "phrase": "身轻如燕",
+    "pinyin": "shēn qīng rú yàn",
+    "meaningVi": "Thân nhẹ như chim én",
+    "simpleZh": "身体轻巧，动作灵活",
+    "referenceAnswer": "Thân nhẹ như chim én (身体轻巧，动作灵活)",
+    "options": [
+      "身体轻巧，动作灵活",
+      "听不清也看不清",
+      "不抱怨也不后悔",
+      "智力很普通"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-031",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "健步如飞 (jiàn bù rú fēi): Bước đi nhanh như bay. Cách diễn đạt dễ hơn: 走路又快又有力.",
+    "prompt": "健步如飞",
+    "phrase": "健步如飞",
+    "pinyin": "jiàn bù rú fēi",
+    "meaningVi": "Bước đi nhanh như bay",
+    "simpleZh": "走路又快又有力",
+    "referenceAnswer": "Bước đi nhanh như bay (走路又快又有力)",
+    "options": [
+      "走路又快又有力",
+      "脸色发黄，身体很瘦",
+      "所有的病都好了",
+      "绿草像地毯一样茂密"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-032",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "白发苍苍 (báifà cāngcāng): Tóc bạc phơ. Cách diễn đạt dễ hơn: 头发全白了，年纪很大.",
+    "prompt": "白发苍苍",
+    "phrase": "白发苍苍",
+    "pinyin": "báifà cāngcāng",
+    "meaningVi": "Tóc bạc phơ",
+    "simpleZh": "头发全白了，年纪很大",
+    "referenceAnswer": "Tóc bạc phơ (头发全白了，年纪很大)",
+    "options": [
+      "头发全白了，年纪很大",
+      "没有光彩，没精神",
+      "十年",
+      "克服前进中的各种困难"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-033",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "面面相觑 (miànmiàn xiāng qù): Nhìn nhau không nói nên lời. Cách diễn đạt dễ hơn: 你看我我看你，不知怎么办.",
+    "prompt": "面面相觑",
+    "phrase": "面面相觑",
+    "pinyin": "miànmiàn xiāng qù",
+    "meaningVi": "Nhìn nhau không nói nên lời",
+    "simpleZh": "你看我我看你，不知怎么办",
+    "referenceAnswer": "Nhìn nhau không nói nên lời (你看我我看你，不知怎么办)",
+    "options": [
+      "脸色发黄，身体很瘦",
+      "从极危险的地方活下来",
+      "你看我我看你，不知怎么办",
+      "听不清也看不清"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-001",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "出人头地 (chū rén tóu dì): Vượt trội hơn người, thành đạt. Cách diễn đạt dễ hơn: 比一般人更优秀、更成功.",
+    "prompt": "出人头地",
+    "phrase": "出人头地",
+    "pinyin": "chū rén tóu dì",
+    "meaningVi": "Vượt trội hơn người, thành đạt",
+    "simpleZh": "比一般人更优秀、更成功",
+    "referenceAnswer": "Vượt trội hơn người, thành đạt (比一般人更优秀、更成功)",
+    "options": [
+      "不止一个，刚好有两个一样的",
+      "比一般人更优秀、更成功",
+      "一般人都会有的正常感情",
+      "没有办法"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-002",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "艰难困苦 (jiānnán kùnkǔ): Gian nan khổ cực. Cách diễn đạt dễ hơn: 非常困难和辛苦.",
+    "prompt": "艰难困苦",
+    "phrase": "艰难困苦",
+    "pinyin": "jiānnán kùnkǔ",
+    "meaningVi": "Gian nan khổ cực",
+    "simpleZh": "非常困难和辛苦",
+    "referenceAnswer": "Gian nan khổ cực (非常困难和辛苦)",
+    "options": [
+      "非常困难和辛苦",
+      "平静自然地接受",
+      "难过或发愁地叹气",
+      "说话太夸张，不符合事实"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L8-exp-003",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "坎坷多舛 (kǎnkě duō chuǎn): Gập ghềnh lắm truân chuyên. Cách diễn đạt dễ hơn: 经历很多困难和不幸.",
+    "prompt": "坎坷多舛",
+    "phrase": "坎坷多舛",
+    "pinyin": "kǎnkě duō chuǎn",
+    "meaningVi": "Gập ghềnh lắm truân chuyên",
+    "simpleZh": "经历很多困难和不幸",
+    "referenceAnswer": "Gập ghềnh lắm truân chuyên (经历很多困难和不幸)",
+    "options": [
+      "一般人都会有的正常感情",
+      "经历很多困难和不幸",
+      "比一般人更优秀、更成功",
+      "不止一个，刚好有两个一样的"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-004",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "埋头苦干 (máitóu kǔgàn): Cắm đầu chăm chỉ làm việc. Cách diễn đạt dễ hơn: 专心努力地工作.",
+    "prompt": "埋头苦干",
+    "phrase": "埋头苦干",
+    "pinyin": "máitóu kǔgàn",
+    "meaningVi": "Cắm đầu chăm chỉ làm việc",
+    "simpleZh": "专心努力地工作",
+    "referenceAnswer": "Cắm đầu chăm chỉ làm việc (专心努力地工作)",
+    "options": [
+      "平静自然地接受",
+      "专心努力地工作",
+      "一般人都会有的正常感情",
+      "经历很多困难和不幸"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-005",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "唉声叹气 (āi shēng tàn qì): Than ngắn thở dài. Cách diễn đạt dễ hơn: 难过或发愁地叹气.",
+    "prompt": "唉声叹气",
+    "phrase": "唉声叹气",
+    "pinyin": "āi shēng tàn qì",
+    "meaningVi": "Than ngắn thở dài",
+    "simpleZh": "难过或发愁地叹气",
+    "referenceAnswer": "Than ngắn thở dài (难过或发愁地叹气)",
+    "options": [
+      "平静自然地接受",
+      "丢面子，不好看",
+      "分开一起吃",
+      "难过或发愁地叹气"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-006",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "谆谆告诫 (zhūnzhūn gàojiè): Ân cần răn dạy. Cách diễn đạt dễ hơn: 耐心恳切地提醒.",
+    "prompt": "谆谆告诫",
+    "phrase": "谆谆告诫",
+    "pinyin": "zhūnzhūn gàojiè",
+    "meaningVi": "Ân cần răn dạy",
+    "simpleZh": "耐心恳切地提醒",
+    "referenceAnswer": "Ân cần răn dạy (耐心恳切地提醒)",
+    "options": [
+      "耐心恳切地提醒",
+      "难过或发愁地叹气",
+      "平静自然地接受",
+      "继承父辈的事业"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L8-exp-007",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "安分守己 (ānfèn shǒujǐ): An phận thủ thường. Cách diễn đạt dễ hơn: 规矩老实，不做过分的事.",
+    "prompt": "安分守己",
+    "phrase": "安分守己",
+    "pinyin": "ānfèn shǒujǐ",
+    "meaningVi": "An phận thủ thường",
+    "simpleZh": "规矩老实，不做过分的事",
+    "referenceAnswer": "An phận thủ thường (规矩老实，不做过分的事)",
+    "options": [
+      "分开一起吃",
+      "规矩老实，不做过分的事",
+      "非常困难和辛苦",
+      "丢面子，不好看"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-008",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "无可奈何 (wúkě nàihé): Bất lực, không biết làm sao. Cách diễn đạt dễ hơn: 没有办法.",
+    "prompt": "无可奈何",
+    "phrase": "无可奈何",
+    "pinyin": "wúkě nàihé",
+    "meaningVi": "Bất lực, không biết làm sao",
+    "simpleZh": "没有办法",
+    "referenceAnswer": "Bất lực, không biết làm sao (没有办法)",
+    "options": [
+      "经历很多困难和不幸",
+      "专心努力地工作",
+      "没有办法",
+      "子女长大后照顾父母"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-009",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "克绍箕裘 (kè shào jī qiú): Nối nghiệp cha ông. Cách diễn đạt dễ hơn: 继承父辈的事业.",
+    "prompt": "克绍箕裘",
+    "phrase": "克绍箕裘",
+    "pinyin": "kè shào jī qiú",
+    "meaningVi": "Nối nghiệp cha ông",
+    "simpleZh": "继承父辈的事业",
+    "referenceAnswer": "Nối nghiệp cha ông (继承父辈的事业)",
+    "options": [
+      "嫌弃穷人，喜欢富人",
+      "继承父辈的事业",
+      "难过或发愁地叹气",
+      "平静自然地接受"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-010",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "寸步不离 (cùn bù bù lí): Không rời nửa bước. Cách diễn đạt dễ hơn: 紧紧跟着，一点儿也不离开.",
+    "prompt": "寸步不离",
+    "phrase": "寸步不离",
+    "pinyin": "cùn bù bù lí",
+    "meaningVi": "Không rời nửa bước",
+    "simpleZh": "紧紧跟着，一点儿也不离开",
+    "referenceAnswer": "Không rời nửa bước (紧紧跟着，一点儿也不离开)",
+    "options": [
+      "规矩老实，不做过分的事",
+      "继承父辈的事业",
+      "丢面子，不好看",
+      "紧紧跟着，一点儿也不离开"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-011",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "残羹剩炙 (cán gēng shèng zhì): Cơm thừa canh cặn. Cách diễn đạt dễ hơn: 吃剩下的饭菜.",
+    "prompt": "残羹剩炙",
+    "phrase": "残羹剩炙",
+    "pinyin": "cán gēng shèng zhì",
+    "meaningVi": "Cơm thừa canh cặn",
+    "simpleZh": "吃剩下的饭菜",
+    "referenceAnswer": "Cơm thừa canh cặn (吃剩下的饭菜)",
+    "options": [
+      "丢面子，不好看",
+      "吃剩下的饭菜",
+      "非常困难和辛苦",
+      "说话太夸张，不符合事实"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-012",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 24,
+    "needs_review": false,
+    "explanation": "分而食之 (fēn ér shí zhī): Chia nhau cùng ăn. Cách diễn đạt dễ hơn: 分开一起吃.",
+    "prompt": "分而食之",
+    "phrase": "分而食之",
+    "pinyin": "fēn ér shí zhī",
+    "meaningVi": "Chia nhau cùng ăn",
+    "simpleZh": "分开一起吃",
+    "referenceAnswer": "Chia nhau cùng ăn (分开一起吃)",
+    "options": [
+      "分开一起吃",
+      "非常困难和辛苦",
+      "规矩老实，不做过分的事",
+      "嫌弃穷人，喜欢富人"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L8-exp-013",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "乌鸦反哺 (wūyā fǎnbǔ): Quạ con mớm mồi (báo hiếu). Cách diễn đạt dễ hơn: 子女长大后照顾父母.",
+    "prompt": "乌鸦反哺",
+    "phrase": "乌鸦反哺",
+    "pinyin": "wūyā fǎnbǔ",
+    "meaningVi": "Quạ con mớm mồi (báo hiếu)",
+    "simpleZh": "子女长大后照顾父母",
+    "referenceAnswer": "Quạ con mớm mồi (báo hiếu) (子女长大后照顾父母)",
+    "options": [
+      "子女长大后照顾父母",
+      "不止一个，刚好有两个一样的",
+      "专心努力地工作",
+      "比一般人更优秀、更成功"
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L8-exp-014",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "嫌贫爱富 (xián pín ài fù): Ghét nghèo chuộng giàu. Cách diễn đạt dễ hơn: 嫌弃穷人，喜欢富人.",
+    "prompt": "嫌贫爱富",
+    "phrase": "嫌贫爱富",
+    "pinyin": "xián pín ài fù",
+    "meaningVi": "Ghét nghèo chuộng giàu",
+    "simpleZh": "嫌弃穷人，喜欢富人",
+    "referenceAnswer": "Ghét nghèo chuộng giàu (嫌弃穷人，喜欢富人)",
+    "options": [
+      "子女长大后照顾父母",
+      "难过或发愁地叹气",
+      "吃剩下的饭菜",
+      "嫌弃穷人，喜欢富人"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-015",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "人之常情 (rén zhī chángqíng): Lẽ thường tình của con người. Cách diễn đạt dễ hơn: 一般人都会有的正常感情.",
+    "prompt": "人之常情",
+    "phrase": "人之常情",
+    "pinyin": "rén zhī chángqíng",
+    "meaningVi": "Lẽ thường tình của con người",
+    "simpleZh": "一般人都会有的正常感情",
+    "referenceAnswer": "Lẽ thường tình của con người (一般人都会有的正常感情)",
+    "options": [
+      "经历很多困难和不幸",
+      "一般人都会有的正常感情",
+      "子女长大后照顾父母",
+      "没有办法"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-016",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "无独有偶 (wú dú yǒu ǒu): Trùng hợp có đôi (thường chê). Cách diễn đạt dễ hơn: 不止一个，刚好有两个一样的.",
+    "prompt": "无独有偶",
+    "phrase": "无独有偶",
+    "pinyin": "wú dú yǒu ǒu",
+    "meaningVi": "Trùng hợp có đôi (thường chê)",
+    "simpleZh": "不止一个，刚好有两个一样的",
+    "referenceAnswer": "Trùng hợp có đôi (thường chê) (不止一个，刚好有两个一样的)",
+    "options": [
+      "经历很多困难和不幸",
+      "不止一个，刚好有两个一样的",
+      "没有办法",
+      "专心努力地工作"
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-017",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "安然受之 (ānrán shòu zhī): Bình thản đón nhận. Cách diễn đạt dễ hơn: 平静自然地接受.",
+    "prompt": "安然受之",
+    "phrase": "安然受之",
+    "pinyin": "ānrán shòu zhī",
+    "meaningVi": "Bình thản đón nhận",
+    "simpleZh": "平静自然地接受",
+    "referenceAnswer": "Bình thản đón nhận (平静自然地接受)",
+    "options": [
+      "规矩老实，不做过分的事",
+      "吃剩下的饭菜",
+      "平静自然地接受",
+      "难过或发愁地叹气"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-018",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "有失体面 (yǒu shī tǐmiàn): Làm mất thể diện. Cách diễn đạt dễ hơn: 丢面子，不好看.",
+    "prompt": "有失体面",
+    "phrase": "有失体面",
+    "pinyin": "yǒu shī tǐmiàn",
+    "meaningVi": "Làm mất thể diện",
+    "simpleZh": "丢面子，不好看",
+    "referenceAnswer": "Làm mất thể diện (丢面子，不好看)",
+    "options": [
+      "分开一起吃",
+      "规矩老实，不做过分的事",
+      "丢面子，不好看",
+      "非常困难和辛苦"
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-019",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": true,
+    "source": "pdf",
+    "page": 25,
+    "needs_review": false,
+    "explanation": "言过其实 (yán guò qí shí): Nói quá sự thật. Cách diễn đạt dễ hơn: 说话太夸张，不符合事实.",
+    "prompt": "言过其实",
+    "phrase": "言过其实",
+    "pinyin": "yán guò qí shí",
+    "meaningVi": "Nói quá sự thật",
+    "simpleZh": "说话太夸张，不符合事实",
+    "referenceAnswer": "Nói quá sự thật (说话太夸张，不符合事实)",
+    "options": [
+      "吃剩下的饭菜",
+      "分开一起吃",
+      "紧紧跟着，一点儿也不离开",
+      "说话太夸张，不符合事实"
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L1-exp-011",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 11,
+    "needs_review": false,
+    "explanation": "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
+    "prompt": "Giải thích ý nghĩa và cách dùng của động từ「给予」",
+    "referenceAnswer": "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
+    "options": [
+      "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
+      "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-012",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 12,
+    "needs_review": false,
+    "explanation": "「一……一……」đặt trước hai động từ đơn âm tiết có nghĩa đối lập, biểu thị hai hành động phối hợp nhịp nhàng hoặc diễn ra luân phiên (VD: 一张一合, 一问一答, 一唱一和). Ngoài ra còn đặt trước phương vị từ hoặc tính từ trái nghĩa để biểu thị sự đối ứng, đối lập (VD: 一左一右, 一大一小).",
+    "prompt": "Giải thích cấu trúc「一……一……」trong câu「把眼睛一张一合地去启发他们」",
+    "referenceAnswer": "「一……一……」đặt trước hai động từ đơn âm tiết có nghĩa đối lập, biểu thị hai hành động phối hợp nhịp nhàng hoặc diễn ra luân phiên (VD: 一张一合, 一问一答, 一唱一和). Ngoài ra còn đặt trước phương vị từ hoặc tính từ trái nghĩa để biểu thị sự đối ứng, đối lập (VD: 一左一右, 一大一小).",
+    "options": [
+      "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+      "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+      "「一……一……」đặt trước hai động từ đơn âm tiết có nghĩa đối lập, biểu thị hai hành động phối hợp nhịp nhàng hoặc diễn ra luân phiên (VD: 一张一合, 一问一答, 一唱一和). Ngoài ra còn đặt trước phương vị từ hoặc tính từ trái nghĩa để biểu thị sự đối ứng, đối lập (VD: 一左一右, 一大一小).",
+      "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L1-exp-013",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 12,
+    "needs_review": false,
+    "explanation": "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+    "prompt": "Giải thích cách dùng lượng từ「副」",
+    "referenceAnswer": "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+    "options": [
+      "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích.",
+      "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+      "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L1-exp-014",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 12,
+    "needs_review": false,
+    "explanation": "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+    "prompt": "Giải thích cấu trúc「动词1+也+动词1+不+动词2/形容词」(VD: 抹也抹不掉)",
+    "referenceAnswer": "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+    "options": [
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+      "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+      "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-015",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 13,
+    "needs_review": false,
+    "explanation": "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
+    "prompt": "Giải thích ý nghĩa và cách dùng của「陡然」",
+    "referenceAnswer": "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
+    "options": [
+      "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+      "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起).",
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子)."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-016",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 13,
+    "needs_review": false,
+    "explanation": "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+    "prompt": "Giải thích nghĩa và cách dùng của từ「中」trong câu「女大不中留啊」",
+    "referenceAnswer": "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+    "options": [
+      "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "「给予」là động từ thuộc văn viết, có nghĩa là 'cho, trao cho' (给). Phía sau「给予」thường kết hợp với động từ hai âm tiết (ví dụ: 给予支持, 给予帮助, 给予提示, 给予高度的评价).",
+      "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起)."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-017",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 7,
+    "needs_review": false,
+    "explanation": "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+    "prompt": "Phân biệt sự khác nhau giữa「深邃」và「深刻」",
+    "referenceAnswer": "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+    "options": [
+      "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+      "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+      "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+      "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-018",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 8,
+    "needs_review": false,
+    "explanation": "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
+    "prompt": "Phân biệt sự khác nhau giữa「提示」và「提醒」",
+    "referenceAnswer": "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
+    "options": [
+      "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+      "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+      "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
+      "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L1-exp-019",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 8,
+    "needs_review": false,
+    "explanation": "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+    "prompt": "Phân biệt sự khác nhau giữa「得意」và「满意」",
+    "referenceAnswer": "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+    "options": [
+      "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+      "「提示」thiên về nêu ra gợi ý/điểm chính mà đối phương chưa nghĩ ra để họ từ chưa biết thành biết, thường dùng trong học tập/hiểu biết và thiên về văn viết. 「提醒」thiên về nhắc nhở chuyện đối phương vốn đã biết nhưng dễ quên hoặc chuyện quan trọng, dùng phổ biến ở cả văn nói và văn viết.",
+      "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+      "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L1-exp-020",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 9,
+    "needs_review": false,
+    "explanation": "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn.",
+    "prompt": "Phân biệt sự khác nhau giữa「烦恼」và「苦恼」",
+    "referenceAnswer": "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn.",
+    "options": [
+      "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
+      "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn.",
+      "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+      "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-021",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 10,
+    "needs_review": false,
+    "explanation": "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
+    "prompt": "Phân biệt sự khác nhau giữa「忧郁」và「忧愁」",
+    "referenceAnswer": "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
+    "options": [
+      "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+      "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
+      "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+      "Cả hai đều là tính từ chỉ tâm trạng không vui và đều không thể láy (重叠). Tuy nhiên「烦恼」thiên về sự phiền muộn, bực dọc (có cụm cố định 自寻烦恼), còn「苦恼」thiên về sự đau khổ, day dứt hơn."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-exp-022",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 10,
+    "needs_review": false,
+    "explanation": "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+    "prompt": "Phân biệt sự khác nhau giữa「嘲笑」và「讥笑」",
+    "referenceAnswer": "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác.",
+    "options": [
+      "「得意」nhấn mạnh niềm vui hoặc sự tự mãn vì thành công của bản thân, đôi khi mang sắc thái chê, thường chỉ dùng cho mình hoặc thứ của mình (VD: 得意洋洋). 「满意」nhấn mạnh cảm thấy đối tượng phù hợp mong muốn của mình, trung tính, dùng được cho cả mình lẫn người khác.",
+      "「忧愁」chỉ sự lo âu, buồn rầu khi gặp khó khăn, rắc rối cụ thể. 「忧郁」chỉ nỗi buồn u uất nén trong lòng không giải tỏa được, thường dùng để miêu tả tính cách, khí chất của con người và kết hợp thành「忧郁症」.",
+      "「深邃」miêu tả bản thân sự vật sâu rộng, sâu thẳm (không gian, cảnh vật, ánh mắt, trí tuệ), thiên về văn viết, thường đi với 夜空, 大海, 目光 và KHÔNG làm trạng ngữ. 「深刻」miêu tả mức độ phát triển hoặc cảm nhận sâu sắc, thường đi với 变化, 印象, 教训, dùng được cả văn nói lẫn văn viết và CÓ THỂ làm trạng ngữ.",
+      "「嘲笑」nghĩa nhẹ hơn, phạm vi rộng hơn: đối tượng có thể là người khác hoặc chính mình, có thể có ác ý hoặc thiện ý. 「讥笑」dùng lời lẽ cay nghiệt, mang nhiều sắc thái khinh miệt, nghĩa nặng hơn, đa số mang nghĩa xấu và đối tượng thường là người khác."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L1-exp-023",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 6,
+    "needs_review": false,
+    "explanation": "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+    "prompt": "Giải thích câu tục ngữ「女大不中留」trong bài khóa",
+    "referenceAnswer": "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+    "options": [
+      "「女大不中留」là câu tục ngữ Trung Quốc, có nghĩa là con gái khi đã lớn thì nên gả chồng lập gia đình, không thích hợp giữ mãi ở nhà bên cha mẹ nữa.",
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+      "「陡然」là phó từ thuộc văn viết, có nghĩa là 'đột nhiên' (突然), thường dùng để bổ nghĩa cho động từ hoặc cụm động từ (VD: 陡然觉得, 陡然变成, 陡然响起)."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L1-exp-024",
+    "lesson": 1,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 6,
+    "needs_review": false,
+    "explanation": "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích.",
+    "prompt": "Giải thích nghĩa của「细妹子」và「臭小子」trong bài khóa",
+    "referenceAnswer": "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích.",
+    "options": [
+      "Cấu trúc này có nghĩa là 'dù có làm... cũng không thể...' (即使……也……), nhấn mạnh dù đã cố gắng thực hiện hành động nhưng vẫn không đạt được kết quả mong muốn (VD: 抹也抹不掉, 摘也摘不完, 拦也拦不住).",
+      "「副」là lượng từ, danh từ kết hợp phía sau vừa có thể là đồ vật đi theo bộ/cặp (一副眼镜, 一副对联, 一副手套, 一副象棋), vừa có thể là biểu cảm nét mặt hoặc dáng vẻ (一副笑脸, 一副严肃的表情, 一副烦恼忧愁的样子).",
+      "「中」ở đây là động từ, có nghĩa là 'thích hợp, nên' (适合于, 宜于). Sau「中」thường đi kèm động từ đơn âm tiết, tạo thành các từ/cụm như 中听, 中用, 中看, 不中用, 中看不中吃.",
+      "「细妹子」là phương ngữ miền Nam Trung Quốc, chỉ cô bé/bé gái nhỏ tuổi. 「臭小子」vốn nghĩa là 'thằng nhóc đáng ghét', nhưng trong bài là cách gọi thân mật, trìu mến dành cho chàng trai mà nhân vật 'tôi' thầm thích."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-009",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 112,
+    "needs_review": false,
+    "explanation": "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
+    "prompt": "Phân biệt ý nghĩa và cách dùng của cặp từ「古怪」và「奇怪」",
+    "referenceAnswer": "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
+    "options": [
+      "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
+      "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
+      "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+      "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫)."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L6-exp-010",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 113,
+    "needs_review": false,
+    "explanation": "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+    "prompt": "Phân biệt ý nghĩa và cách dùng của cặp động từ「束缚」và「约束」",
+    "referenceAnswer": "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+    "options": [
+      "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
+      "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
+      "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+      "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-011",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 114,
+    "needs_review": false,
+    "explanation": "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
+    "prompt": "Phân biệt ý nghĩa, cách dùng và ngữ thể của「踌躇」và「犹豫」",
+    "referenceAnswer": "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
+    "options": [
+      "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+      "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
+      "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
+      "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L6-exp-012",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 115,
+    "needs_review": false,
+    "explanation": "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
+    "prompt": "Phân biệt cặp từ「懊悔」và「懊恼」",
+    "referenceAnswer": "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
+    "options": [
+      "「懊悔」là động từ, nhấn mạnh sự hối hận, tự trách vì đã làm sai hoặc nói sai; 「懊恼」là tính từ, nhấn mạnh cảm giác phiền muộn, bực bội, không vui. Cả hai đều có thể nhận phó từ chỉ mức độ nhưng đều không thể láy lại.",
+      "Cả hai đều có nghĩa do dự, chưa quyết định được. 「踌躇」còn dùng để tả dáng vẻ đắc ý (như「踌躇满志」), thiên về văn viết và không láy được; 「犹豫」dùng được cả văn nói lẫn văn viết và có thể láy dạng AABB (犹犹豫豫).",
+      "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+      "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L6-exp-013",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 115,
+    "needs_review": false,
+    "explanation": "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+    "prompt": "Giải thích ý nghĩa và cách dùng của cấu trúc「被视为」",
+    "referenceAnswer": "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+    "options": [
+      "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
+      "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+      "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+      "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-014",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 116,
+    "needs_review": false,
+    "explanation": "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+    "prompt": "Giải thích cách dùng của từ「式」trong bài (như「美国式的宣传」)",
+    "referenceAnswer": "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+    "options": [
+      "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+      "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+      "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+      "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L6-exp-015",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 116,
+    "needs_review": false,
+    "explanation": "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
+    "prompt": "Giải thích cách dùng của động từ「免」và liên từ liên quan「以免 / 免得」",
+    "referenceAnswer": "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
+    "options": [
+      "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
+      "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+      "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+      "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L6-exp-016",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 117,
+    "needs_review": false,
+    "explanation": "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠).",
+    "prompt": "Giải thích cách dùng của động từ「予」và từ liên quan「予以」",
+    "referenceAnswer": "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠).",
+    "options": [
+      "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+      "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+      "「免」là động từ nghĩa là bỏ đi, miễn cho, phía sau thường đi với danh từ hoặc động từ đơn âm tiết (免税, 免票, 免冠, 免征). Liên từ「以免 / 免得」đứng ở đầu vế câu sau, biểu thị mục đích để không dẫn đến kết quả xấu nêu ở sau.",
+      "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠)."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-017",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 111,
+    "needs_review": false,
+    "explanation": "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+    "prompt": "Giải thích khái niệm「满清遗老」trong phần chú thích của bài",
+    "referenceAnswer": "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+    "options": [
+      "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
+      "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+      "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
+      "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-018",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 111,
+    "needs_review": false,
+    "explanation": "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+    "prompt": "Giải thích ý nghĩa và nguồn gốc của từ「乌托邦」theo chú thích trong bài",
+    "referenceAnswer": "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+    "options": [
+      "「乌托邦」(Utopia) là tên một xã hội hư cấu trong cuốn sách năm 1516 của nhà văn Anh Thomas More, mô tả một xã hội lý tưởng theo chế độ công hữu. Về sau từ này trở thành từ đồng nghĩa với 'không tưởng' (空想).",
+      "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+      "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+      "「予」là động từ văn viết có nghĩa là 'cho, ban cho', thường dùng theo cấu trúc 'động từ đơn âm tiết + 予 + danh từ/động từ song âm tiết' (授予奖状, 给予支持, 寄予希望). 「予以」cũng dùng trong văn viết, mang tân ngữ là động từ hoặc tính từ (予以照顾, 予以优惠)."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L6-exp-019",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 112,
+    "needs_review": false,
+    "explanation": "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
+    "prompt": "Giải thích ý nghĩa văn hóa của cụm từ「七月巧云」trong chú thích",
+    "referenceAnswer": "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
+    "options": [
+      "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+      "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+      "Ngày mùng 7 tháng 7 âm lịch là lễ Thất Tịch, ngày Ngưu Lang và Chức Nữ gặp nhau trên sông Ngân Hà. Đêm hôm đó phụ nữ thường cầu xin sao Chức Nữ ban cho sự thông minh và khéo léo.",
+      "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-020",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 109,
+    "needs_review": false,
+    "explanation": "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên.",
+    "prompt": "Giải thích nghĩa bóng của từ「堆砌」trong câu「因此常犯堆砌的毛病」",
+    "referenceAnswer": "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên.",
+    "options": [
+      "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+      "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+      "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
+      "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L6-exp-021",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 106,
+    "needs_review": false,
+    "explanation": "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+    "prompt": "Giải thích thành ngữ「一无所有」và ý nghĩa của nó trong câu mở đầu bài khóa",
+    "referenceAnswer": "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+    "options": [
+      "「满清」chỉ triều đại nhà Thanh (1616–1911) do người Mãn cai trị; 「遗老」chỉ những người cao tuổi sau khi triều đại thay đổi vẫn giữ lòng trung thành với triều đại cũ.",
+      "「被视为」có nghĩa là 'bị/được coi là, xem như' (被看成, 被看做). Khi sử dụng bắt buộc phải mang tân ngữ; chữ「被」và「视为」có thể tách nhau ra (chèn tác nhân vào giữa). Cấu trúc chủ động tương ứng là「把……视为……」.",
+      "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+      "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L6-exp-022",
+    "lesson": 6,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
+    "prompt": "Giải thích nghĩa của cụm「咬啮性的小烦恼」trong câu cuối bài khóa",
+    "referenceAnswer": "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
+    "options": [
+      "「一无所有」nghĩa là không có bất cứ thứ gì (thường tả cảnh rất nghèo khổ). Trong bài, tác giả dùng cụm「除了天才梦之外一无所有」để nói ngoài giấc mộng thiên tài ra thì chẳng có gì khác.",
+      "「咬啮」nghĩa là dùng răng gặm cắn. 「咬啮性的小烦恼」ví những phiền muộn vụn vặt trong đời sống gây cảm giác khó chịu, day dứt như bị răng gặm nhấm không ngừng.",
+      "「式」nghĩa là kiểu cách, mẫu mã (样式). Thường kết hợp trực tiếp với danh từ hoặc tính từ ở phía trước, KHÔNG thêm chữ「的」ở giữa, ví dụ: 古典式, 现代式, 中式, 西式, 美国式.",
+      "「堆砌」vốn là động từ, trong viết văn dùng để ví von việc sử dụng quá nhiều từ ngữ hoa mỹ nhưng vô ích, rườm rà, thiếu tự nhiên."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-034",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 133,
+    "needs_review": false,
+    "explanation": "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+    "prompt": "Phân biệt sự khác nhau về nghĩa và cách dùng giữa「屈服」và「服从」",
+    "referenceAnswer": "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+    "options": [
+      "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
+      "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+      "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
+      "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-035",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 134,
+    "needs_review": false,
+    "explanation": "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
+    "prompt": "Phân biệt sự khác nhau về nghĩa giữa「险峻」và「险恶」",
+    "referenceAnswer": "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
+    "options": [
+      "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+      "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
+      "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
+      "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-036",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 135,
+    "needs_review": false,
+    "explanation": "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
+    "prompt": "Phân biệt sự khác nhau giữa「摸索」và「探索」",
+    "referenceAnswer": "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
+    "options": [
+      "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+      "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律.",
+      "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
+      "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-037",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 135,
+    "needs_review": false,
+    "explanation": "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
+    "prompt": "Phân biệt sự khác nhau giữa「历程」và「过程」",
+    "referenceAnswer": "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
+    "options": [
+      "「历程」chỉ chặng đường dài, không tầm thường mà con người hay tổ chức đã trải qua (như cách mạng, chiến đấu, trưởng thành), mang sắc thái trang trọng, dùng trong văn viết và chỉ việc đã qua. 「过程」dùng rộng hơn cho mọi sự việc, dùng được cả văn nói lẫn văn viết và cho cả quá khứ, hiện tại, tương lai.",
+      "Cả hai đều có nghĩa nghe theo ý người khác. 「屈服」mang nghĩa tiêu cực (nhượng bộ trước áp lực, kẻ địch, bỏ cuộc đấu tranh) và chỉ mang tân ngữ khi thêm「于」; còn「服从」mang nghĩa trung tính (tuân theo mệnh lệnh, tổ chức, quy định), phạm vi rộng hơn và có thể mang tân ngữ trực tiếp.",
+      "Cả hai đều có thể tả địa thế núi cao và nguy hiểm, nhưng「险峻」nhấn mạnh núi cao và dốc; còn「险恶」nhấn mạnh sự hung hiểm, đáng sợ. Ngoài ra,「险恶」còn dùng để tả bệnh tình, hoàn cảnh nguy kịch hoặc lòng dạ gian ác, tội ác.",
+      "「摸索」chỉ việc dò dẫm tìm từng chút một khi chưa rõ phương hướng hoặc thiếu kinh nghiệm, thường đi với 方向、经验、方法. 「探索」nhấn mạnh nghiên cứu sâu để phát hiện điều ẩn giấu và giải quyết vấn đề khó, thường đi với 本质、根源、奥秘、规律."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L7-exp-038",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 136,
+    "needs_review": false,
+    "explanation": "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+    "prompt": "Giải thích ý nghĩa và cấu trúc của「比起……（来）」",
+    "referenceAnswer": "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+    "options": [
+      "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
+      "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
+      "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+      "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt)."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-039",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 137,
+    "needs_review": false,
+    "explanation": "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
+    "prompt": "Giải thích ý nghĩa và hai cách kết hợp của「无比」trong bài",
+    "referenceAnswer": "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
+    "options": [
+      "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+      "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
+      "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+      "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-040",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 137,
+    "needs_review": false,
+    "explanation": "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
+    "prompt": "Giải thích ý nghĩa và sắc thái biểu cảm của「非凡」",
+    "referenceAnswer": "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
+    "options": [
+      "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+      "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
+      "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
+      "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-041",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 137,
+    "needs_review": false,
+    "explanation": "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+    "prompt": "Giải thích ý nghĩa và đặc điểm của cấu trúc「V1了V2，V2了V1」（như「结了落，落了结」）",
+    "referenceAnswer": "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+    "options": [
+      "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
+      "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+      "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+      "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-042",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 138,
+    "needs_review": false,
+    "explanation": "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+    "prompt": "Giải thích cách dùng lượng từ「枚」",
+    "referenceAnswer": "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+    "options": [
+      "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+      "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱).",
+      "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
+      "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L7-exp-043",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 138,
+    "needs_review": false,
+    "explanation": "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
+    "prompt": "Giải thích ý nghĩa của phó từ「一时」và từ liên kết「一时半会儿」",
+    "referenceAnswer": "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
+    "options": [
+      "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết.",
+      "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+      "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn.",
+      "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就)."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L7-exp-044",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 133,
+    "needs_review": false,
+    "explanation": "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
+    "prompt": "Giải thích quán dụng ngữ「耍小聪明」theo chú thích ① của bài",
+    "referenceAnswer": "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
+    "options": [
+      "「非凡」là tính từ mang nghĩa tích cực (褒义词), có nghĩa là \"vượt trội hơn mức bình thường, khác thường, phi thường\" (ví dụ: 热闹非凡、非凡的成就).",
+      "「耍小聪明」là quán dụng ngữ mang nghĩa tiêu cực, chỉ việc dùng mưu mẹo nhỏ trong những chuyện vụn vặt để bảo vệ lợi ích cá nhân (giở trò khôn vặt).",
+      "「比起……（来）」có nghĩa là \"so với...\" (tương đương「跟……相比」), dùng để đưa ra đối tượng so sánh ở vế trước rồi nêu nhận xét ở vế sau.",
+      "「一时」là phó từ biểu thị hành động xảy ra trong thời gian ngắn, mang nghĩa \"tạm thời, trong chốc lát\". 「一时半会儿」dùng trong khẩu ngữ, cũng chỉ khoảng thời gian khá ngắn."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-045",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 133,
+    "needs_review": false,
+    "explanation": "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
+    "prompt": "Giải thích xuất xứ và hình ảnh của câu thơ「千山鸟飞绝，万径人踪灭」",
+    "referenceAnswer": "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
+    "options": [
+      "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
+      "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
+      "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+      "Cấu trúc này biểu thị hai hành động liên tục luân phiên lặp đi lặp lại. 「了」là trợ từ biểu thị động tác hoặc biến đổi đã hoàn thành, và các động từ dùng trong mẫu này thường là động từ đơn âm tiết."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L7-exp-046",
+    "lesson": 7,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 133,
+    "needs_review": false,
+    "explanation": "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
+    "prompt": "Giải thích điển cố và ý nghĩa của từ「南柯」trong bài",
+    "referenceAnswer": "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
+    "options": [
+      "Câu thơ trích từ bài《江雪》của nhà thơ Liễu Tông Nguyên đời Đường, miêu tả khung cảnh mùa đông vắng lặng: chim không bay trên ngàn núi, không còn dấu chân người trên vạn lối mòn, chỉ có ông lão mặc áo tơi đội nón lá một mình câu cá giữa sông tuyết lạnh.",
+      "「枚」là lượng từ tương đương「个」, thường dùng cho các vật có kích thước nhỏ (tiền xu, tem, huy chương, quả nhỏ...) hoặc một số vũ khí cỡ lớn (tên lửa, hỏa tiễn). Từ này thường dùng trong văn viết, mang sắc thái trang trọng.",
+      "「南柯」xuất phát từ thành ngữ「南柯一梦」(giấc mộng Nam Kha) trong truyện đời Đường《南柯太守传》kể về Thuần Vu Phần mơ làm thái thú nước Đại Hòe An hưởng vinh hoa, tỉnh dậy mới biết chỉ là tổ kiến dưới gốc cây hòe. Ngày nay dùng để chỉ một giấc mộng hão hoặc việc theo đuổi danh lợi rốt cuộc hóa thành công cốc.",
+      "Khi đứng sau tính từ song âm tiết (tính từ 2 âm tiết + 无比), 「无比」nghĩa là \"không gì sánh bằng\" (như 险峻无比、英勇无比). Khi đứng trước tính từ hoặc động từ (无比 + tính từ/động từ), 「无比」có nghĩa là \"vô cùng, rất\" (như 无比幸福、无比热爱)."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-020",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 153,
+    "needs_review": false,
+    "explanation": "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
+    "prompt": "Phân biệt ý nghĩa và cách dùng của「完满」「完美」「完备」.",
+    "referenceAnswer": "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
+    "options": [
+      "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束).",
+      "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
+      "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
+      "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-021",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 154,
+    "needs_review": false,
+    "explanation": "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
+    "prompt": "Phân biệt ý nghĩa và cách dùng của「信赖」「信任」「相信」.",
+    "referenceAnswer": "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
+    "options": [
+      "Cả hai đều là tính từ chỉ sự khác thường. 「古怪」nhấn mạnh tính chất hiếm gặp, lập dị của bản thân sự vật, nghĩa nặng hơn, thường mang sắc thái chê bai và kết hợp được thành「稀奇古怪」「古里古怪」; 「奇怪」nhấn mạnh cảm nhận tâm lý khó hiểu của con người, nghĩa nhẹ hơn, mang sắc thái trung tính.",
+      "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
+      "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
+      "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-022",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 154,
+    "needs_review": false,
+    "explanation": "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ.",
+    "prompt": "Phân biệt sự khác nhau giữa「回想」và「回忆」.",
+    "referenceAnswer": "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ.",
+    "options": [
+      "Cả ba đều là tính từ mang nghĩa đầy đủ, trọn vẹn.「完满」nhấn mạnh sự viên mãn, không thiếu sót (dùng cho công việc, sự việc, vấn đề);「完美」nhấn mạnh vẻ đẹp không tì vết, sắc thái khen ngợi nặng nhất (dùng cho hình tượng, ngôn ngữ, kết cấu, hình thức);「完备」nhấn mạnh sự đầy đủ mọi thứ cần có, sắc thái trung tính (dùng cho thiết bị, tài liệu, thủ tục, pháp luật).",
+      "Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ.「回想」chỉ việc nghĩ lại một cách bình thường, tự nhiên, ngữ nghĩa nhẹ hơn;「回忆」nhấn mạnh việc có ý thức gợi lại chuyện xưa trong tâm trí, ngữ nghĩa nặng hơn. Ngoài ra,「回忆」còn làm danh từ được (ví dụ: 甜蜜的回忆, 陷入回忆), còn「回想」chỉ làm động từ.",
+      "Cả ba đều là động từ mang nghĩa không nghi ngờ và dùng được cho người/tổ chức.「信赖」nhấn mạnh tin tưởng và dựa vào,「信任」nhấn mạnh dám giao phó/trọng dụng,「相信」nhấn mạnh cho là đúng/xác thực.「信任」không dùng cho sự vật;「信赖、信任」thường không dùng cho bản thân (自己), chỉ mang tân ngữ danh từ và thiên về văn viết, còn「相信」dùng được cho bản thân, mang tân ngữ phi danh từ và thông dụng cả văn nói lẫn văn viết.",
+      "Cả hai đều có nghĩa hạn chế, kiểm soát. 「束缚」mang nghĩa nặng hơn (hạn chế trong phạm vi chật hẹp hoặc trói buộc vật lý), mang sắc thái tiêu cực, hay đi với tư tưởng/quan niệm lạc hậu và không láy được; 「约束」mang nghĩa nhẹ hơn, trung tính, hay đi với quy định/pháp luật và có thể láy dạng ABAB (约束约束)."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-023",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 155,
+    "needs_review": false,
+    "explanation": "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
+    "prompt": "Giải thích ý nghĩa và cách dùng của cấu trúc「只要X，（就）不愁Y」, so sánh với「只要……，就……」.",
+    "referenceAnswer": "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
+    "options": [
+      "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
+      "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+      "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+      "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-024",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 155,
+    "needs_review": false,
+    "explanation": "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+    "prompt": "Giải thích ý nghĩa và sắc thái biểu cảm của phó từ「一味」.",
+    "referenceAnswer": "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+    "options": [
+      "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+      "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+      "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+      "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假)."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-025",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 156,
+    "needs_review": false,
+    "explanation": "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+    "prompt": "Giải thích cách dùng của lượng từ「分」trong câu「虽然它有那么一分义气」.",
+    "referenceAnswer": "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+    "options": [
+      "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
+      "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+      "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác.",
+      "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似)."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-026",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 156,
+    "needs_review": false,
+    "explanation": "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
+    "prompt": "Giải thích ý nghĩa và cách dùng của phó từ「照例」.",
+    "referenceAnswer": "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
+    "options": [
+      "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
+      "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+      "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+      "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa)."
+    ],
+    "answerIndex": 0
+  },
+  {
+    "id": "L8-exp-027",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 157,
+    "needs_review": false,
+    "explanation": "「予」là động từ nghĩa là cho/trao, còn「不予」là dạng phủ định (không cho, không chấp nhận, không giải quyết), dùng trong văn viết trang trọng. Các kết hợp thường gặp: 不予解释 (không giải thích), 不予考虑 (không xem xét), 不予通报 (không thông báo), 不予理睬 (không đoái hoài), 不予答复 (không trả lời), 不予批准 (không phê duyệt).",
+    "prompt": "Giải thích cách dùng của「不予」và nêu một số cụm kết hợp thường gặp.",
+    "referenceAnswer": "「予」là động từ nghĩa là cho/trao, còn「不予」là dạng phủ định (không cho, không chấp nhận, không giải quyết), dùng trong văn viết trang trọng. Các kết hợp thường gặp: 不予解释 (không giải thích), 不予考虑 (không xem xét), 不予通报 (không thông báo), 不予理睬 (không đoái hoài), 不予答复 (không trả lời), 不予批准 (không phê duyệt).",
+    "options": [
+      "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
+      "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
+      "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+      "「予」là động từ nghĩa là cho/trao, còn「不予」là dạng phủ định (không cho, không chấp nhận, không giải quyết), dùng trong văn viết trang trọng. Các kết hợp thường gặp: 不予解释 (không giải thích), 不予考虑 (không xem xét), 不予通报 (không thông báo), 不予理睬 (không đoái hoài), 不予答复 (không trả lời), 不予批准 (không phê duyệt)."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-028",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 157,
+    "needs_review": false,
+    "explanation": "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+    "prompt": "Giải thích cách dùng của「不得」đặt sau động từ hoặc tính từ.",
+    "referenceAnswer": "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+    "options": [
+      "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
+      "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+      "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ.",
+      "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似)."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L8-exp-029",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 152,
+    "needs_review": false,
+    "explanation": "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác.",
+    "prompt": "Giải thích ý nghĩa của thành ngữ/tục ngữ「这山望着那山高」.",
+    "referenceAnswer": "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác.",
+    "options": [
+      "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+      "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假).",
+      "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+      "「这山望着那山高」(đứng núi này trông núi nọ) dùng để chỉ việc không hài lòng với hoàn cảnh, công việc hiện tại của bản thân mà luôn ngưỡng mộ, ao ước hoàn cảnh của người khác."
+    ],
+    "answerIndex": 3
+  },
+  {
+    "id": "L8-exp-030",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 152,
+    "needs_review": false,
+    "explanation": "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
+    "prompt": "Giải thích ý nghĩa và điển cố của thành ngữ「克绍箕裘」.",
+    "referenceAnswer": "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
+    "options": [
+      "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+      "「只要X，（就）不愁Y」nghĩa là chỉ cần có điều kiện X thì không phải lo lắng về Y; trước「不愁」có thể thêm「就」, sau「不愁」thường đi kèm từ phủ định. Khác với「只要……，就……」không hạn chế vế sau, ở cấu trúc này Y phải là điều đáng lo ngại nên không thể nói「只要他同意，我不愁去」.",
+      "「克绍箕裘」nghĩa là có thể kế thừa sự nghiệp của cha ông (克: có thể, 绍: kế thừa, 箕裘: chỉ nghề của cha). Xuất xứ từ《礼记·学记》: con thợ rèn giỏi trước học may áo da (裘), con thợ làm cung giỏi trước học đan cái ki (箕), học từ dễ đến khó để trở thành thợ giỏi.",
+      "「不得」đặt sau động từ hoặc tính từ biểu thị không thể, không được hoặc không thích hợp. Một số cụm không mang tân ngữ (như 动弹不得, 哭笑不得, 马虎不得, 摸不得), một số cụm có thể mang tân ngữ (như 见不得人, 远水救不得近火, 来不得半点虚假)."
+    ],
+    "answerIndex": 2
+  },
+  {
+    "id": "L8-exp-031",
+    "lesson": 8,
+    "type": "explain",
+    "isFourChar": false,
+    "source": "pdf",
+    "page": 151,
+    "needs_review": false,
+    "explanation": "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+    "prompt": "Giải thích nghĩa gốc và nghĩa bóng của từ「反哺」.",
+    "referenceAnswer": "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+    "options": [
+      "「分」là lượng từ biểu thị cấp độ hoặc tỉ lệ phần trăm của mức độ sự vật, hành vi (一分 tương đương 10%). Thường dùng sau các số từ như「一、三、七」hoặc「几」(ví dụ: 一分耕耘一分收获, 七分优点三分缺点, 几分相似).",
+      "Theo truyền thuyết, khi quạ con còn nhỏ được quạ mẹ kiếm mồi nuôi lớn; đến khi quạ con trưởng thành lại đi kiếm mồi mớm trả nuôi lại quạ mẹ. Nghĩa bóng dùng để ví con cái trưởng thành biết phụng dưỡng, báo hiếu cha mẹ.",
+      "「一味」là phó từ, nghĩa là đơn thuần, cứ một mực; biểu thị việc không màng điều kiện và tình hình khách quan mà cố chấp giữ một cách làm không chịu thay đổi. Từ này thường mang sắc thái nghĩa xấu (biếm nghĩa).",
+      "「照例」là phó từ, nghĩa là theo thông lệ, như thường lệ, chỉ hành động làm theo thói quen hoặc lẽ thường. Hành vi đứng sau「照例」là việc quen thuộc thường làm, đôi khi có thể thêm「地」, thường bổ nghĩa cho cụm động từ."
+    ],
+    "answerIndex": 1
+  },
+  {
+    "id": "L1-fib-001",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「皱眉头」(zhòu méitóu) — nhíu mày.",
+    "sentence": "事情越来越难办了，王主任不由得（ ）起了眉头。",
+    "answer": "皱",
+    "options": [
+      "撅",
+      "皱",
+      "甩",
+      "盯"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "事情越来越难办了，王主任不由得皱起了眉头。",
+    "pinyin": "shì qíng yuè lái yuè nán bàn le， wáng zhǔ rèn bù yóu de zhòu qǐ le méi tóu。"
+  },
+  {
+    "id": "L1-fib-002",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「撅着嘴」(juē zhe zuǐ) — bĩu môi, tỏ vẻ không vui.",
+    "sentence": "那个小孩儿（ ）着嘴，看样子他不太高兴。",
+    "answer": "撅",
+    "options": [
+      "咽",
+      "皱",
+      "抹",
+      "撅"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "那个小孩儿撅着嘴，看样子他不太高兴。",
+    "pinyin": "nà ge xiǎo hái ér juē zhe zuǐ， kàn yàng zi tā bù tài gāo xìng。"
+  },
+  {
+    "id": "L1-fib-003",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「凑近」(còu jìn) — ghé sát lại gần tai để nói nhỏ.",
+    "sentence": "他（ ）近小王的耳朵，说了几句话。",
+    "answer": "凑",
+    "options": [
+      "待",
+      "引",
+      "凑",
+      "投"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "他凑近小王的耳朵，说了几句话。",
+    "pinyin": "tā còu jìn xiǎo wáng de ěr duǒ， shuō le jǐ jù huà。"
+  },
+  {
+    "id": "L1-fib-004",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「引得大家笑了起来」(yǐn) — khiến/làm cho mọi người bật cười.",
+    "sentence": "老李这一句话，（ ）得大家笑了起来。",
+    "answer": "引",
+    "options": [
+      "凑",
+      "引",
+      "投",
+      "盯"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "老李这一句话，引得大家笑了起来。",
+    "pinyin": "lǎo lǐ zhè yī jù huà， yǐn dé dà jiā xiào le qǐ lái。"
+  },
+  {
+    "id": "L1-fib-005",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「把嘴一抹」(mǒ) — quệt/lau miệng một cái rồi đi luôn.",
+    "sentence": "他吃完饭把嘴一（ ）就走了，连声“谢谢”也没说。",
+    "answer": "抹",
+    "options": [
+      "咽",
+      "撅",
+      "甩",
+      "抹"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他吃完饭把嘴一抹就走了，连声“谢谢”也没说。",
+    "pinyin": "tā chī wán fàn bǎ zuǐ yī mǒ jiù zǒu le， lián shēng “ xiè xiè ” yě méi shuō。"
+  },
+  {
+    "id": "L1-fib-006",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「咽不下去」(yàn) — thuốc đắng quá không nuốt trôi được.",
+    "sentence": "这么苦的药，我实在（ ）不下去。",
+    "answer": "咽",
+    "options": [
+      "咽",
+      "甩",
+      "抹",
+      "盯"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "这么苦的药，我实在咽不下去。",
+    "pinyin": "zhè me kǔ de yào， wǒ shí zài yàn bù xià qù。"
+  },
+  {
+    "id": "L1-fib-007",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「盯着照片」(dīng) — nhìn chằm chằm vào bức ảnh trên tường.",
+    "sentence": "他（ ）着墙上的照片，一声也不响。",
+    "answer": "盯",
+    "options": [
+      "凑",
+      "皱",
+      "盯",
+      "投"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "他盯着墙上的照片，一声也不响。",
+    "pinyin": "tā dīng zhe qiáng shàng de zhào piān， yī shēng yě bù xiǎng。"
+  },
+  {
+    "id": "L1-fib-008",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「一甩头」(shuǎi) — hất đầu quay đi vì giận/gấp.",
+    "sentence": "她急了，一（ ）头就走了。",
+    "answer": "甩",
+    "options": [
+      "甩",
+      "抹",
+      "撅",
+      "凑"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "她急了，一甩头就走了。",
+    "pinyin": "tā jí le， yī shuǎi tóu jiù zǒu le。"
+  },
+  {
+    "id": "L1-fib-009",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「平等待人」(dài rén) — đối xử bình đẳng với mọi người.",
+    "sentence": "我们应该平等（ ）人。",
+    "answer": "待",
+    "options": [
+      "待",
+      "引",
+      "投",
+      "盯"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "我们应该平等待人。",
+    "pinyin": "wǒ men yīng gāi píng děng dài rén。"
+  },
+  {
+    "id": "L1-fib-010",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「把目光投到……身上」(tóu) — hướng/dồn ánh mắt về phía tên trộm.",
+    "sentence": "大家把目光都（ ）到了那个小偷身上。",
+    "answer": "投",
+    "options": [
+      "投",
+      "待",
+      "引",
+      "凑"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "大家把目光都投到了那个小偷身上。",
+    "pinyin": "dà jiā bǎ mù guāng dōu tóu dào le nà ge xiǎo tōu shēn shàng。"
+  },
+  {
+    "id": "L1-fib-011",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「很满意」(mǎnyì) — hài lòng; ông chủ không hài lòng vì tiết lộ chuyện công ty.",
+    "sentence": "他把公司里的事告诉了外人，老板对他很不（ ）。",
+    "answer": "满意",
+    "options": [
+      "得意",
+      "深邃",
+      "忧愁",
+      "满意"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他把公司里的事告诉了外人，老板对他很不满意。",
+    "pinyin": "tā bǎ gōng sī lǐ de shì gào sù le wài rén， lǎo bǎn duì tā hěn bù mǎn yì。"
+  },
+  {
+    "id": "L1-fib-012",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「提示一下」(tíshì) — gợi ý khi nghĩ mãi không ra.",
+    "sentence": "她喜欢自己思考解决问题，实在想不出来的时候，才请老师（ ）一下。",
+    "answer": "提示",
+    "options": [
+      "提醒",
+      "提示",
+      "得意",
+      "嘲笑"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "她喜欢自己思考解决问题，实在想不出来的时候，才请老师提示一下。",
+    "pinyin": "tā xǐ huān zì jǐ sī kǎo jiě jué wèn tí， shí zài xiǎng bù chū lái de shí hòu， cái qǐng lǎo shī tí shì yī xià。"
+  },
+  {
+    "id": "L1-fib-013",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「别得意得太早」(déyì) — đừng đắc ý/tự mãn quá sớm khi trận đấu chưa kết thúc.",
+    "sentence": "比赛还没结束呢，你别（ ）得太早了。",
+    "answer": "得意",
+    "options": [
+      "忧郁",
+      "得意",
+      "满意",
+      "深刻"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "比赛还没结束呢，你别得意得太早了。",
+    "pinyin": "bǐ sài hái méi jié shù ne， nǐ bié dé yì dé tài zǎo le。"
+  },
+  {
+    "id": "L1-fib-014",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「目光深邃」(shēnsuì) — ánh mắt sâu thẳm, toát vẻ trí tuệ.",
+    "sentence": "照片上的老人目光（ ），一看就知道这是一位很有智慧的老人。",
+    "answer": "深邃",
+    "options": [
+      "忧郁",
+      "深邃",
+      "得意",
+      "深刻"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "照片上的老人目光深邃，一看就知道这是一位很有智慧的老人。",
+    "pinyin": "zhào piān shàng de lǎo rén mù guāng shēn suì， yī kàn jiù zhī dào zhè shì yī wèi hěn yǒu zhì huì de lǎo rén。"
+  },
+  {
+    "id": "L1-fib-015",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「问题提得很深刻」(shēnkè) — đặt vấn đề rất sâu sắc.",
+    "sentence": "别看他年纪不大，可是问题提得很（ ）。",
+    "answer": "深刻",
+    "options": [
+      "满意",
+      "忧愁",
+      "深刻",
+      "深邃"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "别看他年纪不大，可是问题提得很深刻。",
+    "pinyin": "bié kàn tā nián jì bù dà， kě shì wèn tí tí dé hěn shēn kè。"
+  },
+  {
+    "id": "L1-fib-016",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「嘲笑自己」(cháoxiào) — tự giễu cợt/chế giễu trí nhớ của bản thân (có thể dùng tự trào).",
+    "sentence": "这么点事都记不住，我忍不住（ ）起自己的“好记性”来。",
+    "answer": "嘲笑",
+    "options": [
+      "得意",
+      "提示",
+      "嘲笑",
+      "提醒"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "这么点事都记不住，我忍不住嘲笑起自己的“好记性”来。",
+    "pinyin": "zhè me diǎn shì dōu jì bú zhù， wǒ rěn bú zhù cháo xiào qǐ zì jǐ de “ hǎo jì xìng ” lái。"
+  },
+  {
+    "id": "L1-fib-017",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「人人很忧愁」(yōuchóu) — lo lắng, sầu muộn vì việc làm ăn sa sút.",
+    "sentence": "近来公司生意不好，人人都很（ ）。",
+    "answer": "忧愁",
+    "options": [
+      "忧郁",
+      "得意",
+      "满意",
+      "忧愁"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "近来公司生意不好，人人都很忧愁。",
+    "pinyin": "jìn lái gōng sī shēng yì bù hǎo， rén rén dōu hěn yōu chóu。"
+  },
+  {
+    "id": "L1-fib-018",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「性格忧郁」(yōuyù) — tính cách u uất, trầm buồn (thường đi với 性格).",
+    "sentence": "性格（ ）的人一般比较内向。",
+    "answer": "忧郁",
+    "options": [
+      "深邃",
+      "忧郁",
+      "忧愁",
+      "深刻"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "性格忧郁的人一般比较内向。",
+    "pinyin": "xìng gé yōu yù de rén yì bān bǐ jiào nèi xiàng。"
+  },
+  {
+    "id": "L1-fib-019",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「讥笑她」(jīxiào) — chế nhạo, mỉa mai đầy ác ý khiến cô tức giận.",
+    "sentence": "她也知道那些人是在（ ）她，所以总是瞪着眼睛，不说一句话，后来连头也不回了。",
+    "answer": "讥笑",
+    "options": [
+      "提示",
+      "讥笑",
+      "提醒",
+      "满意"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "她也知道那些人是在讥笑她，所以总是瞪着眼睛，不说一句话，后来连头也不回了。",
+    "pinyin": "tā yě zhī dào nà xiē rén shì zài jī xiào tā， suǒ yǐ zǒng shì dèng zhuó yǎn jīng， bù shuō yī jù huà， hòu lái lián tóu yě bù huí le。"
+  },
+  {
+    "id": "L1-fib-020",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 15,
+    "needs_review": false,
+    "explanation": "「提醒不要超速」(tíxǐng) — nhắc nhở để tránh mắc lỗi/nguy hiểm trên cao tốc.",
+    "sentence": "在高速公路上，我（ ）爱开快车的小王不要超速行驶。",
+    "answer": "提醒",
+    "options": [
+      "提醒",
+      "提示",
+      "嘲笑",
+      "讥笑"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "在高速公路上，我提醒爱开快车的小王不要超速行驶。",
+    "pinyin": "zài gāo sù gōng lù shàng， wǒ tí xǐng ài kāi kuài chē de xiǎo wáng bú yào chāo sù xíng shǐ。"
+  },
+  {
+    "id": "L1-fib-021",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「笑眯眯」(xiàomīmī) — cười híp mắt, miêu tả ánh mắt hiền hậu.",
+    "sentence": "再盯着父亲的眼睛瞧，觉得他那双笑（ ）的小眼睛也和夜空一样深邃、神秘。",
+    "answer": "眯眯",
+    "options": [
+      "呵呵",
+      "嘻嘻",
+      "眯眯",
+      "哈哈"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "再盯着父亲的眼睛瞧，觉得他那双笑眯眯的小眼睛也和夜空一样深邃、神秘。",
+    "pinyin": "zài dīng zhe fù qīn de yǎn jīng qiáo， jué de tā nà shuāng xiào mī mī de xiǎo yǎn jīng yě hé yè kōng yī yàng shēn suì、 shén mì。"
+  },
+  {
+    "id": "L1-fib-022",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「直到……才/也」(zhídào) — cho đến khi tôi đắc ý reo lên.",
+    "sentence": "当我苦思冥想，觉得小脑瓜子发涨的时候，父亲便会给予巧妙的提示，（ ）我得意地叫起来，他也“嘿嘿”地笑了。",
+    "answer": "直到",
+    "options": [
+      "甚至",
+      "直到",
+      "一直",
+      "到"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "当我苦思冥想，觉得小脑瓜子发涨的时候，父亲便会给予巧妙的提示，直到我得意地叫起来，他也“嘿嘿”地笑了。",
+    "pinyin": "dāng wǒ kǔ sī míng xiǎng， jué de xiǎo nǎo guā zi fā zhǎng de shí hòu， fù qīn biàn huì jǐ yǔ qiǎo miào de tí shì， zhí dào wǒ dé yì dì jiào qǐ lái， tā yě “ hēi hēi ” dì xiào le。"
+  },
+  {
+    "id": "L1-fib-023",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「启发他们」(qǐfā) — gợi mở, khai sáng cho các bạn nhỏ đoán câu đố.",
+    "sentence": "我把这个谜语拿去考小伙伴们，把最后一句改成“镜子里有个小狗子”，也像父亲那样把眼睛一张一合地去（ ）他们。",
+    "answer": "启发",
+    "options": [
+      "开发",
+      "发现",
+      "启发",
+      "打发"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "我把这个谜语拿去考小伙伴们，把最后一句改成“镜子里有个小狗子”，也像父亲那样把眼睛一张一合地去启发他们。",
+    "pinyin": "wǒ bǎ zhè ge mí yǔ ná qù kǎo xiǎo huǒ bàn men， bǎ zuì hòu yī jù gǎi chéng “ jìng zi lǐ yǒu gè xiǎo gǒu zi ”， yě xiàng fù qīn nà yàng bǎ yǎn jīng yī zhāng yī hé dì qù qǐ fā tā men。"
+  },
+  {
+    "id": "L1-fib-024",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「委屈得不行」(bùxíng) — cấu trúc 「Adj + 得不行」 biểu thị mức độ cực kỳ (tủi thân không chịu nổi).",
+    "sentence": "我忽然觉得委屈得（ ），眼泪吧嗒吧嗒掉下来。",
+    "answer": "不行",
+    "options": [
+      "不了",
+      "不得",
+      "不行",
+      "不能"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "我忽然觉得委屈得不行，眼泪吧嗒吧嗒掉下来。",
+    "pinyin": "wǒ hū rán jué de wěi qū dé bù xíng， yǎn lèi bā dā bā dā diào xià lái。"
+  },
+  {
+    "id": "L1-fib-025",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「很喜欢，又不肯说」(yòu) — lại (biểu thị hai tình huống tồn tại song song mang tính trái ngược nhẹ).",
+    "sentence": "一定是有一件东西你很喜欢，（ ）不肯跟爸爸说，对不对？",
+    "answer": "又",
+    "options": [
+      "反",
+      "又",
+      "还",
+      "再"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "一定是有一件东西你很喜欢，又不肯跟爸爸说，对不对？",
+    "pinyin": "yí dìng shì yǒu yī jiàn dōng xī nǐ hěn xǐ huān， yòu bù kěn gēn bà bà shuō， duì bú duì？"
+  },
+  {
+    "id": "L1-fib-026",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「猜不中」(cāi bù zhòng) — đoán không trúng.",
+    "sentence": "你猜不（ ）的，也变不出来，这回得靠我自己。",
+    "answer": "中",
+    "options": [
+      "会",
+      "中",
+      "出",
+      "来"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "你猜不中的，也变不出来，这回得靠我自己。",
+    "pinyin": "nǐ cāi bù zhōng de， yě biàn bù chū lái， zhè huí dé kào wǒ zì jǐ。"
+  },
+  {
+    "id": "L1-fib-027",
+    "lesson": 1,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 16,
+    "needs_review": false,
+    "explanation": "「想尽办法」(xiǎng jìn bànfǎ) — cụm cố định: nghĩ hết mọi cách.",
+    "sentence": "说不管他要什么，女儿都会想（ ）办法“变”出来的。",
+    "answer": "尽",
+    "options": [
+      "完",
+      "透",
+      "到",
+      "尽"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "说不管他要什么，女儿都会想尽办法“变”出来的。",
+    "pinyin": "shuō bù guǎn tā yào shén me， nǚ ér dū huì xiǎng jǐn bàn fǎ “ biàn ” chū lái de。"
+  },
+  {
+    "id": "L6-fib-001",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「奇怪」(qíguài) — kỳ lạ: bình thường hoạt bát đột nhiên ít nói, tạo cảm giác ngạc nhiên trung tính.",
+    "sentence": "他平时是个开朗活泼的人，最近忽然变得沉默寡言起来，大家都觉得有点（ ）。",
+    "answer": "奇怪",
+    "options": [
+      "犹豫",
+      "奇怪",
+      "懊恼",
+      "古怪"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "他平时是个开朗活泼的人，最近忽然变得沉默寡言起来，大家都觉得有点奇怪。",
+    "pinyin": "tā píng shí shì gè kāi lǎng huó pō de rén， zuì jìn hū rán biàn dé chén mò guǎ yán qǐ lái， dà jiā dōu jué de yǒu diǎn qí guài。"
+  },
+  {
+    "id": "L6-fib-002",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「束缚」(shùfù) — trói buộc: đi với 「旧的观念」(quan niệm cũ) + 「手脚」.",
+    "sentence": "在经济改革方面，我们不能让旧的观念（ ）自己的手脚。",
+    "answer": "束缚",
+    "options": [
+      "约束",
+      "懊悔",
+      "束缚",
+      "踌躇"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "在经济改革方面，我们不能让旧的观念束缚自己的手脚。",
+    "pinyin": "zài jīng jì gǎi gé fāng miàn， wǒ men bù néng ràng jiù de guān niàn shù fù zì jǐ de shǒu jiǎo。"
+  },
+  {
+    "id": "L6-fib-003",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「犹豫不决」(yóuyù bù jué) — do dự không quyết định được (chú ý: không đặt 踌躇 làm nhiễu vì 踌躇不决 cũng đúng).",
+    "sentence": "这个假期小王打算去南方的一座名山旅游，但是，是去武夷山还是峨眉山，他还在（ ）不决。",
+    "answer": "犹豫",
+    "options": [
+      "犹豫",
+      "懊恼",
+      "束缚",
+      "古怪"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "这个假期小王打算去南方的一座名山旅游，但是，是去武夷山还是峨眉山，他还在犹豫不决。",
+    "pinyin": "zhè ge jià qī xiǎo wáng dǎ suàn qù nán fāng de yī zuò míng shān lǚ yóu， dàn shì， shì qù wǔ yí shān hái shì é méi shān， tā hái zài yóu yù bù jué。"
+  },
+  {
+    "id": "L6-fib-004",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「懊悔」(àohuǐ) — hối hận, ăn năn vì đã bỏ lỡ cơ hội du học.",
+    "sentence": "两年前我有一次出国留学的机会，但因为某些原因而放弃了，现在想起来很（ ）。",
+    "answer": "懊悔",
+    "options": [
+      "懊悔",
+      "奇怪",
+      "犹豫",
+      "懊恼"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "两年前我有一次出国留学的机会，但因为某些原因而放弃了，现在想起来很懊悔。",
+    "pinyin": "liǎng nián qián wǒ yǒu yī cì chū guó liú xué de jī huì， dàn yīn wèi mǒu xiē yuán yīn ér fàng qì le， xiàn zài xiǎng qǐ lái hěn ào huǐ。"
+  },
+  {
+    "id": "L6-fib-005",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「表情有些奇怪」(qíguài) — biểu cảm có chút khác thường (không đặt 古怪 làm nhiễu vì sách ôn tập chấp nhận cả hai).",
+    "sentence": "今天我和同屋在路上遇到小娜，我发现同屋的表情有些（ ）。",
+    "answer": "奇怪",
+    "options": [
+      "踌躇",
+      "懊悔",
+      "束缚",
+      "奇怪"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "今天我和同屋在路上遇到小娜，我发现同屋的表情有些奇怪。",
+    "pinyin": "jīn tiān wǒ hé tóng wū zài lù shàng yù dào xiǎo nà， wǒ fā xiàn tóng wū de biǎo qíng yǒu xiē qí guài。"
+  },
+  {
+    "id": "L6-fib-006",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「犹豫着拿不定主意」(yóuyù) — lưỡng lự, dùng tự nhiên trong khẩu ngữ 「真让人着急」.",
+    "sentence": "时间都快到了，他还是（ ）着拿不定主意，真让人着急。",
+    "answer": "犹豫",
+    "options": [
+      "古怪",
+      "懊恼",
+      "约束",
+      "犹豫"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "时间都快到了，他还是犹豫着拿不定主意，真让人着急。",
+    "pinyin": "shí jiān dōu kuài dào le， tā hái shì yóu yù zhe ná bù dìng zhǔ yì， zhēn ràng rén zháo jí。"
+  },
+  {
+    "id": "L6-fib-007",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「踌躇满志」(chóuchú mǎnzhì) — thành ngữ cố định: đắc ý, mãn nguyện khi đạt được học vị tiến sĩ.",
+    "sentence": "他终于拿到了博士学位，一副（ ）满志的样子。",
+    "answer": "踌躇",
+    "options": [
+      "古怪",
+      "踌躇",
+      "犹豫",
+      "懊悔"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "他终于拿到了博士学位，一副踌躇满志的样子。",
+    "pinyin": "tā zhōng yú ná dào le bó shì xué wèi， yī fù chóu chú mǎn zhì de yàng zi。"
+  },
+  {
+    "id": "L6-fib-008",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「束缚起来」(shùfù) — nghĩa đen: trói chặt cơ thể lại để cướp tài sản.",
+    "sentence": "这些歹徒进屋后，把我们的身体（ ）起来，然后就开始抢劫财物。",
+    "answer": "束缚",
+    "options": [
+      "束缚",
+      "奇怪",
+      "懊恼",
+      "约束"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "这些歹徒进屋后，把我们的身体束缚起来，然后就开始抢劫财物。",
+    "pinyin": "zhè xiē dǎi tú jìn wū hòu， bǎ wǒ men de shēn tǐ shù fù qǐ lái， rán hòu jiù kāi shǐ qiǎng jié cái wù。"
+  },
+  {
+    "id": "L6-fib-009",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「约束学生」(yuēshù) — ràng buộc, đi với 「规章制度」(quy chế, nội quy).",
+    "sentence": "每个学校都有一些（ ）学生的规章制度，这对孩子来说有好处。",
+    "answer": "约束",
+    "options": [
+      "懊悔",
+      "约束",
+      "束缚",
+      "犹豫"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "每个学校都有一些约束学生的规章制度，这对孩子来说有好处。",
+    "pinyin": "měi gè xué xiào dōu yǒu yī xiē yuē shù xué shēng de guī zhāng zhì dù， zhè duì hái zi lái shuō yǒu hǎo chù。"
+  },
+  {
+    "id": "L6-fib-010",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「样子非常古怪」(gǔguài) — kỳ dị, quái đản, sắc thái tiêu cực/đáng sợ.",
+    "sentence": "电影里的那个外星人样子非常（ ），脑袋比身体还要大，看起来有些吓人。",
+    "answer": "古怪",
+    "options": [
+      "古怪",
+      "束缚",
+      "懊恼",
+      "奇怪"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "电影里的那个外星人样子非常古怪，脑袋比身体还要大，看起来有些吓人。",
+    "pinyin": "diàn yǐng lǐ de nà ge wài xīng rén yàng zi fēi cháng gǔ guài， nǎo dài bǐ shēn tǐ hái yào dà， kàn qǐ lái yǒu xiē xià rén。"
+  },
+  {
+    "id": "L6-fib-011",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「懊悔不已」(àohuǐ bùyǐ) — vô cùng hối hận vì ngày nhỏ chế giễu bạn khuyết tật.",
+    "sentence": "我小时候不懂事，嘲笑过一个身体有残疾的同学，现在想起来（ ）不已。",
+    "answer": "懊悔",
+    "options": [
+      "懊悔",
+      "懊恼",
+      "踌躇",
+      "奇怪"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "我小时候不懂事，嘲笑过一个身体有残疾的同学，现在想起来懊悔不已。",
+    "pinyin": "wǒ xiǎo shí hòu bù dǒng shì， cháo xiào guò yí gè shēn tǐ yǒu cán jí de tóng xué， xiàn zài xiǎng qǐ lái ào huǐ bù yǐ。"
+  },
+  {
+    "id": "L6-fib-012",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 119,
+    "needs_review": false,
+    "explanation": "「心里懊恼极了」(àonǎo) — bực bội, phiền muộn vì làm mất giấy tờ quan trọng.",
+    "sentence": "由于自己不小心，把一些重要的证件都弄丢了，小张心里（ ）极了。",
+    "answer": "懊恼",
+    "options": [
+      "懊恼",
+      "懊悔",
+      "古怪",
+      "约束"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "由于自己不小心，把一些重要的证件都弄丢了，小张心里懊恼极了。",
+    "pinyin": "yóu yú zì jǐ bù xiǎo xīn， bǎ yī xiē zhòng yào de zhèng jiàn dōu nòng diū le， xiǎo zhāng xīn lǐ ào nǎo jí le。"
+  },
+  {
+    "id": "L6-fib-013",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「口音浓重」(nóngzhòng) — giọng địa phương nặng; 浓郁 dùng cho hương thơm, 浓厚 dùng cho hứng thú/màu sắc.",
+    "sentence": "他是四川人，说普通话时四川口音很（ ）。",
+    "answer": "浓重",
+    "options": [
+      "浓郁",
+      "浓厚",
+      "浓烈",
+      "浓重"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他是四川人，说普通话时四川口音很浓重。",
+    "pinyin": "tā shì sì chuān rén， shuō pǔ tōng huà shí sì chuān kǒu yīn hěn nóng zhòng。"
+  },
+  {
+    "id": "L6-fib-014",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「就免了吧」(miǎn) — khẩu ngữ: thôi khỏi/bỏ qua đi.",
+    "sentence": "咱们俩是好朋友，这个忙我一定帮，但请我吃饭就（ ）了吧。",
+    "answer": "免",
+    "options": [
+      "废",
+      "除",
+      "免",
+      "省"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "咱们俩是好朋友，这个忙我一定帮，但请我吃饭就免了吧。",
+    "pinyin": "zán men liǎ shì hǎo péng yǒu， zhè ge máng wǒ yí dìng bāng， dàn qǐng wǒ chī fàn jiù miǎn le ba。"
+  },
+  {
+    "id": "L6-fib-015",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「尝试一下」(chángshì) — thử sức với chuyện mới mẻ; 试验 dùng cho thí nghiệm, 试行 cho chính sách.",
+    "sentence": "他是个好奇心非常强的人，什么新鲜事儿都想（ ）一下。",
+    "answer": "尝试",
+    "options": [
+      "测试",
+      "试验",
+      "试行",
+      "尝试"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他是个好奇心非常强的人，什么新鲜事儿都想尝试一下。",
+    "pinyin": "tā shì gè hào qí xīn fēi cháng qiáng de rén， shén me xīn xiān shì ér dōu xiǎng cháng shì yī xià。"
+  },
+  {
+    "id": "L6-fib-016",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「与世隔绝」(yǔ shì géjué) — thành ngữ cố định: tách biệt với thế giới bên ngoài.",
+    "sentence": "在那次战争中，全村人都逃进了深山里，过起了与世（ ）的生活。",
+    "answer": "隔绝",
+    "options": [
+      "间隔",
+      "隔离",
+      "隔断",
+      "隔绝"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "在那次战争中，全村人都逃进了深山里，过起了与世隔绝的生活。",
+    "pinyin": "zài nà cì zhàn zhēng zhōng， quán cūn rén dōu táo jìn le shēn shān lǐ， guò qǐ le yǔ shì gé jué de shēng huó。"
+  },
+  {
+    "id": "L6-fib-017",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「一帧照片」(zhēn) — lượng từ dùng cho tranh ảnh, bức họa.",
+    "sentence": "这（ ）照片上的人就是我的爷爷奶奶。",
+    "answer": "帧",
+    "options": [
+      "段",
+      "帧",
+      "篇",
+      "页"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "这帧照片上的人就是我的爷爷奶奶。",
+    "pinyin": "zhè zhēn zhào piān shàng de rén jiù shì wǒ de yé yé nǎi nǎi。"
+  },
+  {
+    "id": "L6-fib-018",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「对情绪变化非常敏感」(mǐngǎn) — nhạy cảm với cảm xúc; 敏捷 cho động tác/tư duy, 灵敏 cho máy móc/khứu giác.",
+    "sentence": "我这个人有个特点，就是对别人的情绪变化非常（ ）。",
+    "answer": "敏感",
+    "options": [
+      "敏捷",
+      "敏感",
+      "敏锐",
+      "灵敏"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "我这个人有个特点，就是对别人的情绪变化非常敏感。",
+    "pinyin": "wǒ zhè ge rén yǒu gè tè diǎn， jiù shì duì bié rén de qíng xù biàn huà fēi cháng mǐn gǎn。"
+  },
+  {
+    "id": "L6-fib-019",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「使了一个眼色」(shǐ yǎnsè) — cụm cố định: nháy mắt ra hiệu.",
+    "sentence": "他向我们使了一个（ ），大家都心领神会地各自走开了。",
+    "answer": "眼色",
+    "options": [
+      "气色",
+      "神色",
+      "脸色",
+      "眼色"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他向我们使了一个眼色，大家都心领神会地各自走开了。",
+    "pinyin": "tā xiàng wǒ men shǐ le yí gè yǎn sè， dà jiā dōu xīn lǐng shén huì dì gè zì zǒu kāi le。"
+  },
+  {
+    "id": "L6-fib-020",
+    "lesson": 6,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 120,
+    "needs_review": false,
+    "explanation": "「显露出来的表情」(xiǎnlù) — biểu cảm lộ rõ ra trên khuôn mặt.",
+    "sentence": "从他脸上（ ）出来的表情就可以知道，今天的事情成功了。",
+    "answer": "显露",
+    "options": [
+      "显露",
+      "显示",
+      "显得",
+      "显现"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "从他脸上显露出来的表情就可以知道，今天的事情成功了。",
+    "pinyin": "cóng tā liǎn shàng xiǎn lù chū lái de biǎo qíng jiù kě yǐ zhī dào， jīn tiān de shì qíng chéng gōng le。"
+  },
+  {
+    "id": "L7-fib-001",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「互相了解的过程」(guòchéng) — quá trình của sự việc thông thường, ngắn hạn.",
+    "sentence": "同学们从四面八方走到一起来，都有一个互相认识、互相了解的（ ）。",
+    "answer": "过程",
+    "options": [
+      "过程",
+      "屈服",
+      "摸索",
+      "历程"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "同学们从四面八方走到一起来，都有一个互相认识、互相了解的过程。",
+    "pinyin": "tóng xué men cóng sì miàn bā fāng zǒu dào yì qǐ lái， dōu yǒu yí gè hù xiāng rèn shí、 hù xiāng liǎo jiě de guò chéng。"
+  },
+  {
+    "id": "L7-fib-002",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「险峻的高山」(xiǎnjùn) — núi cao và dốc hiểm trở, đối lập với đồng cỏ bằng phẳng.",
+    "sentence": "我喜欢（ ）的高山，也喜欢平坦的草地。",
+    "answer": "险峻",
+    "options": [
+      "探索",
+      "险恶",
+      "服从",
+      "险峻"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "我喜欢险峻的高山，也喜欢平坦的草地。",
+    "pinyin": "wǒ xǐ huān xiǎn jùn de gāo shān， yě xǐ huān píng tǎn de cǎo dì。"
+  },
+  {
+    "id": "L7-fib-003",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「服从指挥」(fúcóng) — phục tùng mệnh lệnh/chỉ huy, mang trực tiếp tân ngữ.",
+    "sentence": "所有参与这次行动的人都必须（ ）总指挥部的指挥。",
+    "answer": "服从",
+    "options": [
+      "屈服",
+      "过程",
+      "探索",
+      "服从"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "所有参与这次行动的人都必须服从总指挥部的指挥。",
+    "pinyin": "suǒ yǒu cān yù zhè cì xíng dòng de rén dōu bì xū fú cóng zǒng zhǐ huī bù de zhǐ huī。"
+  },
+  {
+    "id": "L7-fib-004",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「经过许多年的摸索」(mōsuǒ) — tự mày mò tìm tòi nhiều năm mới đúc kết được kinh nghiệm.",
+    "sentence": "你想，我们经过这许多年的（ ），到现在才总结出一点经验。",
+    "answer": "摸索",
+    "options": [
+      "探索",
+      "险峻",
+      "摸索",
+      "历程"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "你想，我们经过这许多年的摸索，到现在才总结出一点经验。",
+    "pinyin": "nǐ xiǎng， wǒ men jīng guò zhè xǔ duō nián de mō suǒ， dào xiàn zài cái zǒng jié chū yì diǎn jīng yàn。"
+  },
+  {
+    "id": "L7-fib-005",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「探索大千世界的奥秘」(tànsuǒ) — khám phá bí ẩn sâu xa của thế giới.",
+    "sentence": "这个名为“看世界”的节目引导孩子们（ ）大千世界的奥秘。",
+    "answer": "探索",
+    "options": [
+      "服从",
+      "摸索",
+      "探索",
+      "险恶"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "这个名为“看世界”的节目引导孩子们探索大千世界的奥秘。",
+    "pinyin": "zhè ge míng wèi “ kàn shì jiè ” de jié mù yǐn dǎo hái zi men tàn suǒ dà qiān shì jiè de ào mì。"
+  },
+  {
+    "id": "L7-fib-006",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「艰苦的战斗历程」(lìchéng) — chặng đường lịch sử dài, gian khổ và phi thường đã trải qua.",
+    "sentence": "这些老兵谁也忘不了几十年前共同走过的那段艰苦的战斗（ ）。",
+    "answer": "历程",
+    "options": [
+      "历程",
+      "过程",
+      "险峻",
+      "摸索"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "这些老兵谁也忘不了几十年前共同走过的那段艰苦的战斗历程。",
+    "pinyin": "zhè xiē lǎo bīng shuí yě wàng bù liǎo jǐ shí nián qián gòng tóng zǒu guò de nà duàn jiān kǔ de zhàn dòu lì chéng。"
+  },
+  {
+    "id": "L7-fib-007",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「屈服于外界的压力」(qūfú) — cúi đầu khuất phục trước áp lực (dùng cấu trúc 屈服于).",
+    "sentence": "他（ ）于外界的压力，放弃了自己的计划。",
+    "answer": "屈服",
+    "options": [
+      "服从",
+      "屈服",
+      "险恶",
+      "历程"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "他屈服于外界的压力，放弃了自己的计划。",
+    "pinyin": "tā qū fú yú wài jiè de yā lì， fàng qì le zì jǐ de jì huà。"
+  },
+  {
+    "id": "L7-fib-008",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 140,
+    "needs_review": false,
+    "explanation": "「处境十分险恶」(xiǎn'è) — hoàn cảnh/tình thế cực kỳ nguy hiểm.",
+    "sentence": "她现在的处境十分（ ），我们必须想尽一切办法把她救出来。",
+    "answer": "险恶",
+    "options": [
+      "险恶",
+      "险峻",
+      "过程",
+      "屈服"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "她现在的处境十分险恶，我们必须想尽一切办法把她救出来。",
+    "pinyin": "tā xiàn zài de chǔ jìng shí fēn xiǎn è， wǒ men bì xū xiǎng jǐn yī qiè bàn fǎ bǎ tā jiù chū lái。"
+  },
+  {
+    "id": "L7-fib-009",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「怀着不同的目的」(huái) — mang trong lòng những mục đích khác nhau.",
+    "sentence": "四个人（ ）着不同的目的，一起出发了。",
+    "answer": "怀",
+    "options": [
+      "怀",
+      "找",
+      "带",
+      "有"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "四个人怀着不同的目的，一起出发了。",
+    "pinyin": "sì gè rén huái zhe bù tóng de mù dì， yì qǐ chū fā le。"
+  },
+  {
+    "id": "L7-fib-010",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「行一步盼一步更艰难一步」(gèng) — càng thêm gian nan hơn một bước.",
+    "sentence": "东边路西边路南边路，五里铺七里铺十里铺，他们行一步盼一步（ ）艰难一步。",
+    "answer": "更",
+    "options": [
+      "再",
+      "越",
+      "更",
+      "还"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "东边路西边路南边路，五里铺七里铺十里铺，他们行一步盼一步更艰难一步。",
+    "pinyin": "dōng biān lù xī biān lù nán biān lù， wǔ lǐ pù qī lǐ pù shí lǐ pù， tā men xíng yī bù pàn yī bù gèng jiān nán yī bù。"
+  },
+  {
+    "id": "L7-fib-011",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「猿啼狼啸」(yuán tí láng xiào) — vượn hú sói tru.",
+    "sentence": "荆棘布道，密林蔽日，猿（ ）狼啸……",
+    "answer": "啼",
+    "options": [
+      "喊",
+      "叮",
+      "咬",
+      "啼"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "荆棘布道，密林蔽日，猿啼狼啸……",
+    "pinyin": "jīng jí bù dào， mì lín bì rì， yuán tí láng xiào ……"
+  },
+  {
+    "id": "L7-fib-012",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「没有害怕屈服」(qūfú) — không hề sợ hãi hay khuất phục.",
+    "sentence": "……他们没有害怕（ ）。",
+    "answer": "屈服",
+    "options": [
+      "征服",
+      "服从",
+      "屈服",
+      "克服"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "……他们没有害怕屈服。",
+    "pinyin": "…… tā men méi yǒu hài pà qū fú。"
+  },
+  {
+    "id": "L7-fib-013",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「迈着匆匆的脚步」(mài) — sải những bước chân vội vã.",
+    "sentence": "他们总（ ）着匆匆的脚步。",
+    "answer": "迈",
+    "options": [
+      "迈",
+      "走",
+      "跨",
+      "奔"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "他们总迈着匆匆的脚步。",
+    "pinyin": "tā men zǒng mài zhe cōng cōng de jiǎo bù。"
+  },
+  {
+    "id": "L7-fib-014",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「温暖的渔村」(wēnnuǎn) — làng chài ấm áp (nguyên văn bài khóa).",
+    "sentence": "他们告别了（ ）的渔村。",
+    "answer": "温暖",
+    "options": [
+      "温暖",
+      "温和",
+      "和气",
+      "暖和"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "他们告别了温暖的渔村。",
+    "pinyin": "tā men gào bié le wēn nuǎn de yú cūn。"
+  },
+  {
+    "id": "L7-fib-015",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「皑皑的雪山」(ái'ái) — núi tuyết trắng xóa.",
+    "sentence": "穿过湿热的丛林，翻过（ ）的雪山。",
+    "answer": "皑皑",
+    "options": [
+      "蒙蒙",
+      "苍苍",
+      "皑皑",
+      "茫茫"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "穿过湿热的丛林，翻过皑皑的雪山。",
+    "pinyin": "chuān guò shī rè de cóng lín， fān guò ái ái de xuě shān。"
+  },
+  {
+    "id": "L7-fib-016",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「眼神黯淡无光」(àndàn) — ánh mắt tối sầm vô hồn.",
+    "sentence": "“某个人”的眼神（ ）无光。",
+    "answer": "黯淡",
+    "options": [
+      "发黑",
+      "黑暗",
+      "灰暗",
+      "黯淡"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "“某个人”的眼神黯淡无光。",
+    "pinyin": "“ mǒu gè rén ” de yǎn shén àn dàn wú guāng。"
+  },
+  {
+    "id": "L7-fib-017",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「刻下沧桑」(kè xià) — khắc xuống dấu vết tang thương của năm tháng.",
+    "sentence": "岁月的刻刀磨去他们年少的轻狂，在他们额头眼角刻（ ）沧桑。",
+    "answer": "下",
+    "options": [
+      "起",
+      "出",
+      "下",
+      "住"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "岁月的刻刀磨去他们年少的轻狂，在他们额头眼角刻下沧桑。",
+    "pinyin": "suì yuè de kè dāo mó qù tā men nián shào de qīng kuáng， zài tā men é tóu yǎn jiǎo kè xià cāng sāng。"
+  },
+  {
+    "id": "L7-fib-018",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「毕竟」(bìjìng) — suy cho cùng, nhấn mạnh sự thật hiển nhiên (究竟/到底 thường dùng trong câu hỏi).",
+    "sentence": "（ ），这是去找仙果的路上最后一个可以遇到的人类居住的地方了。",
+    "answer": "毕竟",
+    "options": [
+      "毕竟",
+      "到底",
+      "究竟",
+      "终于"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "毕竟，这是去找仙果的路上最后一个可以遇到的人类居住的地方了。",
+    "pinyin": "bì jìng， zhè shì qù zhǎo xiān guǒ de lù shàng zuì hòu yí gè kě yǐ yù dào de rén lèi jū zhù de dì fāng le。"
+  },
+  {
+    "id": "L7-fib-019",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 141,
+    "needs_review": false,
+    "explanation": "「整整二十年」(zhěngzhěng) — tròn hai mươi năm, bổ nghĩa cho số lượng thời gian.",
+    "sentence": "又过了（ ）二十年……",
+    "answer": "整整",
+    "options": [
+      "整个",
+      "完整",
+      "整整",
+      "全部"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "又过了整整二十年……",
+    "pinyin": "yòu guò le zhěng zhěng èr shí nián ……"
+  },
+  {
+    "id": "L7-fib-020",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「面面相觑」(miànmiàn xiāng qù) — nhìn nhau không nói nên lời trước tình huống khó xử.",
+    "sentence": "面对着尴尬的局面，他俩（ ），不知怎么办才好。",
+    "answer": "面面相觑",
+    "options": [
+      "面面相觑",
+      "神采奕奕",
+      "死里逃生",
+      "吞吞吐吐"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "面对着尴尬的局面，他俩面面相觑，不知怎么办才好。",
+    "pinyin": "miàn duì zhe gān gà de jú miàn， tā liǎ miàn miàn xiāng qù， bù zhī zěn me bàn cái hǎo。"
+  },
+  {
+    "id": "L7-fib-021",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「神采奕奕」(shéncǎi yìyì) — tinh thần phấn chấn, rạng rỡ dù đã trải qua nhiều thăng trầm.",
+    "sentence": "这位老人一生饱经沧桑，但依然（ ）。",
+    "answer": "神采奕奕",
+    "options": [
+      "神采奕奕",
+      "披荆斩棘",
+      "面黄肌瘦",
+      "面面相觑"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "这位老人一生饱经沧桑，但依然神采奕奕。",
+    "pinyin": "zhè wèi lǎo rén yī shēng bǎo jīng cāng sāng， dàn yī rán shén cǎi yì yì。"
+  },
+  {
+    "id": "L7-fib-022",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「死里逃生」(sǐ lǐ táo shēng) — thoát chết trong gang tấc khi đồng đội đều hy sinh.",
+    "sentence": "这次战斗中，他的战友们都牺牲了，只有他一个人（ ）。",
+    "answer": "死里逃生",
+    "options": [
+      "风餐露宿",
+      "死里逃生",
+      "披荆斩棘",
+      "茹毛饮血"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "这次战斗中，他的战友们都牺牲了，只有他一个人死里逃生。",
+    "pinyin": "zhè cì zhàn dòu zhōng， tā de zhàn yǒu men dōu xī shēng le， zhǐ yǒu tā yí gè rén sǐ lǐ táo shēng。"
+  },
+  {
+    "id": "L7-fib-023",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「披荆斩棘」(pī jīng zhǎn jí) — chặt gai mở đường, vượt mọi chông gai để tìm nguồn sông.",
+    "sentence": "这儿的丛林中根本没有路，探险队员们（ ），历尽艰辛，才找到了这条河的源头。",
+    "answer": "披荆斩棘",
+    "options": [
+      "风餐露宿",
+      "面黄肌瘦",
+      "死里逃生",
+      "披荆斩棘"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "这儿的丛林中根本没有路，探险队员们披荆斩棘，历尽艰辛，才找到了这条河的源头。",
+    "pinyin": "zhè ér de cóng lín zhōng gēn běn méi yǒu lù， tàn xiǎn duì yuán men pī jīng zhǎn jí， lì jìn jiān xīn， cái zhǎo dào le zhè tiáo hé de yuán tóu。"
+  },
+  {
+    "id": "L7-fib-024",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「吞吞吐吐」(tūntūntǔtǔ) — nói năng ấp úng, ngập ngừng không rõ ràng.",
+    "sentence": "她（ ）地说了半天，我也没弄明白她的意思是什么。",
+    "answer": "吞吞吐吐",
+    "options": [
+      "吞吞吐吐",
+      "神采奕奕",
+      "面面相觑",
+      "风餐露宿"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "她吞吞吐吐地说了半天，我也没弄明白她的意思是什么。",
+    "pinyin": "tā tūn tūn tǔ tǔ dì shuō le bàn tiān， wǒ yě méi nòng míng bái tā de yì si shì shén me。"
+  },
+  {
+    "id": "L7-fib-025",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「风餐露宿」(fēng cān lù sù) — ăn gió nằm sương dài ngày ngoài trời.",
+    "sentence": "他一个人长期在野外（ ），别人觉得很苦，他自己却无怨无悔。",
+    "answer": "风餐露宿",
+    "options": [
+      "茹毛饮血",
+      "披荆斩棘",
+      "死里逃生",
+      "风餐露宿"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他一个人长期在野外风餐露宿，别人觉得很苦，他自己却无怨无悔。",
+    "pinyin": "tā yí gè rén cháng qī zài yě wài fēng cān lù sù， bié rén jué de hěn kǔ， tā zì jǐ què wú yuàn wú huǐ。"
+  },
+  {
+    "id": "L7-fib-026",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「面黄肌瘦」(miàn huáng jī shòu) — mặt vàng gầy gò, suy dinh dưỡng.",
+    "sentence": "这些灾民个个（ ），营养不良。",
+    "answer": "面黄肌瘦",
+    "options": [
+      "吞吞吐吐",
+      "面黄肌瘦",
+      "神采奕奕",
+      "风餐露宿"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "这些灾民个个面黄肌瘦，营养不良。",
+    "pinyin": "zhè xiē zāi mín gè gè miàn huáng jī shòu， yíng yǎng bù liáng。"
+  },
+  {
+    "id": "L7-fib-027",
+    "lesson": 7,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 142,
+    "needs_review": false,
+    "explanation": "「茹毛饮血」(rú máo yǐn xuè) — ăn lông ở lỗ, cuộc sống thời nguyên thủy.",
+    "sentence": "那些人远离现代文明，依然过着（ ）的生活。",
+    "answer": "茹毛饮血",
+    "options": [
+      "披荆斩棘",
+      "面黄肌瘦",
+      "风餐露宿",
+      "茹毛饮血"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "那些人远离现代文明，依然过着茹毛饮血的生活。",
+    "pinyin": "nà xiē rén yuǎn lí xiàn dài wén míng， yī rán guò zhe rú máo yǐn xuè de shēng huó。"
+  },
+  {
+    "id": "L8-fib-001",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「谆谆教导」(jiàodǎo) — ân cần chỉ bảo, dạy dỗ các vận động viên trẻ.",
+    "sentence": "临上场前，教练还谆谆（ ）这些小运动员，要把心理包袱统统放下来，轻松上阵。",
+    "answer": "教导",
+    "options": [
+      "敬业",
+      "安然",
+      "教导",
+      "用心"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "临上场前，教练还谆谆教导这些小运动员，要把心理包袱统统放下来，轻松上阵。",
+    "pinyin": "lín shàng chǎng qián， jiào liàn hái zhūn zhūn jiào dǎo zhè xiē xiǎo yùn dòng yuán， yào bǎ xīn lǐ bāo fú tǒng tǒng fàng xià lái， qīng sōng shàng zhèn。"
+  },
+  {
+    "id": "L8-fib-002",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「敬业精神」(jìngyè) — tinh thần kính nghiệp, yêu nghề.",
+    "sentence": "在招聘新职员的时候，老板都很看重应聘者是否具有（ ）精神。",
+    "answer": "敬业",
+    "options": [
+      "敬业",
+      "用心",
+      "义气",
+      "体面"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "在招聘新职员的时候，老板都很看重应聘者是否具有敬业精神。",
+    "pinyin": "zài zhāo pìn xīn zhí yuán de shí hòu， lǎo bǎn dōu hěn kàn zhòng yìng pìn zhě shì fǒu jù yǒu jìng yè jīng shén。"
+  },
+  {
+    "id": "L8-fib-003",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「高考文科状元」(zhuàngyuán) — thủ khoa khối xã hội kỳ thi đại học.",
+    "sentence": "那个学生就是今年北京市高考文科（ ）。他的全家甚至学校的老师同学都为他感到无上的光荣。",
+    "answer": "状元",
+    "options": [
+      "谬论",
+      "美誉",
+      "顶尖",
+      "状元"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "那个学生就是今年北京市高考文科状元。他的全家甚至学校的老师同学都为他感到无上的光荣。",
+    "pinyin": "nà ge xué shēng jiù shì jīn nián běi jīng shì gāo kǎo wén kē zhuàng yuán。 tā de quán jiā shèn zhì xué xiào de lǎo shī tóng xué dōu wèi tā gǎn dào wú shàng de guāng róng。"
+  },
+  {
+    "id": "L8-fib-004",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「用心良苦」(yòngxīn liángkǔ) — dụng tâm sâu sắc, dày công suy tính.",
+    "sentence": "为了孩子得到高分，有的父母费尽心思，真可谓（ ）良苦，但效果又如何呢？",
+    "answer": "用心",
+    "options": [
+      "敬业",
+      "教导",
+      "用心",
+      "丝毫"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "为了孩子得到高分，有的父母费尽心思，真可谓用心良苦，但效果又如何呢？",
+    "pinyin": "wèi le hái zi dé dào gāo fēn， yǒu de fù mǔ fèi jìn xīn sī， zhēn kě wèi yòng xīn liáng kǔ， dàn xiào guǒ yòu rú hé ne？"
+  },
+  {
+    "id": "L8-fib-005",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「发现老虎的踪迹」(zōngjì) — phát hiện dấu vết của hổ trong rừng.",
+    "sentence": "如今，即使是在森林中，也很难发现老虎的（ ）。",
+    "answer": "踪迹",
+    "options": [
+      "体面",
+      "美誉",
+      "踪迹",
+      "谬论"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "如今，即使是在森林中，也很难发现老虎的踪迹。",
+    "pinyin": "rú jīn， jí shǐ shì zài sēn lín zhōng， yě hěn nán fā xiàn lǎo hǔ de zōng jì。"
+  },
+  {
+    "id": "L8-fib-006",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「顶尖水平」(dǐngjiān) — trình độ đỉnh cao, hàng đầu trong nước.",
+    "sentence": "上海的轻工业一直保持着国内（ ）水平，其产品一直在全国享有美誉。",
+    "answer": "顶尖",
+    "options": [
+      "顶尖",
+      "丝毫",
+      "安然",
+      "无上"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "上海的轻工业一直保持着国内顶尖水平，其产品一直在全国享有美誉。",
+    "pinyin": "shàng hǎi de qīng gōng yè yì zhí bǎo chí zhe guó nèi dǐng jiān shuǐ píng， qí chǎn pǐn yì zhí zài quán guó xiǎng yǒu měi yù。"
+  },
+  {
+    "id": "L8-fib-007",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「讲义气」(yìqì) — trọng nghĩa khí, sống vì bạn bè không màng lợi ích cá nhân.",
+    "sentence": "在中国的武侠小说中，一般除了表现侠客的机智、勇敢以外，还特别突出他们讲（ ）的一面，所谓“路见不平，拔刀相助”、“为朋友两肋（lèi）插刀”。他们讲公道、重情义，完全不考虑自己的个人利益。",
+    "answer": "义气",
+    "options": [
+      "美誉",
+      "体面",
+      "义气",
+      "敬业"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "在中国的武侠小说中，一般除了表现侠客的机智、勇敢以外，还特别突出他们讲义气的一面，所谓“路见不平，拔刀相助”、“为朋友两肋（lèi）插刀”。他们讲公道、重情义，完全不考虑自己的个人利益。",
+    "pinyin": "zài zhōng guó de wǔ xiá xiǎo shuō zhōng， yì bān chú le biǎo xiàn xiá kè de jī zhì、 yǒng gǎn yǐ wài， hái tè bié tū chū tā men jiǎng yì qì de yí miàn， suǒ wèi “ lù jiàn bù píng， bá dāo xiāng zhù ”、“ wèi péng yǒu liǎng lē （lèi） chā dāo ”。 tā men jiǎng gōng dào、 zhòng qíng yì， wán quán bù kǎo lǜ zì jǐ de gè rén lì yì。"
+  },
+  {
+    "id": "L8-fib-008",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「有失体面」(yǒu shī tǐmiàn) — làm mất thể diện khi mặc đồ rách đi dự tiệc.",
+    "sentence": "穿破旧的衣服赴宴是否有失（ ）？",
+    "answer": "体面",
+    "options": [
+      "义气",
+      "安然",
+      "美誉",
+      "体面"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "穿破旧的衣服赴宴是否有失体面？",
+    "pinyin": "chuān pò jiù de yī fú fù yàn shì fǒu yǒu shī tǐ miàn？"
+  },
+  {
+    "id": "L8-fib-009",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「驳斥……的谬论」(miùlùn) — bác bỏ luận điệu sai trái, hoang đường.",
+    "sentence": "在文中，他驳斥了“人不为己，天诛（zhū）地灭”的（ ），宣扬了“人人为我，我为人人”的思想。",
+    "answer": "谬论",
+    "options": [
+      "踪迹",
+      "教导",
+      "美誉",
+      "谬论"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "在文中，他驳斥了“人不为己，天诛（zhū）地灭”的谬论，宣扬了“人人为我，我为人人”的思想。",
+    "pinyin": "zài wén zhōng， tā bó chì le “ rén bù wèi jǐ， tiān zhū （zhū） dì miè ” de miù lùn， xuān yáng le “ rén rén wéi wǒ， wǒ wéi rén rén ” de sī xiǎng。"
+  },
+  {
+    "id": "L8-fib-010",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「倒很安然」(ānrán) — gãy chân mà vẫn bình thản như không.",
+    "sentence": "摔坏了腿，你倒很（ ），可把父母急坏了。",
+    "answer": "安然",
+    "options": [
+      "体面",
+      "敬业",
+      "无上",
+      "安然"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "摔坏了腿，你倒很安然，可把父母急坏了。",
+    "pinyin": "shuāi huài le tuǐ， nǐ dào hěn ān rán， kě bǎ fù mǔ jí huài le。"
+  },
+  {
+    "id": "L8-fib-011",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「留下痛苦的回忆」(huíyì) — làm danh từ tân ngữ sau 「留下」(回想 chỉ là động từ).",
+    "sentence": "那段生活给他留下了痛苦的（ ）。",
+    "answer": "回忆",
+    "options": [
+      "回想",
+      "完满",
+      "相信",
+      "回忆"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "那段生活给他留下了痛苦的回忆。",
+    "pinyin": "nà duàn shēng huó gěi tā liú xià le tòng kǔ de huí yì。"
+  },
+  {
+    "id": "L8-fib-012",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「相信他说的话全是真的」(xiāngxìn) — tin là thật, mang được mệnh đề làm tân ngữ.",
+    "sentence": "我（ ）他说的话全是真的。",
+    "answer": "相信",
+    "options": [
+      "信任",
+      "信赖",
+      "相信",
+      "回想"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "我相信他说的话全是真的。",
+    "pinyin": "wǒ xiāng xìn tā shuō de huà quán shì zhēn de。"
+  },
+  {
+    "id": "L8-fib-013",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「完满地完成了各项任务」(wánmǎn) — hoàn thành công việc trọn vẹn, viên mãn.",
+    "sentence": "祝贺大家（ ）地完成了各项任务。",
+    "answer": "完满",
+    "options": [
+      "完美",
+      "完满",
+      "完备",
+      "信任"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "祝贺大家完满地完成了各项任务。",
+    "pinyin": "zhù hè dà jiā wán mǎn dì wán chéng le gè xiàng rèn wù。"
+  },
+  {
+    "id": "L8-fib-014",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「信任他们，像信任自己的良心」(xìnrèn) — tin tưởng giao phó cho người (không đặt 信赖 làm nhiễu vì sách ôn tập chấp nhận cả hai).",
+    "sentence": "我们（ ）他们，像信任自己的良心。",
+    "answer": "信任",
+    "options": [
+      "信任",
+      "完备",
+      "相信",
+      "回忆"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "我们信任他们，像信任自己的良心。",
+    "pinyin": "wǒ men xìn rèn tā men， xiàng xìn rèn zì jǐ de liáng xīn。"
+  },
+  {
+    "id": "L8-fib-015",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「设备还不完备」(wánbèi) — trang thiết bị/thủ tục chưa đầy đủ.",
+    "sentence": "这家新厂设备还不（ ），无法开工。",
+    "answer": "完备",
+    "options": [
+      "完备",
+      "完美",
+      "信赖",
+      "完满"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "这家新厂设备还不完备，无法开工。",
+    "pinyin": "zhè jiā xīn chǎng shè bèi hái bù wán bèi， wú fǎ kāi gōng。"
+  },
+  {
+    "id": "L8-fib-016",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「值得信赖的人」(xìnlài) — người đáng tin cậy để nương tựa/giao việc (không đặt 信任 làm nhiễu vì cả hai đều hợp).",
+    "sentence": "他是个值得（ ）的人，把这些工作交给他，你尽管放心。",
+    "answer": "信赖",
+    "options": [
+      "回想",
+      "完美",
+      "相信",
+      "信赖"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "他是个值得信赖的人，把这些工作交给他，你尽管放心。",
+    "pinyin": "tā shì gè zhí de xìn lài de rén， bǎ zhè xiē gōng zuò jiāo gěi tā， nǐ jǐn guǎn fàng xīn。"
+  },
+  {
+    "id": "L8-fib-017",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「构图十分完美」(wánměi) — bố cục bức tranh đẹp hoàn mỹ không tì vết.",
+    "sentence": "这幅画构图十分（ ）。",
+    "answer": "完美",
+    "options": [
+      "完备",
+      "完满",
+      "完美",
+      "回忆"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "这幅画构图十分完美。",
+    "pinyin": "zhè fú huà gòu tú shí fēn wán měi。"
+  },
+  {
+    "id": "L8-fib-018",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 159,
+    "needs_review": false,
+    "explanation": "「回想起来」(huíxiǎng) — nhớ lại chuyện mùa hè năm ngoái (không đặt 回忆 làm nhiễu vì 回忆起来 cũng đúng).",
+    "sentence": "去年夏天的那些事情，他现在（ ）起来，觉得就像做梦一样。",
+    "answer": "回想",
+    "options": [
+      "完满",
+      "相信",
+      "回想",
+      "完备"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "去年夏天的那些事情，他现在回想起来，觉得就像做梦一样。",
+    "pinyin": "qù nián xià tiān de nà xiē shì qíng， tā xiàn zài huí xiǎng qǐ lái， jué de jiù xiàng zuò mèng yī yàng。"
+  },
+  {
+    "id": "L8-fib-019",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「任何一个行当」(rènhé) — bất kỳ ngành nghề nào.",
+    "sentence": "投身到（ ）一个行当，只好埋头苦干。",
+    "answer": "任何",
+    "options": [
+      "任何",
+      "各",
+      "所有",
+      "每"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "投身到任何一个行当，只好埋头苦干。",
+    "pinyin": "tóu shēn dào rèn hé yí gè háng dāng， zhǐ hǎo mái tóu kǔ gàn。"
+  },
+  {
+    "id": "L8-fib-020",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「生羡慕别人之心」(shēng) — cấu trúc văn viết 「生……之心」(nảy sinh lòng...).",
+    "sentence": "有人只看见和尚吃馒头，没看见和尚受戒，遂（ ）羡慕别人之心。",
+    "answer": "生",
+    "options": [
+      "出",
+      "来",
+      "生",
+      "起"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "有人只看见和尚吃馒头，没看见和尚受戒，遂生羡慕别人之心。",
+    "pinyin": "yǒu rén zhǐ kàn jiàn hé shàng chī mán tou， méi kàn jiàn hé shàng shòu jiè， suì shēng xiàn mù bié rén zhī xīn。"
+  },
+  {
+    "id": "L8-fib-021",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「满足于」(mǎnzú yú) — hài lòng với ngành nghề của mình.",
+    "sentence": "很多知道敬业的人不但自己满足（ ）他的行当，而且教导他的子弟步武他的踪迹……",
+    "answer": "于",
+    "options": [
+      "了",
+      "为",
+      "于",
+      "以"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "很多知道敬业的人不但自己满足于他的行当，而且教导他的子弟步武他的踪迹……",
+    "pinyin": "hěn duō zhī dào jìng yè de rén bù dàn zì jǐ mǎn zú yú tā de háng dāng， ér qiě jiào dǎo tā de zǐ dì bù wǔ tā de zōng jì ……"
+  },
+  {
+    "id": "L8-fib-022",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「拄着一根杖」(zhǔ) — chống một cây gậy.",
+    "sentence": "乞丐（ ）着一根杖，提着一个钵……",
+    "answer": "拄",
+    "options": [
+      "扶",
+      "搀",
+      "拄",
+      "挽"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "乞丐拄着一根杖，提着一个钵……",
+    "pinyin": "qǐ gài zhǔ zhe yī gēn zhàng， tí zhe yí gè bō ……"
+  },
+  {
+    "id": "L8-fib-023",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「藉……来……」(jiè) — văn viết: mượn (chuyện quạ mớm mồi) để khuyên răn chữ hiếu.",
+    "sentence": "这是（ ）乌鸦反哺来劝孝的歌。",
+    "answer": "藉",
+    "options": [
+      "凭",
+      "由",
+      "因",
+      "藉"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "这是藉乌鸦反哺来劝孝的歌。",
+    "pinyin": "zhè shì jí wū yā fǎn bǔ lái quàn xiào de gē。"
+  },
+  {
+    "id": "L8-fib-024",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「独享下去」(xiàqù) — tiếp tục độc hưởng về sau.",
+    "sentence": "不过嫌贫爱富恐怕是人之常情，不嫌家贫这份美誉恐怕要让狗来独享（ ）。",
+    "answer": "下去",
+    "options": [
+      "下去",
+      "过去",
+      "起来",
+      "下来"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "不过嫌贫爱富恐怕是人之常情，不嫌家贫这份美誉恐怕要让狗来独享下去。",
+    "pinyin": "bù guò xián pín ài fù kǒng pà shì rén zhī cháng qíng， bù xián jiā pín zhè fèn měi yù kǒng pà yào ràng gǒu lái dú xiǎng xià qù。"
+  },
+  {
+    "id": "L8-fib-025",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「所谓“高等教育”」(suǒwèi) — cái gọi là “giáo dục đại học”, mang hàm ý mỉa mai.",
+    "sentence": "有两位受过（ ）“高等教育”的人……",
+    "answer": "所谓",
+    "options": [
+      "所为",
+      "所有",
+      "所谓",
+      "所属"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "有两位受过所谓“高等教育”的人……",
+    "pinyin": "yǒu liǎng wèi shòu guò suǒ wèi “ gāo děng jiào yù ” de rén ……"
+  },
+  {
+    "id": "L8-fib-026",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「唉声叹气」(āi shēng tàn qì) — than ngắn thở dài, ủ rũ.",
+    "sentence": "整天无精打采、（ ）没有用，你得振作起来。",
+    "answer": "唉声叹气",
+    "options": [
+      "安分守己",
+      "唉声叹气",
+      "言过其实",
+      "无可奈何"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "整天无精打采、唉声叹气没有用，你得振作起来。",
+    "pinyin": "zhěng tiān wú jīng dǎ cǎi、 āi shēng tàn qì méi yǒu yòng， nǐ dé zhèn zuò qǐ lái。"
+  },
+  {
+    "id": "L8-fib-027",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「言过其实」(yán guò qí shí) — nói quá sự thật, không thể tin hoàn toàn.",
+    "sentence": "这些报道未免有点儿（ ），不可全信。",
+    "answer": "言过其实",
+    "options": [
+      "无独有偶",
+      "唉声叹气",
+      "出人头地",
+      "言过其实"
+    ],
+    "answerIndex": 3,
+    "fullSentence": "这些报道未免有点儿言过其实，不可全信。",
+    "pinyin": "zhè xiē bào dào wèi miǎn yǒu diǎn ér yán guò qí shí， bù kě quán xìn。"
+  },
+  {
+    "id": "L8-fib-028",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「出人头地」(chū rén tóu dì) — vượt trội hơn người, thành đạt (nghĩa của 「望子成龙」).",
+    "sentence": "所谓“望子成龙”，意思就是父母希望子女（ ）。",
+    "answer": "出人头地",
+    "options": [
+      "安分守己",
+      "出人头地",
+      "无独有偶",
+      "寸步不离"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "所谓“望子成龙”，意思就是父母希望子女出人头地。",
+    "pinyin": "suǒ wèi “ wàng zi chéng lóng ”， yì si jiù shì fù mǔ xī wàng zǐ nǚ chū rén tóu dì。"
+  },
+  {
+    "id": "L8-fib-029",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「无独有偶」(wú dú yǒu ǒu) — trùng hợp có đôi (thường mang nghĩa chê).",
+    "sentence": "他们俩一个整天抽烟，一个整天喝酒，真是（ ）。",
+    "answer": "无独有偶",
+    "options": [
+      "寸步不离",
+      "言过其实",
+      "无独有偶",
+      "无可奈何"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "他们俩一个整天抽烟，一个整天喝酒，真是无独有偶。",
+    "pinyin": "tā men liǎ yí gè zhěng tiān chōu yān， yí gè zhěng tiān hē jiǔ， zhēn shì wú dú yǒu ǒu。"
+  },
+  {
+    "id": "L8-fib-030",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「寸步不离」(cùn bù bù lí) — tình cảm sâu đậm, không rời nhau nửa bước.",
+    "sentence": "姐妹俩感情深厚，（ ）。",
+    "answer": "寸步不离",
+    "options": [
+      "寸步不离",
+      "出人头地",
+      "唉声叹气",
+      "安分守己"
+    ],
+    "answerIndex": 0,
+    "fullSentence": "姐妹俩感情深厚，寸步不离。",
+    "pinyin": "jiě mèi liǎ gǎn qíng shēn hòu， cùn bù bù lí。"
+  },
+  {
+    "id": "L8-fib-031",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「安分守己」(ānfèn shǒujǐ) — cả đời an phận thủ thường, hiền lành lương thiện.",
+    "sentence": "他一辈子（ ），没想到自己的儿子竟然会去抢银行！",
+    "answer": "安分守己",
+    "options": [
+      "无可奈何",
+      "言过其实",
+      "安分守己",
+      "出人头地"
+    ],
+    "answerIndex": 2,
+    "fullSentence": "他一辈子安分守己，没想到自己的儿子竟然会去抢银行！",
+    "pinyin": "tā yī bèi zi ān fèn shǒu jǐ， méi xiǎng dào zì jǐ de ér zi jìng rán huì qù qiǎng yín háng！"
+  },
+  {
+    "id": "L8-fib-032",
+    "lesson": 8,
+    "type": "fill_blank",
+    "source": "pdf",
+    "page": 161,
+    "needs_review": false,
+    "explanation": "「无可奈何」(wúkě nàihé) — bất lực, không biết làm sao khi con kiên quyết không học đàn.",
+    "sentence": "孩子死活不愿意学钢琴，家长也（ ）。",
+    "answer": "无可奈何",
+    "options": [
+      "无独有偶",
+      "无可奈何",
+      "寸步不离",
+      "唉声叹气"
+    ],
+    "answerIndex": 1,
+    "fullSentence": "孩子死活不愿意学钢琴，家长也无可奈何。",
+    "pinyin": "hái zi sǐ huó bù yuàn yì xué gāng qín， jiā zhǎng yě wú kě nài hé。"
   }
 ];

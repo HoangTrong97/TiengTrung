@@ -34,10 +34,12 @@
   /** Chấm một bản ghi trả lời theo dạng câu hỏi. */
   G.grade = function (q, rec) {
     switch (q.type) {
-      case 'explain':
-        return G.gradeExplain(q, rec.text || '');
       case 'error_find':
         return G.gradeErrorFind(q, rec.sel, rec.text || '');
+      case 'explain':
+        return Array.isArray(q.options) && q.options.length === 4
+          ? G.gradeChoice(q, rec.sel)
+          : G.gradeExplain(q, rec.text || '');
       default:
         return G.gradeChoice(q, rec.sel);
     }

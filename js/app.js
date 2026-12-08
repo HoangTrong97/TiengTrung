@@ -9,13 +9,14 @@
   const TYPES = [
     { id: 'vocab', name: 'Từ vựng', short: 'Từ vựng', desc: 'Chọn nghĩa tiếng Việt' },
     { id: 'synonym_antonym', name: 'Đồng nghĩa / trái nghĩa', short: 'Đồng/trái nghĩa', desc: 'Chọn từ đồng nghĩa hoặc trái nghĩa' },
-    { id: 'explain', name: 'Giải thích cụm từ', short: 'Giải thích', desc: 'Tự gõ phần giải thích' },
+    { id: 'explain', name: 'Cụm từ 4 chữ & Giải thích', short: 'Cụm từ 4 chữ', desc: 'Chọn nghĩa & cách giải thích đúng (4 đáp án)' },
+    { id: 'fill_blank', name: 'Điền vào chỗ trống', short: 'Điền chỗ trống', desc: 'Chọn từ/thành ngữ điền vào câu' },
     { id: 'error_find', name: 'Tìm lỗi sai', short: 'Tìm lỗi sai', desc: 'Chọn phần sai và điền lại cho đúng' },
     { id: 'sentence_order', name: 'Sắp xếp câu', short: 'Sắp xếp câu', desc: 'Chọn thứ tự đúng của các mảnh câu' },
     { id: 'phrase_function', name: 'Chức năng cụm từ', short: 'Chức năng', desc: 'Xác định thành phần câu' },
   ];
   const TYPE_BY_ID = Object.fromEntries(TYPES.map((t) => [t.id, t]));
-  const CHOICE_TYPES = new Set(['vocab', 'synonym_antonym', 'sentence_order', 'phrase_function']);
+  const CHOICE_TYPES = new Set(['vocab', 'synonym_antonym', 'explain', 'fill_blank', 'sentence_order', 'phrase_function']);
   const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 
   const QUESTIONS = Array.isArray(global.QUESTIONS) ? global.QUESTIONS : [];
@@ -108,7 +109,9 @@
       case 'synonym_antonym':
         return (q.relation === 'antonym' ? 'Trái nghĩa' : 'Đồng nghĩa') + ' với ' + q.target;
       case 'explain':
-        return q.prompt;
+        return q.isFourChar ? q.phrase + (q.pinyin ? ' (' + q.pinyin + ')' : '') : q.prompt;
+      case 'fill_blank':
+        return q.sentence;
       case 'error_find':
         return q.sentenceWithMarks;
       case 'sentence_order':
@@ -409,7 +412,7 @@
       h('div', { class: 'bar', style: 'width:' + Math.round(((session.idx + (rec.final ? 1 : 0)) / n) * 100) + '%' }));
 
     const isLast = session.idx === n - 1;
-    const needsCheck = (q.type === 'explain' || q.type === 'error_find') && session.mode === 'practice' && !rec.final;
+    const needsCheck = q.type === 'error_find' && session.mode === 'practice' && !rec.final;
 
     const actions = h('div', { class: 'actions' });
     if (needsCheck) {
@@ -443,7 +446,6 @@
   }
 
   function shortcutHint(q) {
-    if (q.type === 'explain') return 'Phím tắt: Ctrl+Enter để kiểm tra · Enter để sang câu kế tiếp.';
     if (q.type === 'error_find') return 'Phím tắt: 1–4 hoặc A–D để chọn phần sai · Enter để kiểm tra / sang câu kế tiếp.';
     return 'Phím tắt: 1–4 hoặc A–D để chọn đáp án · Enter để sang câu kế tiếp.';
   }
@@ -501,7 +503,7 @@
         return;
       }
       if (rec.final) next();
-      else if (q.type === 'explain' || q.type === 'error_find') doCheck();
+      else if (q.type === 'error_find') doCheck();
       return;
     }
     if (inField) return;
@@ -592,15 +594,39 @@
         break;
       }
       case 'explain':
-        card.append(
-          h('p', { class: 'prompt' }, 'Giải thích bằng tiếng Việt:'),
-          h('div', { class: 'explain-prompt zh-text' }, q.prompt),
-          h('textarea', {
-            class: 'answer', id: 'answer-text', rows: 4, lang: 'vi', placeholder: 'Gõ phần giải thích của bạn…',
-            disabled: !o.interactive, spellcheck: 'false',
-            oninput: (e) => { rec.text = e.target.value; },
-          }, rec.text || ''));
+        if (q.isFourChar) {
+          card.append(
+            h('p', { class: 'prompt' }, 'Chọn cách diễn đạt tương đương của cụm từ 4 chữ sau:'),
+            h('div', { class: 'vocab-head' },
+              h('div', { class: 'hanzi zh-text' }, q.phrase),
+              h('div', { class: 'pinyin' }, q.pinyin || ''),
+              h('div', { class: 'vocab-tools' }, speakBtn(q.phrase), pinyinToggle())),
+            optionList(q, rec, o, { zh: true, singleCol: true }));
+        } else {
+          card.append(
+            h('p', { class: 'prompt' }, 'Chọn cách giải thích đúng nhất:'),
+            h('div', { class: 'explain-prompt zh-text' }, q.prompt),
+            optionList(q, rec, o, { singleCol: true }));
+        }
         break;
+      case 'fill_blank': {
+        const parts = q.sentence.split('（ ）');
+        let slotText = '______';
+        let slotCls = 'blank-slot';
+        if (o.reveal) {
+          slotText = q.options[q.answerIndex];
+          slotCls += rec.correct ? ' ok' : ' bad';
+        } else if (rec.sel != null && q.options[rec.sel]) {
+          slotText = q.options[rec.sel];
+          slotCls += ' filled';
+        }
+        const sentNodes = [parts[0], h('span', { class: slotCls }, slotText), parts.slice(1).join('（ ）')];
+        card.append(
+          h('p', { class: 'prompt' }, 'Chọn từ/cụm từ thích hợp điền vào chỗ trống:'),
+          h('div', { class: 'sentence zh-text' }, sentNodes),
+          optionList(q, rec, o, { zh: true }));
+        break;
+      }
       case 'error_find':
         card.append(errorFindBody(q, rec, o));
         break;
@@ -620,7 +646,7 @@
         card.append(
           h('p', { class: 'prompt' }, 'Cụm từ được tô sáng giữ chức năng ngữ pháp gì trong câu?'),
           h('div', { class: 'sentence zh-text' }, highlight(q.sentence, q.targetPhrase), ' ', speakBtn(q.sentence)),
-          optionList(q, rec, o));
+          optionList(q, rec, o, { zh: true }));
         break;
       default:
         card.append(h('p', null, 'Dạng câu hỏi không được hỗ trợ: ' + q.type));
@@ -722,18 +748,27 @@
         break;
       }
       case 'explain': {
-        box.append(
-          h('p', { class: 'ref' }, h('strong', null, 'Đáp án tham khảo: '), q.referenceAnswer),
-          h('p', { class: 'kw' }, 'Từ khoá khớp: ' + g.matched.length + '/' + (g.matched.length + g.missed.length) + ' (' + Math.round(g.ratio * 100) + '%, cần ≥ 60%) — ',
-            g.matched.map((k) => h('span', { class: 'kwchip ok' }, k)), g.missed.map((k) => h('span', { class: 'kwchip miss' }, k))),
-          h('p', { class: 'muted' }, 'Chấm tự động: ' + (g.correct ? 'Đúng' : 'Sai')),
-          h('div', { class: 'selfgrade' },
-            h('span', null, 'Tôi tự chấm: '),
-            h('button', { class: 'btn small' + (rec.override === true ? ' primary' : ''), type: 'button', id: 'self-ok', onclick: () => { setOverride(q, rec, true); refreshAfterOverride(); } }, 'Đúng'),
-            h('button', { class: 'btn small' + (rec.override === false ? ' danger' : ''), type: 'button', id: 'self-bad', onclick: () => { setOverride(q, rec, false); refreshAfterOverride(); } }, 'Sai')));
-        if (q.explanation && q.explanation !== q.referenceAnswer) box.append(h('p', { class: 'muted' }, q.explanation));
+        if (q.isFourChar) {
+          box.append(
+            h('p', null, h('strong', { class: 'zh-text' }, q.phrase), ' ', h('span', { class: 'py' }, '(' + (q.pinyin || '') + ')'), ' ', speakBtn(q.phrase)),
+            h('p', null, 'Đáp án đúng: ', h('strong', { class: 'zh-text' }, q.options[q.answerIndex])),
+            q.meaningVi ? h('p', null, 'Nghĩa tiếng Việt: ', h('strong', null, q.meaningVi)) : null);
+        } else {
+          box.append(
+            h('p', { class: 'ref' }, h('strong', null, 'Đáp án đúng: '), q.options[q.answerIndex]));
+          if (q.explanation && q.explanation !== q.options[q.answerIndex]) {
+            box.append(h('p', { class: 'muted' }, q.explanation));
+          }
+        }
         break;
       }
+      case 'fill_blank':
+        box.append(
+          h('p', null, 'Đáp án đúng: ', h('strong', { class: 'zh-text' }, q.options[q.answerIndex])),
+          h('p', null, 'Câu hoàn chỉnh: ', h('strong', { class: 'zh-text' }, q.fullSentence), ' ', speakBtn(q.fullSentence)),
+          q.pinyin ? h('p', { class: 'py' }, q.pinyin) : null,
+          h('p', null, q.explanation));
+        break;
       case 'error_find':
         box.append(
           h('p', null, 'Phần sai: ', h('strong', { class: 'zh-text' }, '(' + LETTERS[q.wrongIndex] + ') ' + q.segments[q.wrongIndex])),
@@ -751,7 +786,7 @@
         break;
       case 'phrase_function':
         box.append(
-          h('p', null, 'Đáp án đúng: ', h('strong', null, q.options[q.answerIndex])),
+          h('p', null, 'Đáp án đúng: ', h('strong', null, q.answerVi || q.options[q.answerIndex])),
           h('p', null, q.explanation));
         break;
       default:
