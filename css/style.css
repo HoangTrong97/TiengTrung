@@ -709,3 +709,58 @@ mark.target {
   background: var(--bad-bg);
   color: var(--bad);
 }
+
+/* Fill-in-the-blank options glossary in feedback */
+.fib-opts-explain {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+.fib-opts-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.fib-opt-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.fib-opt-list li {
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.94rem;
+  line-height: 1.45;
+}
+.fib-opt-list li.is-correct {
+  border-color: var(--ok-border);
+  background: var(--ok-bg);
+}
+.fib-opt-key {
+  font-weight: 700;
+  color: var(--muted);
+}
+.fib-opt-list li.is-correct .fib-opt-key,
+.fib-opt-ok {
+  color: var(--ok);
+  font-weight: 700;
+}
+
+/* Error-find detailed grammar distinction */
+.ef-grammar {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+.ef-grammar-title {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-bottom: 4px;
+}

@@ -712,6 +712,24 @@
     return s;
   }
 
+  function renderOptionGlossary(q) {
+    if (!q.optionMeta) return null;
+    return h('div', { class: 'fib-opts-explain' },
+      h('div', { class: 'fib-opts-title' }, 'Giải nghĩa 4 đáp án:'),
+      h('ul', { class: 'fib-opt-list' },
+        q.options.map((opt, i) => {
+          const m = q.optionMeta[opt] || {};
+          const isAns = i === q.answerIndex;
+          return h('li', { class: isAns ? 'is-correct' : null },
+            h('span', { class: 'fib-opt-key' }, LETTERS[i] + '.'),
+            ' ',
+            h('strong', { class: 'zh-text' }, opt),
+            m.pinyin ? h('span', { class: 'py' }, ' (' + m.pinyin + ')') : null,
+            m.meaningVi ? ' — ' + m.meaningVi : '',
+            isAns ? h('span', { class: 'fib-opt-ok' }, ' ✔') : null);
+        })));
+  }
+
   function feedbackNode(q, rec, o) {
     const g = rec.detail || G.grade(q, rec);
     let status = rec.correct ? 'ok' : 'bad';
@@ -749,10 +767,15 @@
       }
       case 'explain': {
         if (q.isFourChar) {
+          const ansOpt = q.options[q.answerIndex];
+          const ansMeta = q.optionMeta && q.optionMeta[ansOpt];
           box.append(
             h('p', null, h('strong', { class: 'zh-text' }, q.phrase), ' ', h('span', { class: 'py' }, '(' + (q.pinyin || '') + ')'), ' ', speakBtn(q.phrase)),
-            h('p', null, 'Đáp án đúng: ', h('strong', { class: 'zh-text' }, q.options[q.answerIndex])),
-            q.meaningVi ? h('p', null, 'Nghĩa tiếng Việt: ', h('strong', null, q.meaningVi)) : null);
+            h('p', null, 'Đáp án đúng: ',
+              h('strong', { class: 'zh-text' }, ansOpt),
+              ansMeta && ansMeta.pinyin ? h('span', { class: 'py' }, ' (' + ansMeta.pinyin + ')') : null),
+            q.meaningVi ? h('p', null, 'Nghĩa tiếng Việt: ', h('strong', null, q.meaningVi)) : null,
+            renderOptionGlossary(q));
         } else {
           box.append(
             h('p', { class: 'ref' }, h('strong', null, 'Đáp án đúng: '), q.options[q.answerIndex]));
@@ -762,20 +785,35 @@
         }
         break;
       }
-      case 'fill_blank':
+      case 'fill_blank': {
+        const ansOpt = q.options[q.answerIndex];
+        const ansMeta = q.optionMeta && q.optionMeta[ansOpt];
         box.append(
-          h('p', null, 'Đáp án đúng: ', h('strong', { class: 'zh-text' }, q.options[q.answerIndex])),
+          h('p', null, 'Đáp án đúng: ',
+            h('strong', { class: 'zh-text' }, ansOpt),
+            ansMeta && ansMeta.pinyin ? h('span', { class: 'py' }, ' (' + ansMeta.pinyin + ')') : null),
           h('p', null, 'Câu hoàn chỉnh: ', h('strong', { class: 'zh-text' }, q.fullSentence), ' ', speakBtn(q.fullSentence)),
           q.pinyin ? h('p', { class: 'py' }, q.pinyin) : null,
-          h('p', null, q.explanation));
+          q.translationVi ? h('p', null, h('strong', null, 'Nghĩa cả câu: '), q.translationVi) : null,
+          h('p', null, q.explanation),
+          renderOptionGlossary(q));
         break;
+      }
       case 'error_find':
         box.append(
-          h('p', null, 'Phần sai: ', h('strong', { class: 'zh-text' }, '(' + LETTERS[q.wrongIndex] + ') ' + q.segments[q.wrongIndex])),
-          h('p', null, 'Sửa thành: ', h('strong', { class: 'zh-text' }, q.correction),
+          h('p', null, 'Phần sai: ',
+            h('strong', { class: 'zh-text' }, '(' + LETTERS[q.wrongIndex] + ') ' + q.segments[q.wrongIndex]),
+            q.wrongPinyin ? h('span', { class: 'py' }, ' (' + q.wrongPinyin + ')') : null),
+          h('p', null, 'Sửa thành: ',
+            h('strong', { class: 'zh-text' }, q.correction),
+            q.correctionPinyin ? h('span', { class: 'py' }, ' (' + q.correctionPinyin + ')') : null,
             q.acceptedCorrections && q.acceptedCorrections.length > 1 ? h('span', { class: 'muted zh-text' }, '  (chấp nhận: ' + q.acceptedCorrections.join(' / ') + ')') : null),
           h('p', null, 'Câu đã sửa: ', h('strong', { class: 'zh-text' }, correctedSentence(q)), ' ', speakBtn(correctedSentence(q))),
-          h('p', null, q.explanation));
+          q.correctedPinyin ? h('p', { class: 'py' }, q.correctedPinyin) : null,
+          q.translationVi ? h('p', null, h('strong', null, 'Nghĩa cả câu: '), q.translationVi) : null,
+          h('div', { class: 'ef-grammar' },
+            h('div', { class: 'ef-grammar-title' }, 'Giải thích ngữ pháp & phân biệt:'),
+            h('p', null, q.explanation)));
         break;
       case 'sentence_order':
         box.append(

@@ -101,15 +101,34 @@ def main():
             for f in ("prompt", "referenceAnswer"):
                 if not str(q.get(f, "")).strip():
                     errors.append(f"{qid}: thiếu '{f}'")
+            if q.get("isFourChar"):
+                ometa = q.get("optionMeta")
+                opts = q.get("options") or []
+                if not isinstance(ometa, dict):
+                    errors.append(f"{qid}: thiếu optionMeta")
+                else:
+                    for opt in opts:
+                        entry = ometa.get(opt)
+                        if not isinstance(entry, dict) or not str(entry.get("pinyin", "")).strip() or not str(entry.get("meaningVi", "")).strip():
+                            errors.append(f"{qid}: optionMeta thiếu pinyin/meaningVi cho '{opt}'")
         elif qtype == "fill_blank":
             sent = str(q.get("sentence", ""))
             if "（ ）" not in sent:
                 errors.append(f"{qid}: sentence phải chứa chỗ trống '（ ）'")
-            for f in ("answer", "fullSentence", "pinyin"):
+            for f in ("answer", "fullSentence", "pinyin", "translationVi"):
                 if not str(q.get(f, "")).strip():
                     errors.append(f"{qid}: thiếu '{f}'")
-            if q.get("answer") not in (q.get("options") or []):
+            opts = q.get("options") or []
+            if q.get("answer") not in opts:
                 errors.append(f"{qid}: answer không nằm trong options")
+            ometa = q.get("optionMeta")
+            if not isinstance(ometa, dict):
+                errors.append(f"{qid}: thiếu optionMeta")
+            else:
+                for opt in opts:
+                    entry = ometa.get(opt)
+                    if not isinstance(entry, dict) or not str(entry.get("pinyin", "")).strip() or not str(entry.get("meaningVi", "")).strip():
+                        errors.append(f"{qid}: optionMeta thiếu pinyin/meaningVi cho '{opt}'")
         elif qtype == "error_find":
             segs = q.get("segments")
             if not isinstance(segs, list) or len(segs) != 4 or any(not str(s).strip() for s in segs):
@@ -123,6 +142,9 @@ def main():
                 errors.append(f"{qid}: acceptedCorrections phải chứa correction")
             if not str(q.get("sentenceWithMarks", "")).strip():
                 errors.append(f"{qid}: thiếu sentenceWithMarks")
+            for f in ("correctedSentence", "wrongPinyin", "correctionPinyin", "correctedPinyin", "translationVi"):
+                if not str(q.get(f, "")).strip():
+                    errors.append(f"{qid}: thiếu '{f}'")
             tpl = str(q.get("template", ""))
             for m in ("{A}", "{B}", "{C}", "{D}"):
                 if m not in tpl:

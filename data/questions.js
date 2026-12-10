@@ -6909,7 +6909,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 7,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 7,「深刻」có thể làm trạng ngữ (深刻地感受到), còn「深邃」thì KHÔNG thể làm trạng ngữ.",
+    "explanation": "Theo 词语辨析 (tr.7): Cả「深邃」và「深刻」đều là tính từ, mang nghĩa \"sâu\". Khác nhau: (1) Về chức năng ngữ pháp,「深刻」có thể làm trạng ngữ kết hợp với「地」(深刻地感受到/体会到), còn「深邃」chỉ thường làm định ngữ hoặc vị ngữ, KHÔNG làm trạng ngữ. (2) Về kết hợp nghĩa,「深邃」tả chiều sâu không gian/ánh mắt/triết lý uyên thâm (夜空、目光、思想), còn「深刻」chỉ mức độ thấu đáo của nhận thức, ấn tượng, cảm thụ. Vì đứng trước「地感受到」làm trạng ngữ, câu này phải sửa「深邃」thành「深刻」.",
     "template": "人们{A}日益{B}地感受到了{C}给社会和家庭带来的{D}。",
     "segments": [
       "已经",
@@ -6919,8 +6919,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "人们(A)已经日益(B)深邃地感受到了(C)改革给社会和家庭带来的(D)影响。",
     "correctedSentence": "人们已经日益深刻地感受到了改革给社会和家庭带来的影响。",
+    "correctedPinyin": "Rénmen yǐjīng rìyì shēnkè de gǎnshòu dào le gǎigé gěi shèhuì hé jiātíng dàilái de yǐngxiǎng.",
+    "translationVi": "Mọi người ngày càng cảm nhận sâu sắc những ảnh hưởng mà cải cách mang lại cho xã hội và gia đình.",
     "wrongIndex": 1,
+    "wrongPinyin": "shēnsuì",
     "correction": "深刻",
+    "correctionPinyin": "shēnkè",
     "acceptedCorrections": [
       "深刻"
     ]
@@ -6932,7 +6936,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 7,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 7, danh từ「教训」(bài học) đi với「深刻」, không đi với「深邃」(vốn dùng cho 夜空, 大海, 目光...).",
+    "explanation": "Theo 词语辨析 (tr.7): Về khả năng kết hợp (collocation),「深刻」dùng với các danh từ trừu tượng chỉ nhận thức, ấn tượng, bài học như「印象、教训、体会、影响」(深刻的教训 = bài học sâu sắc). Ngược lại,「深邃」thường miêu tả cảnh vật rộng sâu (夜空、大海、山谷) hoặc ánh mắt, suy tư khó lường (目光深邃), KHÔNG kết hợp với「教训」. Do đó phải sửa「深邃」thành「深刻」.",
     "template": "这次航天试验的失败{A}给所有{B}留下了非常{C}的{D}。",
     "segments": [
       "虽然令人遗憾，但",
@@ -6942,8 +6946,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "这次航天试验的失败(A)虽然令人遗憾，但给所有(B)科研人员留下了非常(C)深邃的(D)教训。",
     "correctedSentence": "这次航天试验的失败虽然令人遗憾，但给所有科研人员留下了非常深刻的教训。",
+    "correctedPinyin": "Zhè cì hángtiān shìyàn de shībài suīrán lìng rén yíhàn, dàn gěi suǒyǒu kēyán rényuán liúxià le fēicháng shēnkè de jiàoxun.",
+    "translationVi": "Thất bại của lần thử nghiệm hàng không vũ trụ này tuy khiến người ta tiếc nuối, nhưng đã để lại bài học vô cùng sâu sắc cho toàn thể nhân viên nghiên cứu khoa học.",
     "wrongIndex": 2,
+    "wrongPinyin": "shēnsuì",
     "correction": "深刻",
+    "correctionPinyin": "shēnkè",
     "acceptedCorrections": [
       "深刻"
     ]
@@ -6955,7 +6963,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 8,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 8, với việc quan trọng hoặc dễ quên mà đối phương đã biết trước phải dùng「提醒」, không dùng「提示」.",
+    "explanation": "Theo 词语辨析 (tr.8): Cả「提示」và「提醒」đều là động từ chỉ việc gợi mở để đối phương chú ý. Khác nhau:「提示」là đưa ra manh mối/gợi ý cho điều đối phương CHƯA biết hoặc chưa nghĩ ra (như gợi ý đáp án câu đố); còn「提醒」là nhắc lại điều đối phương ĐÃ biết từ trước nhưng sợ quên hoặc sơ suất (cũng có thể dùng để cảnh báo nguy hiểm). Ở đây「别忘了…给王大姐打电话」là việc đã định trước sợ quên, nên phải dùng「提醒」.",
     "template": "晚上{A}别忘了{B}我给王大姐{C}打个{D}。",
     "segments": [
       "回家后",
@@ -6965,8 +6973,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "晚上(A)回家后别忘了(B)提示我给王大姐(C)早点儿打个(D)电话。",
     "correctedSentence": "晚上回家后别忘了提醒我给王大姐早点儿打个电话。",
+    "correctedPinyin": "Wǎnshang huíjiā hòu bié wàng le tíxǐng wǒ gěi Wáng dàjiě zǎodiǎnr dǎ ge diànhuà.",
+    "translationVi": "Tối nay về nhà xong đừng quên nhắc tôi gọi điện sớm cho chị cả Vương nhé.",
     "wrongIndex": 1,
+    "wrongPinyin": "tíshì",
     "correction": "提醒",
+    "correctionPinyin": "tíxǐng",
     "acceptedCorrections": [
       "提醒"
     ]
@@ -6978,7 +6990,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 8,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 8–9,「得意」chỉ dùng cho bản thân hoặc thứ của bản thân; đánh giá dịch vụ của người khác phải dùng「满意」.",
+    "explanation": "Theo 词语辨析 (tr.8–9): Cả「得意」và「满意」đều là tính từ chỉ sự vui vẻ, vừa lòng. Khác nhau về đối tượng và ngữ pháp:「得意」chỉ cảm giác tự hào, hãnh diện (hoặc tự mãn) về bản thân/thành tích của chính mình và KHÔNG mang giới từ「对……」; còn「满意」là vừa ý, hài lòng với sự việc hay dịch vụ của người khác, thường dùng cấu trúc「对……(不)满意」. Câu có「对导游的态度和服务很不……」nên bắt buộc phải dùng「满意」.",
     "template": "由于对导游的{A}服务很不{B}，游客们{C}要求更换{D}。",
     "segments": [
       "态度和",
@@ -6988,8 +7000,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "由于对导游的(A)态度和服务很不(B)得意，游客们(C)一致要求更换(D)导游。",
     "correctedSentence": "由于对导游的态度和服务很不满意，游客们一致要求更换导游。",
+    "correctedPinyin": "Yóuyú duì dǎoyóu de tàidu hé fúwù hěn bù mǎnyì, yóukèmen yīzhì yāoqiú gēnghuàn dǎoyóu.",
+    "translationVi": "Do rất không hài lòng với thái độ và dịch vụ của hướng dẫn viên, các du khách nhất trí yêu cầu đổi hướng dẫn viên.",
     "wrongIndex": 1,
+    "wrongPinyin": "déyì",
     "correction": "满意",
+    "correctionPinyin": "mǎnyì",
     "acceptedCorrections": [
       "满意"
     ]
@@ -7001,7 +7017,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 9,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 9, cả「烦恼」và「苦恼」đều là tính từ KHÔNG thể láy dạng AABB (不能重叠).",
+    "explanation": "Theo 词语辨析 (tr.9): Cả「烦恼」và「苦恼」đều là tính từ (có thể kiêm danh từ/động từ tâm lý) biểu thị sự bứt rứt, sầu não trong lòng. Tuy nhiên về hình thái ngữ pháp, chúng KHÔNG có hình thức láy âm AABB (không thể nói「烦烦恼恼」hay「苦苦恼恼」). Khi muốn nhấn mạnh mức độ kéo dài hoặc sâu sắc, chỉ dùng phó từ như「一直」「很」「十分」trước「烦恼」.",
     "template": "他最近{A}一直为失恋的事{B}，你们有空{C}多跟他{D}吧。",
     "segments": [
       "这段时间",
@@ -7011,8 +7027,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他最近(A)这段时间一直为失恋的事(B)烦烦恼恼，你们有空(C)就多跟他(D)聊聊吧。",
     "correctedSentence": "他最近这段时间一直为失恋的事烦恼，你们有空就多跟他聊聊吧。",
+    "correctedPinyin": "Tā zuìjìn zhè duàn shíjiān yīzhí wèi shīliàn de shì fánnǎo, nǐmen yǒukòng jiù duō gēn tā liáoliao ba.",
+    "translationVi": "Thời gian gần đây anh ấy cứ phiền muộn mãi vì chuyện thất tình, các bạn có rảnh thì nói chuyện với anh ấy nhiều hơn nhé.",
     "wrongIndex": 1,
+    "wrongPinyin": "fánfán nǎonǎo",
     "correction": "烦恼",
+    "correctionPinyin": "fánnǎo",
     "acceptedCorrections": [
       "烦恼",
       "苦恼"
@@ -7025,7 +7045,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 10,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 10, chỉ có「忧郁」mới kết hợp thành「忧郁症」(bệnh trầm cảm), không nói「忧愁症」.",
+    "explanation": "Theo 词语辨析 (tr.10):「忧愁」thường chỉ nỗi lo âu gắn với một sự việc cụ thể trước mắt (như công việc, tiền bạc); còn「忧郁」chỉ tâm trạng u uất, trầm buồn kéo dài thành nét tính cách hoặc bệnh lý. Trong y học và kết hợp từ cố định, chỉ nói「忧郁症」(bệnh trầm cảm) hay「性格忧郁」, KHÔNG có từ「忧愁症」.",
     "template": "{A}是一种现代文明病，{B}在大学生和白领中{C}并不少{D}。",
     "segments": [
       "忧愁症",
@@ -7035,8 +7055,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "(A)忧愁症是一种现代文明病，(B)如今在大学生和白领中(C)其实并不少(D)见。",
     "correctedSentence": "忧郁症是一种现代文明病，如今在大学生和白领中其实并不少见。",
+    "correctedPinyin": "Yōuyùzhèng shì yī zhǒng xiàndài wénmíng bìng, rújīn zài dàxuéshēng hé báilǐng zhōng qíshí bìng bù shǎojiàn.",
+    "translationVi": "Bệnh trầm cảm là một căn bệnh văn minh hiện đại, ngày nay trong giới sinh viên đại học và nhân viên văn phòng kỳ thực không hề hiếm gặp.",
     "wrongIndex": 0,
+    "wrongPinyin": "yōuchóuzhèng",
     "correction": "忧郁症",
+    "correctionPinyin": "yōuyùzhèng",
     "acceptedCorrections": [
       "忧郁症"
     ]
@@ -7048,7 +7072,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 11,
     "needs_review": false,
-    "explanation": "Theo 词语辨析 trang 11, đối tượng của「讥笑」thường là người khác và mang ác ý; khi tự cười nhạo chính mình phải dùng「嘲笑」.",
+    "explanation": "Theo 词语辨析 (tr.11): Cả「嘲笑」và「讥笑」đều là động từ mang nghĩa cười nhạo, nhưng sắc thái và đối tượng khác nhau:「讥笑」luôn hướng tới người khác với thái độ mỉa mai, khinh miệt mang tính ác ý (chỉ dùng cho tha nhân); còn「嘲笑」có phạm vi rộng hơn, có thể dùng để tự giễu/cười chính bản thân mình (嘲笑自己) với sắc thái nhẹ nhàng hoặc tự tỉnh. Vì tân ngữ là「自己过去的浅薄和无知」, phải dùng「嘲笑」.",
     "template": "读完这本书，{A}我不由得{B}起自己过去的{C}{D}。",
     "segments": [
       "仿佛进入了一片新天地，",
@@ -7058,8 +7082,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "读完这本书，(A)仿佛进入了一片新天地，我不由得(B)讥笑起自己过去的(C)浅薄和(D)无知来。",
     "correctedSentence": "读完这本书，仿佛进入了一片新天地，我不由得嘲笑起自己过去的浅薄和无知来。",
+    "correctedPinyin": "Dúwán zhè běn shū, fǎngfú jìnrù le yī piàn xīn tiāndì, wǒ bù yóu de cháoxiào qǐ zìjǐ guòqù de qiǎnbó hé wúzhī lái.",
+    "translationVi": "Đọc xong cuốn sách này, tựa như bước vào một chân trời mới, tôi bất giác bật cười tự giễu sự nông cạn và thiếu hiểu biết của mình trước đây.",
     "wrongIndex": 1,
+    "wrongPinyin": "jīxiào",
     "correction": "嘲笑",
+    "correctionPinyin": "cháoxiào",
     "acceptedCorrections": [
       "嘲笑"
     ]
@@ -7071,7 +7099,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 11,
     "needs_review": false,
-    "explanation": "Theo 语言点 trang 11,「给予」là từ văn viết, phía sau thường đi với động từ hai âm tiết trừu tượng (给予帮助/提示), không dùng với vật cụ thể như 一本书.",
+    "explanation": "Theo 语言点 (tr.11):「给予」là động từ thuộc văn viết trang trọng, phía sau thường kết hợp với danh từ hoặc động từ hai âm tiết mang nghĩa TRỪU TƯỢNG (như 给予帮助、给予提示、给予鼓励), hơn nữa hiếm khi mang trợ từ động thái「了」trực tiếp với đồ vật cụ thể. Với đồ vật hữu hình trong giao tiếp thường ngày như「一本书」, phải dùng động từ「给」(给了我一本书).",
     "template": "昨天是我生日，{A}父亲{B}了我一本{C}非常有意思的{D}。",
     "segments": [
       "晚上",
@@ -7081,8 +7109,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "昨天是我生日，(A)晚上父亲(B)给予了我一本(C)厚厚的、非常有意思的(D)书。",
     "correctedSentence": "昨天是我生日，晚上父亲给了我一本厚厚的、非常有意思的书。",
+    "correctedPinyin": "Zuótiān shì wǒ shēngrì, wǎnshang fùqin gěi le wǒ yī běn hòuhòu de, fēicháng yǒu yìsi de shū.",
+    "translationVi": "Hôm qua là sinh nhật tôi, buổi tối cha đã tặng cho tôi một cuốn sách dày cộp và vô cùng thú vị.",
     "wrongIndex": 1,
+    "wrongPinyin": "jǐyǔ",
     "correction": "给",
+    "correctionPinyin": "gěi",
     "acceptedCorrections": [
       "给",
       "送给"
@@ -7095,7 +7127,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 12,
     "needs_review": false,
-    "explanation": "Theo 语言点 trang 12, biểu cảm nét mặt như「笑脸」「严肃的表情」kết hợp với lượng từ「副」(一副笑脸), không dùng「一张」.",
+    "explanation": "Theo 语言点 (tr.12): Lượng từ「张」dùng cho đồ vật có bề mặt phẳng (一张纸、一张照片) hoặc bộ phận cụ thể như miệng/giường; nhưng khi kết hợp với danh từ chỉ thần sắc, nét mặt, thái độ tổng thể như「笑脸、严肃的表情、烦恼忧愁的样子」thì tiếng Trung cố định dùng lượng từ「副」(一副笑脸). Do đó phải sửa「一张」thành「一副」.",
     "template": "那家小店的老板{A}，无论见到谁，{B}都是{C}笑脸，难怪生意{D}。",
     "segments": [
       "人很和气",
@@ -7105,8 +7137,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "那家小店的老板(A)人很和气，无论见到谁，(B)每次都是(C)一张笑脸，难怪生意(D)越做越好。",
     "correctedSentence": "那家小店的老板人很和气，无论见到谁，每次都是一副笑脸，难怪生意越做越好。",
+    "correctedPinyin": "Nà jiā xiǎodiàn de lǎobǎn rén hěn héqi, wúlùn jiàndào shéi, měi cì dōu shì yī fù xiàoliǎn, nánguài shēngyi yuè zuò yuè hǎo.",
+    "translationVi": "Ông chủ tiệm nhỏ đó tính tình rất hòa nhã, bất kể gặp ai, lần nào cũng mang một gương mặt tươi cười, thảo nào việc làm ăn ngày càng khấm khá.",
     "wrongIndex": 2,
+    "wrongPinyin": "yī zhāng",
     "correction": "一副",
+    "correctionPinyin": "yī fù",
     "acceptedCorrections": [
       "一副"
     ]
@@ -7118,7 +7154,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 12,
     "needs_review": false,
-    "explanation": "Theo 语言点 trang 12, cấu trúc cố định là「动词1+也+动词1+不+动词2/形容词」(摘也摘不完), phải dùng「不」, không dùng「没」.",
+    "explanation": "Theo 语言点 (tr.12): Cấu trúc nhấn mạnh sự nhượng bộ và kết quả bất khả thi là「V1 + 也 + V1 + 不 + V2/Adj」(tương đương 即使……也……, VD: 抹也抹不掉、摘也摘不完). Trong cấu trúc cố định này, phần bổ ngữ khả năng luôn dùng phó từ phủ định「不」để biểu thị không có khả năng đạt kết quả, KHÔNG dùng「没」(vốn chỉ hành động chưa xảy ra trong quá khứ).",
     "template": "果园里的苹果{A}多极了，{B}我们今天{C}摘也{D}。",
     "segments": [
       "又大又红，",
@@ -7128,8 +7164,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "果园里的苹果(A)又大又红，多极了，(B)看来我们今天(C)怎么摘也(D)摘没完。",
     "correctedSentence": "果园里的苹果又大又红，多极了，看来我们今天怎么摘也摘不完。",
+    "correctedPinyin": "Guǒyuán lǐ de píngguǒ yòu dà yòu hóng, duō jíle, kànlái wǒmen jīntiān zěnme zhāi yě zhāi bù wán.",
+    "translationVi": "Táo trong vườn vừa to vừa đỏ, nhiều vô kể, xem ra hôm nay chúng ta có hái thế nào cũng hái không xuể.",
     "wrongIndex": 3,
+    "wrongPinyin": "zhāi méi wán",
     "correction": "摘不完",
+    "correctionPinyin": "zhāi bù wán",
     "acceptedCorrections": [
       "摘不完"
     ]
@@ -7141,7 +7181,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 13,
     "needs_review": false,
-    "explanation": "Theo 语言点 trang 13, sau động từ「中」chỉ đi kèm động từ đơn âm tiết (中看不中穿), không đi với từ hai âm tiết「穿着」.",
+    "explanation": "Theo 语言点 (tr.13): Cấu trúc「中看 / 中吃 / 中用 / 中穿」dùng động từ cổ「中」(đáng, hợp, dùng được), bắt buộc chỉ kết hợp với động từ ĐƠN ÂM TIẾT phía sau. Các từ song âm tiết hoặc có thêm trợ từ động thái như「穿着」không dùng được trong thành ngữ đối xứng 4 chữ「中看不中穿」(tốt mã giẻ cùi / coi được nhưng dùng không bền).",
     "template": "这双鞋{A}虽然确实漂亮，{B}但穿起来磨脚，{C}实在是{D}。",
     "segments": [
       "款式很新，",
@@ -7151,8 +7191,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "这双鞋(A)款式很新，虽然确实漂亮，(B)价格也不贵，但穿起来磨脚，(C)走起路来实在是(D)中看不中穿着。",
     "correctedSentence": "这双鞋款式很新，虽然确实漂亮，价格也不贵，但穿起来磨脚，走起路来实在是中看不中穿。",
+    "correctedPinyin": "Zhè shuāng xié kuǎnshì hěn xīn, suīrán quèshí piàoliang, jiàgé yě bù guì, dàn chuān qǐlái mójiǎo, zǒu qǐ lù lái shízài shì zhōng kàn bù zhōng chuān.",
+    "translationVi": "Đôi giày này kiểu dáng rất mới, tuy thật sự đẹp mắt và giá cũng không đắt, nhưng đi vào rất cọ chân, bước đi thật sự chỉ được cái mã chứ đi chẳng ra sao.",
     "wrongIndex": 3,
+    "wrongPinyin": "zhōng kàn bù zhōng chuānzhe",
     "correction": "中看不中穿",
+    "correctionPinyin": "zhōng kàn bù zhōng chuān",
     "acceptedCorrections": [
       "中看不中穿",
       "中看不中用"
@@ -7165,7 +7209,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 13,
     "needs_review": false,
-    "explanation": "Theo 语言点 trang 13,「陡然」là phó từ, chỉ bổ nghĩa cho động từ/cụm động từ, không làm vị ngữ đứng sau phó từ mức độ「十分」như tính từ「突然」.",
+    "explanation": "Theo 语言点 (tr.13): Dù cùng nghĩa \"đột nhiên, bất ngờ\",「陡然」là PHÓ TỪ văn viết, chỉ đứng trước động từ/cụm động từ làm trạng ngữ (như 陡然觉得), KHÔNG thể chịu sự tu sức của phó từ mức độ「十分」「很」và không đứng cuối câu làm vị ngữ. Ngược lại,「突然」là TÍNH TỪ nên kết hợp được với「十分突然」.",
     "template": "今天早上{A}天气的变化{B}十分{C}，刚才还晴天，现在就{D}。",
     "segments": [
       "出门的时候，",
@@ -7175,8 +7219,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "今天早上(A)出门的时候，天气的变化(B)真是十分(C)陡然，刚才还晴天，现在就(D)下起雨来了。",
     "correctedSentence": "今天早上出门的时候，天气的变化真是十分突然，刚才还晴天，现在就下起雨来了。",
+    "correctedPinyin": "Jīntiān zǎoshang chūmén de shíhou, tiānqì de biànhuà zhēn shì shífēn tūrán, gāngcái hái qíngtiān, xiànzài jiù xià qǐ yǔ lái le.",
+    "translationVi": "Sáng nay lúc ra khỏi nhà, thời tiết thay đổi thật sự vô cùng đột ngột, vừa mới nắng ráo đó mà giờ đã đổ mưa rồi.",
     "wrongIndex": 2,
+    "wrongPinyin": "dǒurán",
     "correction": "突然",
+    "correctionPinyin": "tūrán",
     "acceptedCorrections": [
       "突然"
     ]
@@ -8290,7 +8338,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 116,
     "needs_review": false,
-    "explanation": "Theo Ngôn ngữ điểm tr.116, 「式」kết hợp trực tiếp với danh từ/tính từ, giữa không thêm「的」→ phải sửa「美国的式」thành「美国式」.",
+    "explanation": "Theo Ngôn ngữ điểm (tr.116): Hình vị hậu tố「式」(shì, nghĩa là \"kiểu, phong cách\") gắn trực tiếp vào sau danh từ, tính từ hoặc danh từ riêng để cấu tạo danh từ/tính từ mới (như 美国式、中式、古典式). Giữa từ gốc và「式」KHÔNG được chèn trợ từ kết cấu「的」;「的」chỉ xuất hiện sau cả cụm「美国式的……」khi làm định ngữ.",
     "template": "加上{A}{B}的宣传，{C}我会被誉为{D}。",
     "segments": [
       "一点",
@@ -8300,8 +8348,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "加上(A)一点(B)美国的式的宣传，(C)也许我会被誉为(D)神童。",
     "correctedSentence": "加上一点美国式的宣传，也许我会被誉为神童。",
+    "correctedPinyin": "Jiāshàng yīdiǎn Měiguóshì de xuānchuán, yěxǔ wǒ huì bèi yùwéi shéntóng.",
+    "translationVi": "Thêm vào một chút quảng bá kiểu Mỹ, có lẽ tôi sẽ được ca ngợi là thần đồng.",
     "wrongIndex": 1,
+    "wrongPinyin": "Měiguó de shì",
     "correction": "美国式",
+    "correctionPinyin": "Měiguóshì",
     "acceptedCorrections": [
       "美国式"
     ]
@@ -8313,7 +8365,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 113,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.113, 「古怪」kết hợp thành cụm cố định「稀奇古怪」, còn「奇怪」không có cách kết hợp này.",
+    "explanation": "Theo 词语辨析 (tr.113):「奇怪」nhấn mạnh cảm giác ngạc nhiên trước điều trái thông lệ (tính từ tự do, không ghép thành ngữ); còn「古怪」nhấn mạnh tính chất vốn có khác người, kỳ dị. Chỉ có「古怪」mới tạo thành thành ngữ 4 chữ cố định「稀奇古怪」(lạ lùng quái đản), KHÔNG có cách nói「稀奇奇怪」.",
     "template": "叔叔家里{A}{B}带回来的{C}的{D}。",
     "segments": [
       "尽是些",
@@ -8323,8 +8375,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "叔叔家里(A)尽是些(B)从世界各地带回来的(C)稀奇奇怪的(D)玩意儿。",
     "correctedSentence": "叔叔家里尽是些从世界各地带回来的稀奇古怪的玩意儿。",
+    "correctedPinyin": "Shūshu jiālǐ jìn shì xiē cóng shìjiè gèdì dài huílái de xīqí gǔguài de wányìr.",
+    "translationVi": "Trong nhà chú toàn là những món đồ chơi kỳ quặc lạ lùng mang về từ khắp nơi trên thế giới.",
     "wrongIndex": 2,
+    "wrongPinyin": "xīqí qíguài",
     "correction": "稀奇古怪",
+    "correctionPinyin": "xīqí gǔguài",
     "acceptedCorrections": [
       "稀奇古怪"
     ]
@@ -8336,7 +8392,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 113,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.113, chỉ có cách nói「古里古怪」, không dùng「古里奇怪」.",
+    "explanation": "Theo 词语辨析 (tr.113): Tính từ「古怪」(gǔguài) có dạng thức láy âm đặc biệt kiểu ABAC là「古里古怪」(kỳ cục, quái lạ). Còn「奇怪」không có dạng láy này và không thể ghép nửa vời thành「古里奇怪」.",
     "template": "这座建筑物的墙是{A}的，屋顶是{B}的，看上去{C}，{D}。",
     "segments": [
       "欧洲风格",
@@ -8346,8 +8402,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "这座建筑物的墙是(A)欧洲风格的，屋顶是(B)中国风格的，看上去(C)古里奇怪，(D)很特别。",
     "correctedSentence": "这座建筑物的墙是欧洲风格的，屋顶是中国风格的，看上去古里古怪，很特别。",
+    "correctedPinyin": "Zhè zuò jiànzhùwù de qiáng shì Ōuzhōu fēnggé de, wūdǐng shì Zhōngguó fēnggé de, kàn shàngqù gǔlǐ gǔguài, hěn tèbié.",
+    "translationVi": "Tường của tòa kiến trúc này mang phong cách châu Âu, mái nhà lại mang phong cách Trung Hoa, trông kỳ cục lạ mắt, rất đặc biệt.",
     "wrongIndex": 2,
+    "wrongPinyin": "gǔlǐ qíguài",
     "correction": "古里古怪",
+    "correctionPinyin": "gǔlǐ gǔguài",
     "acceptedCorrections": [
       "古里古怪"
     ]
@@ -8359,7 +8419,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 114,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.114, 「约束」có thể láy dạng ABAB (约束约束), còn「束缚」không thể láy và cũng không dùng để tự rèn giũa bản thân.",
+    "explanation": "Theo 词语辨析 (tr.113–114): Cả「约束」và「束缚」đều có nghĩa kiềm chế, hạn chế. Khác nhau: (1) Về hình thái,「约束」láy được dạng động từ ABAB (约束约束 = tự chấn chỉnh nhẹ nhàng), còn「束缚」KHÔNG thể láy lại. (2) Về nghĩa,「束缚」mang sắc thái nặng nề tiêu cực (gò bó, trói buộc tư tưởng/thân thể), còn「约束」trung tính hoặc tích cực (tự giữ kỷ luật cho bản thân).",
     "template": "你最近过得太懒散了，得赶快{A}自己，给自己{B}压力，{C}对今后的生活{D}有好处。",
     "segments": [
       "束缚束缚",
@@ -8369,8 +8429,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "你最近过得太懒散了，得赶快(A)束缚束缚自己，给自己(B)加一点压力，(C)这样对今后的生活(D)大有好处。",
     "correctedSentence": "你最近过得太懒散了，得赶快约束约束自己，给自己加一点压力，这样对今后的生活大有好处。",
+    "correctedPinyin": "Nǐ zuìjìn guò de tài lǎnsǎn le, děi gǎnkuài yuēshù yuēshù zìjǐ, gěi zìjǐ jiā yīdiǎn yālì, zhèyàng duì jīnhòu de shēnghuó dàyǒu hǎochù.",
+    "translationVi": "Dạo này bạn sống buông thả quá rồi, phải mau chóng tự rèn giũa siết chặt bản thân lại, tự tạo cho mình chút áp lực, như vậy rất có ích cho cuộc sống sau này.",
     "wrongIndex": 0,
+    "wrongPinyin": "shùfù shùfù",
     "correction": "约束约束",
+    "correctionPinyin": "yuēshù yuēshù",
     "acceptedCorrections": [
       "约束约束",
       "约束"
@@ -8383,7 +8447,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 113,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.113, 「束缚」có nghĩa trói buộc vật lý (捆绑), còn「约束」không có nghĩa này.",
+    "explanation": "Theo 词语辨析 (tr.113–114):「约束」chỉ dùng cho nghĩa trừu tượng (dùng quy tắc, đạo đức, pháp luật để ước thúc hành vi), KHÔNG mang nghĩa trói buộc vật lý. Ngược lại,「束缚」vừa có nghĩa bóng (trói buộc tư tưởng) vừa có nghĩa đen là trói chặt chân tay/thân thể bằng dây thừng (捆绑), nên đi với「手脚」và「住」phải dùng「束缚」.",
     "template": "警察冲进屋子里，发现受害人的{A}都被{B}住了，全身都{C}，情况{D}。",
     "segments": [
       "手脚",
@@ -8393,8 +8457,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "警察冲进屋子里，发现受害人的(A)手脚都被(B)约束住了，全身都(C)动弹不得，情况(D)很危急。",
     "correctedSentence": "警察冲进屋子里，发现受害人的手脚都被束缚住了，全身都动弹不得，情况很危急。",
+    "correctedPinyin": "Jǐngchá chōng jìn wūzi lǐ, fāxiàn shòuhàirén de shǒujiǎo dōu bèi shùfù zhù le, quánshēn dōu dòngtan bùdé, qíngkuàng hěn wēijí.",
+    "translationVi": "Cảnh sát xông vào trong phòng, phát hiện tay chân của nạn nhân đều bị trói chặt lại, toàn thân không thể cử động được, tình hình vô cùng nguy cấp.",
     "wrongIndex": 1,
+    "wrongPinyin": "yuēshù",
     "correction": "束缚",
+    "correctionPinyin": "shùfù",
     "acceptedCorrections": [
       "束缚",
       "捆绑"
@@ -8407,7 +8475,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 114,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.114, chỉ「踌躇」mới có nghĩa đắc ý (thành ngữ「踌躇满志」), 「犹豫」không có nghĩa này.",
+    "explanation": "Theo 词语辨析 (tr.114): Cả「踌躇」và「犹豫」đều có nghĩa lưỡng lự, phân vân (có thể cùng dùng trong 犹豫不决 / 踌躇不决). Tuy nhiên, riêng「踌躇」còn có nghĩa khác là đắc ý, mãn nguyện, nằm trong thành ngữ cố định「踌躇满志」(chóuchú mǎnzhì).「犹豫」hoàn toàn không có nghĩa này nên không thể viết「犹豫满志」.",
     "template": "他大学一毕业就{A}了理想的工作，又有了漂亮的女朋友，所以一副{B}的{C}，让人{D}。",
     "segments": [
       "找到",
@@ -8417,8 +8485,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他大学一毕业就(A)找到了理想的工作，又有了漂亮的女朋友，所以一副(B)犹豫满志的(C)样子，让人(D)羡慕。",
     "correctedSentence": "他大学一毕业就找到了理想的工作，又有了漂亮的女朋友，所以一副踌躇满志的样子，让人羡慕。",
+    "correctedPinyin": "Tā dàxué yī bìyè jiù zhǎodào le lǐxiǎng de gōngzuò, yòu yǒu le piàoliang de nǚ péngyou, suǒyǐ yī fù chóuchú mǎnzhì de yàngzi, ràng rén xiànmù.",
+    "translationVi": "Anh ấy vừa tốt nghiệp đại học đã tìm được công việc lý tưởng, lại có cô bạn gái xinh đẹp, nên mang dáng vẻ vô cùng đắc ý mãn nguyện, khiến người ta ngưỡng mộ.",
     "wrongIndex": 1,
+    "wrongPinyin": "yóuyù mǎnzhì",
     "correction": "踌躇满志",
+    "correctionPinyin": "chóuchú mǎnzhì",
     "acceptedCorrections": [
       "踌躇满志"
     ]
@@ -8430,7 +8502,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 114,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.114, 「犹豫」có thể láy dạng AABB (犹犹豫豫), còn「踌躇」không thể láy.",
+    "explanation": "Theo 词语辨析 (tr.114): Về ngữ thể và hình thái từ láy,「犹豫」mang sắc thái thông dụng/khẩu ngữ hơn và có thể láy dạng AABB (犹犹豫豫的) để miêu tả bộ dạng ngập ngừng kéo dài; trong khi「踌躇」là từ văn viết trang trọng hơn và KHÔNG có dạng láy AABB「踌踌躇躇」.",
     "template": "大家让他{A}，而他却{B}的，好像有什么{C}，一直{D}。",
     "segments": [
       "快说",
@@ -8440,8 +8512,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "大家让他(A)快说，而他却(B)踌踌躇躇的，好像有什么(C)难言之隐，一直(D)不肯开口。",
     "correctedSentence": "大家让他快说，而他却犹犹豫豫的，好像有什么难言之隐，一直不肯开口。",
+    "correctedPinyin": "Dàjiā ràng tā kuài shuō, ér tā què yóuyóu yùyù de, hǎoxiàng yǒu shénme nányán zhī yǐn, yīzhí bù kěn kāikǒu.",
+    "translationVi": "Mọi người bảo anh ấy nói nhanh lên, nhưng anh ấy cứ lưỡng lự ngập ngừng, dường như có điều gì khó nói, mãi chẳng chịu mở lời.",
     "wrongIndex": 1,
+    "wrongPinyin": "chóu chóu chú chú",
     "correction": "犹犹豫豫",
+    "correctionPinyin": "yóuyóu yùyù",
     "acceptedCorrections": [
       "犹犹豫豫"
     ]
@@ -8453,7 +8529,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 115,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 tr.115, cả「懊悔」và「懊恼」đều KHÔNG thể láy lại (không nói「懊懊悔悔」), mà dùng phó từ chỉ mức độ như「十分懊悔」.",
+    "explanation": "Theo 词语辨析 (tr.115): Cả hai từ chỉ tâm lý「懊悔」(hối hận) và「懊恼」(phiền muộn, bực dọc) đều KHÔNG có hình thức láy âm AABB hay ABAB (không nói「懊懊悔悔」). Để tăng mức độ cảm xúc, bắt buộc dùng phó từ chỉ mức độ như「十分懊悔」「非常懊悔」「懊悔极了」.",
     "template": "她一时冲动，说了一些{A}朋友的话，事后想想，心里{B}，真是{C}不该{D}。",
     "segments": [
       "冒犯",
@@ -8463,8 +8539,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "她一时冲动，说了一些(A)冒犯朋友的话，事后想想，心里(B)懊懊悔悔，真是(C)自恨不该(D)那样说。",
     "correctedSentence": "她一时冲动，说了一些冒犯朋友的话，事后想想，心里十分懊悔，真是自恨不该那样说。",
+    "correctedPinyin": "Tā yīshí chōngdòng, shuō le yīxiē màofàn péngyou de huà, shìhòu xiǎngxiang, xīnlǐ shífēn àohuǐ, zhēn shì zìhèn bùgāi nàyàng shuō.",
+    "translationVi": "Cô ấy nhất thời bốc đồng, nói ra vài lời mạo phạm bạn bè, sau đó nghĩ lại trong lòng vô cùng hối hận, thật tự trách mình không nên nói như vậy.",
     "wrongIndex": 1,
+    "wrongPinyin": "ào ào huǐ huǐ",
     "correction": "十分懊悔",
+    "correctionPinyin": "shífēn àohuǐ",
     "acceptedCorrections": [
       "十分懊悔",
       "很懊悔",
@@ -8479,7 +8559,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 115,
     "needs_review": false,
-    "explanation": "Theo Ngôn ngữ điểm tr.115, ở đây chủ ngữ「中国人」là chủ thể thực hiện hành động coi trọng, phải dùng cấu trúc chủ động「把……视为……」thay vì「被」.",
+    "explanation": "Theo Ngôn ngữ điểm (tr.115): Cấu trúc「A 把 B 视为 C」(A coi B là C) biểu thị nghĩa CHỦ ĐỘNG, A là người đánh giá, B là đối tượng được đánh giá; còn「B 被 (A) 视为 C」là dạng BỊ ĐỘNG (B bị/được A coi là C). Trong câu này, chủ ngữ「中国人」là chủ thể thực hiện việc đánh giá「婚姻」, nên phải dùng「把」thay cho「被」.",
     "template": "中国人一直{A}婚姻{B}人生中{C}重要的{D}。",
     "segments": [
       "被",
@@ -8489,8 +8569,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "中国人一直(A)被婚姻(B)视为人生中(C)最重要的(D)事情。",
     "correctedSentence": "中国人一直把婚姻视为人生中最重要的事情。",
+    "correctedPinyin": "Zhōngguórén yīzhí bǎ hūnyīn shìwéi rénshēng zhōng zuì zhòngyào de shìqing.",
+    "translationVi": "Người Trung Quốc luôn coi hôn nhân là việc quan trọng nhất trong cuộc đời.",
     "wrongIndex": 0,
+    "wrongPinyin": "bèi",
     "correction": "把",
+    "correctionPinyin": "bǎ",
     "acceptedCorrections": [
       "把"
     ]
@@ -8502,7 +8586,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 116,
     "needs_review": false,
-    "explanation": "Theo mục 【链接】 tr.116, để nối vế sau chỉ mục đích tránh kết quả xấu phải dùng liên từ「以免」hoặc「免得」, không dùng động từ đơn「免」.",
+    "explanation": "Theo mục 【链接】(tr.116):「免」đơn âm tiết chủ yếu làm động từ kết hợp trực tiếp với danh từ/hành động ngắn (như 免学费、免试) hoặc dùng trong khẩu ngữ「免了吧」; muốn nối hai phân câu biểu thị mục đích phòng ngừa kết quả không mong muốn ở vế sau (để tránh...), bắt buộc dùng liên từ「以免」hoặc「免得」.",
     "template": "应该把汽车{A}在规定的地方，{B}影响{C}的正常{D}。",
     "segments": [
       "停放",
@@ -8512,8 +8596,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "应该把汽车(A)停放在规定的地方，(B)免影响(C)道路的正常(D)交通。",
     "correctedSentence": "应该把汽车停放在规定的地方，以免影响道路的正常交通。",
+    "correctedPinyin": "Yīnggāi bǎ qìchē tíngfàng zài guīdìng de dìfang, yǐmiǎn yǐngxiǎng dàolù de zhèngcháng jiāotōng.",
+    "translationVi": "Nên đỗ ô tô ở nơi quy định, để tránh làm ảnh hưởng đến giao thông bình thường trên đường.",
     "wrongIndex": 1,
+    "wrongPinyin": "miǎn",
     "correction": "以免",
+    "correctionPinyin": "yǐmiǎn",
     "acceptedCorrections": [
       "以免",
       "免得"
@@ -8526,7 +8614,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 117,
     "needs_review": false,
-    "explanation": "Theo Ngôn ngữ điểm tr.117, trong văn viết hiện đại trước động từ song âm tiết「照顾」phải dùng「予以」(hoặc「给予」), không dùng đơn độc chữ「予」.",
+    "explanation": "Theo Ngôn ngữ điểm (tr.117):「予」đơn âm tiết chỉ tồn tại trong một số cụm văn ngôn hoặc kết hợp cố định 4 chữ như「请予批准」「免予处分」; khi không có chữ đứng trước gắn với「予」mà dùng độc lập làm động từ hình thức phía trước động từ song âm tiết「照顾」, tiếng Trung hiện đại dùng song âm tiết「予以」(hoặc「给予」).",
     "template": "对身体有残疾的人士，我们{A}应该{B}照顾，不能{C}轻视{D}。",
     "segments": [
       "都",
@@ -8536,8 +8624,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "对身体有残疾的人士，我们(A)都应该(B)予照顾，不能(C)随意轻视(D)他们。",
     "correctedSentence": "对身体有残疾的人士，我们都应该予以照顾，不能随意轻视他们。",
+    "correctedPinyin": "Duì shēntǐ yǒu cánjí de rénshì, wǒmen dōu yīnggāi yǔyǐ zhàogù, bù néng suíyì qīngshì tāmen.",
+    "translationVi": "Đối với những người khuyết tật cơ thể, chúng ta đều nên quan tâm chăm sóc, không được tùy tiện xem nhẹ họ.",
     "wrongIndex": 1,
+    "wrongPinyin": "yǔ",
     "correction": "予以",
+    "correctionPinyin": "yǔyǐ",
     "acceptedCorrections": [
       "予以",
       "给予"
@@ -8550,7 +8642,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 120,
     "needs_review": false,
-    "explanation": "Theo bảng từ vựng tr.109 và bài tập tr.120, lượng từ cho tranh/ảnh là「帧」(hoặc「张/幅」), còn「篇」dùng cho bài văn.",
+    "explanation": "Theo bảng từ vựng (tr.109) và bài tập (tr.120): Lượng từ「篇」dùng cho văn bản, bài viết, bài luận (一篇文章、一篇小说). Còn lượng từ dùng cho tranh minh họa và ảnh chụp trong văn viết/giáo trình Boya là「帧」(zhēn, VD: 一帧插画、这帧老照片), tương đương「张」hoặc「幅」.",
     "template": "这{A}老照片上的人{B}我的{C}，照片保存得{D}。",
     "segments": [
       "篇",
@@ -8560,8 +8652,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "这(A)篇老照片上的人(B)就是我的(C)爷爷奶奶，照片保存得(D)很好。",
     "correctedSentence": "这帧老照片上的人就是我的爷爷奶奶，照片保存得很好。",
+    "correctedPinyin": "Zhè zhēn lǎo zhàopiàn shàng de rén jiù shì wǒ de yéye nǎinai, zhàopiàn bǎocún de hěn hǎo.",
+    "translationVi": "Người trên bức ảnh cũ này chính là ông bà nội của tôi, bức ảnh được bảo quản rất tốt.",
     "wrongIndex": 0,
+    "wrongPinyin": "piān",
     "correction": "帧",
+    "correctionPinyin": "zhēn",
     "acceptedCorrections": [
       "帧",
       "张",
@@ -8575,7 +8671,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 120,
     "needs_review": false,
-    "explanation": "Theo bài tập tr.120 và từ vựng tr.110, 「使眼色」nghĩa là nháy mắt/đưa mắt ra hiệu, không dùng「使脸色」.",
+    "explanation": "Theo từ vựng (tr.110) và bài tập (tr.120):「脸色」chỉ sắc mặt biểu lộ sức khỏe hoặc tâm trạng (脸色不好、看脸色); còn「眼色」chỉ ánh mắt ám hiệu giao tiếp ngầm. Tiếng Trung có cụm động-tân cố định「使眼色」(nháy mắt ra hiệu), KHÔNG kết hợp「使脸色」.",
     "template": "他向我们{A}了一个{B}，大家都{C}地各自{D}了。",
     "segments": [
       "使",
@@ -8585,8 +8681,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他向我们(A)使了一个(B)脸色，大家都(C)心领神会地各自(D)走开了。",
     "correctedSentence": "他向我们使了一个眼色，大家都心领神会地各自走开了。",
+    "correctedPinyin": "Tā xiàng wǒmen shǐ le yī gè yǎnsè, dàjiā dōu xīnlǐng shénhuì de gèzì zǒukāi le.",
+    "translationVi": "Anh ấy nháy mắt ra hiệu cho chúng tôi một cái, mọi người đều hiểu ý rồi tự tản ra mỗi người một ngả.",
     "wrongIndex": 1,
+    "wrongPinyin": "liǎnsè",
     "correction": "眼色",
+    "correctionPinyin": "yǎnsè",
     "acceptedCorrections": [
       "眼色"
     ]
@@ -8598,7 +8698,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 120,
     "needs_review": false,
-    "explanation": "Theo từ vựng tr.107 và bài tập tr.120, thành ngữ cố định là「与世隔绝」(cách biệt với thế giới bên ngoài), không dùng「与世间隔」.",
+    "explanation": "Theo từ vựng (tr.107) và bài tập (tr.120):「间隔」là danh từ/động từ chỉ khoảng cách giữa hai vật hoặc thời gian (như 每隔三天、间隔距离); còn「隔绝」mang nghĩa cắt đứt liên lạc hoàn toàn. Thành ngữ cố định miêu tả cuộc sống biệt lập là「与世隔绝」(tách biệt với thế gian), KHÔNG dùng「与世间隔」.",
     "template": "在那次战争中，全村人都{A}进了深山里，过起了{B}的{C}生活，外界毫不知{D}。",
     "segments": [
       "逃",
@@ -8608,8 +8708,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "在那次战争中，全村人都(A)逃进了深山里，过起了(B)与世间隔的(C)平静生活，外界毫不知(D)情。",
     "correctedSentence": "在那次战争中，全村人都逃进了深山里，过起了与世隔绝的平静生活，外界毫不知情。",
+    "correctedPinyin": "Zài nà cì zhànzhēng zhōng, quáncūn rén dōu táo jìn le shēnshān lǐ, guò qǐ le yǔ shì géjué de píngjìng shēnghuó, wàijiè háo bù zhīqíng.",
+    "translationVi": "Trong cuộc chiến tranh đó, cả làng đều trốn vào rừng sâu, sống cuộc sống bình lặng tách biệt hẳn với thế giới bên ngoài, bên ngoài hoàn toàn không hay biết gì.",
     "wrongIndex": 1,
+    "wrongPinyin": "yǔ shì jiàngé",
     "correction": "与世隔绝",
+    "correctionPinyin": "yǔ shì géjué",
     "acceptedCorrections": [
       "与世隔绝"
     ]
@@ -9689,7 +9793,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 134,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 134), 「屈服」không thể mang tân ngữ trực tiếp mà bắt buộc phải thêm「于」trước tân ngữ (屈服于外界的压力).",
+    "explanation": "Theo 词语辨析 (tr.133–134): Cả「屈服」và「服从」đều có nghĩa nghe theo, nhượng bộ. Nhưng về cú pháp:「服从」là ngoại động từ, mang trực tiếp tân ngữ phía sau (服从命令); còn「屈服」là NỘI ĐỘNG TỪ, không thể mang thẳng tân ngữ「外界的压力」mà bắt buộc phải có giới từ「于」(屈服于……) hoặc cấu trúc「向……屈服」.",
     "template": "他{A}{B}外界的压力，{C}改变了{D}。",
     "segments": [
       "最终",
@@ -9699,8 +9803,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他(A)最终(B)屈服外界的压力，(C)不得不改变了(D)自己的计划。",
     "correctedSentence": "他最终屈服于外界的压力，不得不改变了自己的计划。",
+    "correctedPinyin": "Tā zuìzhōng qūfú yú wàijiè de yālì, bùdé bù gǎibiàn le zìjǐ de jìhuà.",
+    "translationVi": "Cuối cùng anh ấy đã khuất phục trước áp lực từ bên ngoài, buộc phải thay đổi kế hoạch của mình.",
     "wrongIndex": 1,
+    "wrongPinyin": "qūfú",
     "correction": "屈服于",
+    "correctionPinyin": "qūfú yú",
     "acceptedCorrections": [
       "屈服于"
     ]
@@ -9712,7 +9820,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 133,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 133–134), tuân theo mệnh lệnh quân đội phải dùng「服从」(trung tính, mang tân ngữ trực tiếp), không dùng「屈服」.",
+    "explanation": "Theo 词语辨析 (tr.133–134): (1) Về sắc thái nghĩa,「屈服」mang nghĩa tiêu cực (khuất phục, đầu hàng bất đắc dĩ trước thế lực xấu/áp lực); còn「服从」trung tính, chỉ việc tuân theo kỷ luật, mệnh lệnh, sự sắp xếp của tổ chức. (2) Về ngữ pháp,「服从」mang trực tiếp tân ngữ「上级的命令」, trong khi「屈服」không mang tân ngữ trực tiếp.",
     "template": "{A}在军队中，{B}士兵都必须{C}{D}。",
     "segments": [
       "人们常说，",
@@ -9722,8 +9830,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "(A)人们常说，在军队中，(B)所有士兵都必须(C)屈服(D)上级的命令。",
     "correctedSentence": "人们常说，在军队中，所有士兵都必须服从上级的命令。",
+    "correctedPinyin": "Rénmen cháng shuō, zài jūnduì zhōng, suǒyǒu shìbīng dōu bìxū fúcóng shàngjí de mìnglìng.",
+    "translationVi": "Người ta thường nói, trong quân đội, mọi binh sĩ đều bắt buộc phải phục tùng mệnh lệnh của cấp trên.",
     "wrongIndex": 2,
+    "wrongPinyin": "qūfú",
     "correction": "服从",
+    "correctionPinyin": "fúcóng",
     "acceptedCorrections": [
       "服从"
     ]
@@ -9735,7 +9847,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 135,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 134–135), 「险峻」chỉ dùng tả địa thế núi cao dốc; tả bệnh tình nguy hiểm đáng sợ phải dùng「险恶」.",
+    "explanation": "Theo 词语辨析 (tr.134–135): Cả hai đều chỉ sự hiểm trở, nguy hiểm, nhưng phạm vi sử dụng khác hẳn:「险峻」chỉ dùng để miêu tả ĐỊA THẾ núi non cao vút và dốc đứng (高山险峻、山势险峻); còn「险恶」dùng cho tình thế, hoàn cảnh, bệnh tật nguy kịch (处境险恶、病情险恶) hoặc lòng dạ xấu xa. Với「病情」(tình trạng bệnh), phải dùng「险恶」.",
     "template": "那位姑娘{A}突发急病，{B}病情{C}，{D}已经不多了。",
     "segments": [
       "昨晚",
@@ -9745,8 +9857,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "那位姑娘(A)昨晚突发急病，(B)现在病情(C)险峻，(D)留给她的时间已经不多了。",
     "correctedSentence": "那位姑娘昨晚突发急病，现在病情险恶，留给她的时间已经不多了。",
+    "correctedPinyin": "Nà wèi gūniang zuówǎn tūfā jíbìng, xiànzài bìngqíng xiǎn'è, liú gěi tā de shíjiān yǐjīng bù duō le.",
+    "translationVi": "Cô gái ấy tối qua đột ngột phát bệnh nặng, hiện giờ bệnh tình đang hết sức nguy kịch, thời gian còn lại cho cô ấy chẳng còn nhiều nữa.",
     "wrongIndex": 2,
+    "wrongPinyin": "xiǎnjùn",
     "correction": "险恶",
+    "correctionPinyin": "xiǎn'è",
     "acceptedCorrections": [
       "险恶"
     ]
@@ -9758,7 +9874,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 135,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 135), 「险恶」có nghĩa gian ác, độc ác (用心险恶), còn「险峻」chỉ dùng cho địa thế núi non.",
+    "explanation": "Theo 词语辨析 (tr.135):「险恶」ngoài nghĩa tình thế nguy hiểm còn có nghĩa \"nham hiểm, độc ác\", kết hợp cố định thành「用心险恶」(dụng tâm/tâm địa thâm độc).「险峻」chỉ dùng tả núi cao dốc chứ không có nghĩa chỉ đạo đức hay tâm địa con người.",
     "template": "那个歹徒{A}抢劫出租车，{B}用心{C}，{D}必须小心。",
     "segments": [
       "企图",
@@ -9768,8 +9884,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "那个歹徒(A)企图抢劫出租车，(B)而且用心(C)极其险峻，(D)大家必须小心。",
     "correctedSentence": "那个歹徒企图抢劫出租车，而且用心极其险恶，大家必须小心。",
+    "correctedPinyin": "Nà ge dǎitú qǐtú qiǎngjié chūzūchē, érqiě yòngxīn jíqí xiǎn'è, dàjiā bìxū xiǎoxīn.",
+    "translationVi": "Tên côn đồ đó mưu toan cướp taxi, hơn nữa tâm địa vô cùng độc ác hiểm nguy, mọi người nhất định phải cẩn thận.",
     "wrongIndex": 2,
+    "wrongPinyin": "jíqí xiǎnjùn",
     "correction": "极其险恶",
+    "correctionPinyin": "jíqí xiǎn'è",
     "acceptedCorrections": [
       "极其险恶",
       "险恶"
@@ -9782,7 +9902,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 135,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 135), từ「奥秘」(bí ẩn) kết hợp với「探索」(nghiên cứu tìm hiểu sâu), không kết hợp với「摸索」.",
+    "explanation": "Theo 词语辨析 (tr.135):「摸索」là dò dẫm từng chút một khi chưa có kinh nghiệm hoặc chưa rõ phương hướng (trong bóng tối hoặc tự mày mò phương pháp học); còn「探索」là tìm tòi, nghiên cứu chuyên sâu những vấn đề khoa học, quy luật hay điều kỳ bí vĩ đại (cụm cố định: 探索奥秘、探索规律). Vì tân ngữ là「自然界的奥秘」nên phải dùng「探索」.",
     "template": "张老师{A}经常启发{B}学生们积极{C}{D}的奥秘。",
     "segments": [
       "在课堂上",
@@ -9792,8 +9912,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "张老师(A)在课堂上经常启发(B)年幼的学生们积极(C)摸索(D)自然界的奥秘。",
     "correctedSentence": "张老师在课堂上经常启发年幼的学生们积极探索自然界的奥秘。",
+    "correctedPinyin": "Zhāng lǎoshī zài kètáng shàng jīngcháng qǐfā niányòu de xuéshengmen jījí tànsuǒ zìránjiè de àomì.",
+    "translationVi": "Cô giáo Trương trên lớp thường xuyên khơi gợi cho các học sinh nhỏ tuổi tích cực khám phá những điều bí ẩn của thế giới tự nhiên.",
     "wrongIndex": 2,
+    "wrongPinyin": "mōsuǒ",
     "correction": "探索",
+    "correctionPinyin": "tànsuǒ",
     "acceptedCorrections": [
       "探索"
     ]
@@ -9805,7 +9929,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 136,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 136), 「历程」chỉ quá trình dài, trang trọng của con người/tổ chức; quy trình sản xuất đồ vật phải dùng「过程」.",
+    "explanation": "Theo 词语辨析 (tr.136):「历程」chỉ chặng đường lịch sử dài, gian khổ hoặc mang tính trang trọng của con người, dân tộc hay tổ chức (như 革命历程、成长历程); còn「过程」chỉ tiến trình diễn biến của bất kỳ sự vật/sự việc thông thường nào, bao gồm quy trình sản xuất công nghiệp (制作过程). Do đó phải sửa「历程」thành「过程」.",
     "template": "在这家工厂里，{A}我们认真{B}参观并了解了巧克力的{C}{D}。",
     "segments": [
       "今天上午",
@@ -9815,8 +9939,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "在这家工厂里，(A)今天上午我们认真(B)跟随导游参观并了解了巧克力的(C)生产制作(D)历程。",
     "correctedSentence": "在这家工厂里，今天上午我们认真跟随导游参观并了解了巧克力的生产制作过程。",
+    "correctedPinyin": "Zài zhè jiā gōngchǎng lǐ, jīntiān shàngwǔ wǒmen rènzhēn gēnsuí dǎoyóu cānguān bìng liǎojiě le qiǎokèlì de shēngchǎn zhìzuò guòchéng.",
+    "translationVi": "Tại nhà máy này, sáng nay chúng tôi đã chăm chú đi theo hướng dẫn viên tham quan và tìm hiểu quy trình sản xuất chế biến sô-cô-la.",
     "wrongIndex": 3,
+    "wrongPinyin": "lìchéng",
     "correction": "过程",
+    "correctionPinyin": "guòchéng",
     "acceptedCorrections": [
       "过程"
     ]
@@ -9828,7 +9956,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 136,
     "needs_review": false,
-    "explanation": "Theo mục 词语辨析 (tr. 136), 「历程」thường dùng cho việc đã qua, đã hoàn thành; còn với「今后」(tương lai) phải dùng「过程」.",
+    "explanation": "Theo 词语辨析 (tr.136): Về phương diện thời gian,「历程」gắn với việc ĐÃ TRẢI QUA trong quá khứ (回顾历程、走过的历程), hầu như không dùng cho tương lai; trong khi「过程」dùng được cho cả quá khứ, hiện tại lẫn tương lai. Câu có cụm thời gian tương lai「在今后的……中」và phó từ「将」nên phải dùng「过程」.",
     "template": "在今后的{A}求学{B}中，{C}将更加勤奋、{D}。",
     "segments": [
       "漫长",
@@ -9838,8 +9966,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "在今后的(A)漫长求学(B)历程中，(C)我将更加勤奋、(D)更加谦虚。",
     "correctedSentence": "在今后的漫长求学过程中，我将更加勤奋、更加谦虚。",
+    "correctedPinyin": "Zài jīnhòu de màncháng qiúxué guòchéng zhōng, wǒ jiāng gèngjiā qínfèn, gèngjiā qiānxū.",
+    "translationVi": "Trong quá trình học tập lâu dài sau này, tôi sẽ càng chăm chỉ hơn, càng khiêm tốn hơn.",
     "wrongIndex": 1,
+    "wrongPinyin": "lìchéng",
     "correction": "过程",
+    "correctionPinyin": "guòchéng",
     "acceptedCorrections": [
       "过程"
     ]
@@ -9851,7 +9983,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 137,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 (tr. 137), 「非凡」là từ mang nghĩa tích cực (褒义词), không thể dùng để bổ nghĩa cho danh từ tiêu cực như「损失」.",
+    "explanation": "Theo 语言点 (tr.137):「非凡」nghĩa là \"phi thường, siêu phàm, vượt hẳn mức bình thường\", luôn mang sắc thái KHEN NGỢI tích cực (褒义词), thường đi với thành tích, khí chất, trí tuệ (như 非凡的成就、能力非凡). Không thể dùng「非凡」để bổ nghĩa cho danh từ tiêu cực như「损失」(tổn thất), mà phải dùng từ trung tính chỉ quy mô lớn như「巨大」.",
     "template": "{A}的疏忽{B}给公司造成了{C}的损失，{D}都很着急。",
     "segments": [
       "他",
@@ -9861,8 +9993,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "(A)他的疏忽(B)直接给公司造成了(C)非凡的损失，(D)大家都很着急。",
     "correctedSentence": "他的疏忽直接给公司造成了巨大的损失，大家都很着急。",
+    "correctedPinyin": "Tā de shūhu zhíjiē gěi gōngsī zàochéng le jùdà de sǔnshī, dàjiā dōu hěn zháojí.",
+    "translationVi": "Sự sơ suất của anh ta đã trực tiếp gây ra tổn thất to lớn cho công ty, ai nấy đều rất lo lắng.",
     "wrongIndex": 2,
+    "wrongPinyin": "fēifán",
     "correction": "巨大",
+    "correctionPinyin": "jùdà",
     "acceptedCorrections": [
       "巨大",
       "严重",
@@ -9876,7 +10012,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 137,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 (tr. 137), mẫu「tính từ + 无比」thường dùng tính từ song âm tiết (như 险峻无比、高大无比), không nói「高无比」.",
+    "explanation": "Theo 语言点 (tr.137): Kết cấu「Adj + 无比」(vô cùng, không gì sánh bằng, như 险峻无比、高大无比、激动无比) đòi hỏi tính từ đứng trước thường phải là TÍNH TỪ SONG ÂM TIẾT, không ghép tính từ đơn âm tiết như「高」trực tiếp vào trước「无比」. Kết hợp với vế「又陡又险」, sửa thành「险峻无比」(hoặc「高大无比」) mới đúng ngữ pháp.",
     "template": "这座高山{A}，{B}简直{C}，{D}难以攀登。",
     "segments": [
       "又陡又险",
@@ -9886,8 +10022,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "这座高山(A)又陡又险，(B)看上去简直(C)高无比，(D)一般人难以攀登。",
     "correctedSentence": "这座高山又陡又险，看上去简直险峻无比，一般人难以攀登。",
+    "correctedPinyin": "Zhè zuò gāoshān yòu dǒu yòu xiǎn, kàn shàngqù jiǎnzhí xiǎnjùn wúbǐ, yībān rén nányǐ pāndēng.",
+    "translationVi": "Ngọn núi cao này vừa dốc vừa hiểm, trông quả thực hiểm trở vô cùng, người bình thường khó lòng leo lên được.",
     "wrongIndex": 2,
+    "wrongPinyin": "gāo wúbǐ",
     "correction": "险峻无比",
+    "correctionPinyin": "xiǎnjùn wúbǐ",
     "acceptedCorrections": [
       "险峻无比",
       "高大无比",
@@ -9902,7 +10042,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 136,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 (tr. 136), cấu trúc cố định là「比起……（来）」, không dùng「去」ở cuối vế so sánh.",
+    "explanation": "Theo 语言点 (tr.136): Cấu trúc cố định đưa ra đối tượng so sánh là「比起……（来）」(hoặc 比起……来说), tương đương「跟……相比」. Trợ từ「来」ở cuối có thể lược bỏ nhưng tuyệt đối KHÔNG bao giờ đổi thành「去」. Do đó phải sửa「学生去」thành「学生来」.",
     "template": "比起{A}一般的{B}，{C}他还不能算是{D}。",
     "segments": [
       "班上",
@@ -9912,8 +10052,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "比起(A)班上一般的(B)学生去，(C)老实说他还不能算是(D)很勤奋的。",
     "correctedSentence": "比起班上一般的学生来，老实说他还不能算是很勤奋的。",
+    "correctedPinyin": "Bǐqǐ bān shàng yībān de xuésheng lái, lǎoshi shuō tā hái bù néng suàn shì hěn qínfèn de.",
+    "translationVi": "So với những học sinh bình thường trong lớp, nói thật cậu ấy vẫn chưa thể coi là người rất chăm chỉ đâu.",
     "wrongIndex": 1,
+    "wrongPinyin": "xuésheng qù",
     "correction": "学生来",
+    "correctionPinyin": "xuésheng lái",
     "acceptedCorrections": [
       "学生来",
       "学生"
@@ -9926,7 +10070,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 138,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 (tr. 138), lượng từ「枚」dùng cho vật nhỏ (đồng xu, tem, huy chương...) hoặc vũ khí như tên lửa/đạn, không dùng cho sách/từ điển (phải dùng「本」).",
+    "explanation": "Theo 语言点 (tr.138): Lượng từ「枚」dùng cho những vật nhỏ gọn có hình dáng tròn dẹt hoặc thuôn dài (như đồng xu 一枚硬币, tem 一枚邮票, huy chương, tên lửa 一枚导弹, quả nhỏ 一枚仙果). Đối với sách vở, từ điển đóng quyển như「词典」, phải dùng lượng từ「本」(一本厚厚的词典).",
     "template": "他从书包里{A}拿出{B}{C}厚厚的词典，{D}查起了生词。",
     "segments": [
       "慢慢地",
@@ -9936,8 +10080,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他从书包里(A)慢慢地拿出(B)了(C)一枚厚厚的词典，(D)认真地查起了生词。",
     "correctedSentence": "他从书包里慢慢地拿出了一本厚厚的词典，认真地查起了生词。",
+    "correctedPinyin": "Tā cóng shūbāo lǐ mànmàn de náchū le yī běn hòuhòu de cídiǎn, rènzhēn de chá qǐ le shēngcí.",
+    "translationVi": "Cậu ấy chậm rãi lấy ra từ trong cặp sách một cuốn từ điển dày cộp, rồi chăm chú tra từ mới.",
     "wrongIndex": 2,
+    "wrongPinyin": "yī méi",
     "correction": "一本",
+    "correctionPinyin": "yī běn",
     "acceptedCorrections": [
       "一本"
     ]
@@ -9949,7 +10097,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 137,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 (tr. 137), mẫu câu biểu thị hai động tác luân phiên lặp lại là「V1了V2，V2了V1」(擦了写，写了擦), cần có trợ từ「了」sau động từ thứ nhất của vế sau.",
+    "explanation": "Theo 语言点 (tr.137): Mẫu câu biểu thị hai động tác trái chiều hoặc đối ứng lặp đi lặp lại luân phiên là「V1了V2，V2了V1」(chỉ dùng cho động từ ĐƠN ÂM TIẾT, VD: 看了走，走了看；擦了写，写了擦). Vế thứ hai bắt buộc phải đối xứng dùng trợ từ「了」ở giữa hai động từ chứ không chèn「又」.",
     "template": "他为了写好{A}这句话，{B}擦了写，{C}，{D}足足写了十分钟。",
     "segments": [
       "开头",
@@ -9959,8 +10107,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他为了写好(A)开头这句话，(B)反复地擦了写，(C)写又擦，(D)竟然足足写了十分钟。",
     "correctedSentence": "他为了写好开头这句话，反复地擦了写，写了擦，竟然足足写了十分钟。",
+    "correctedPinyin": "Tā wèile xiěhǎo kāitóu zhè jù huà, fǎnfù de cā le xiě, xiě le cā, jìngrán zúzú xiě le shí fēnzhōng.",
+    "translationVi": "Để viết cho hay câu mở đầu này, anh ấy cứ xóa đi viết lại, viết rồi lại xóa hết lần này đến lần khác, thế mà mất trọn mười phút đồng hồ.",
     "wrongIndex": 2,
+    "wrongPinyin": "xiě yòu cā",
     "correction": "写了擦",
+    "correctionPinyin": "xiě le cā",
     "acceptedCorrections": [
       "写了擦",
       "写了又擦"
@@ -10960,7 +11112,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 154,
     "needs_review": false,
-    "explanation": "Theo mục 答疑解惑 (tr.154),「信赖」「信任」thường không dùng cho bản thân (自己), chỉ có「相信」mới dùng được cho cả người khác lẫn bản thân (相信自己).",
+    "explanation": "Theo 答疑解惑 (tr.154): Phân biệt bộ ba「相信、信任、信赖」: Về đối tượng tân ngữ, cả「信任」(tin tưởng giao phó) và「信赖」(tin cậy dựa vào) chỉ hướng tới người khác hoặc tổ chức bên ngoài, KHÔNG dùng với đại từ phản thân「自己」(bản thân). Duy nhất「相信」(tin chắc) dùng được cho chính mình trong cụm cố định「相信自己」.",
     "template": "我{A}明天{B}一定能{C}终点，因为我{D}自己。",
     "segments": [
       "觉得",
@@ -10970,8 +11122,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "我(A)觉得明天(B)比赛一定能(C)跑到终点，因为我(D)信任自己。",
     "correctedSentence": "我觉得明天比赛一定能跑到终点，因为我相信自己。",
+    "correctedPinyin": "Wǒ juéde míngtiān bǐsài yīdìng néng pǎodào zhōngdiǎn, yīnwèi wǒ xiāngxìn zìjǐ.",
+    "translationVi": "Tôi cảm thấy cuộc thi ngày mai nhất định có thể chạy tới đích, bởi vì tôi tin vào chính mình.",
     "wrongIndex": 3,
+    "wrongPinyin": "xìnrèn",
     "correction": "相信",
+    "correctionPinyin": "xiāngxìn",
     "acceptedCorrections": [
       "相信"
     ]
@@ -10983,7 +11139,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 154,
     "needs_review": false,
-    "explanation": "Theo mục 答疑解惑 (tr.154),「信赖」「信任」chỉ mang tân ngữ danh từ, còn「相信」mới mang được tân ngữ phi danh từ/mệnh đề như「他一定能够克服眼前的困难」.",
+    "explanation": "Theo 答疑解惑 (tr.154): Về đặc điểm cú pháp,「信任」và「信赖」chỉ mang được tân ngữ là DANH TỪ hoặc cụm danh từ (như 信任朋友、信赖医生), KHÔNG thể trực tiếp mang một mệnh đề vị ngữ làm tân ngữ. Chỉ có「相信」mới nhận được cả một phân câu/mệnh đề như「他一定能够克服眼前的困难」làm tân ngữ.",
     "template": "我们都{A}他{B}能够{C}眼前的{D}。",
     "segments": [
       "信任",
@@ -10993,8 +11149,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "我们都(A)信任他(B)一定能够(C)克服眼前的(D)困难。",
     "correctedSentence": "我们都相信他一定能够克服眼前的困难。",
+    "correctedPinyin": "Wǒmen dōu xiāngxìn tā yīdìng nénggòu kèfú yǎnqián de kùnnan.",
+    "translationVi": "Chúng tôi đều tin rằng anh ấy nhất định có thể vượt qua khó khăn trước mắt.",
     "wrongIndex": 0,
+    "wrongPinyin": "xìnrèn",
     "correction": "相信",
+    "correctionPinyin": "xiāngxìn",
     "acceptedCorrections": [
       "相信"
     ]
@@ -11006,7 +11166,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 154,
     "needs_review": false,
-    "explanation": "Theo mục 答疑解惑 (tr.154),「信赖」「相信」dùng được cho sự vật (như 试验数字), còn「信任」chỉ dùng cho người hoặc tổ chức, không dùng cho sự vật.",
+    "explanation": "Theo 答疑解惑 (tr.154): Về phạm trù ngữ nghĩa của tân ngữ,「信任」CHỈ dùng cho con người hoặc tổ chức (vì gắn với sự tín nhiệm phẩm chất), tuyệt đối không dùng cho đồ vật, dữ liệu hay sự việc; trong khi「相信」(và「信赖」ở mức độ tin cậy công cụ/sản phẩm) dùng được cho sự vật. Với「试验数字」(số liệu thí nghiệm) mang nghĩa tin hay không tin là thật, phải dùng「相信」.",
     "template": "他{A}不{B}这些{C}的试验{D}。",
     "segments": [
       "居然",
@@ -11016,8 +11176,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他(A)居然不(B)信任这些(C)最新的试验(D)数字。",
     "correctedSentence": "他居然不相信这些最新的试验数字。",
+    "correctedPinyin": "Tā jūrán bù xiāngxìn zhèxiē zuìxīn de shìyàn shùzì.",
+    "translationVi": "Thế mà anh ta lại không tin những số liệu thí nghiệm mới nhất này.",
     "wrongIndex": 1,
+    "wrongPinyin": "xìnrèn",
     "correction": "相信",
+    "correctionPinyin": "xiāngxìn",
     "acceptedCorrections": [
       "相信",
       "信赖"
@@ -11030,7 +11194,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 155,
     "needs_review": false,
-    "explanation": "Theo mục 答疑解惑 (tr.155),「回想」chỉ là động từ, còn「回忆」có thể làm danh từ, chịu sự bổ nghĩa của「痛苦」và làm tân ngữ cho「留下」.",
+    "explanation": "Theo 答疑解惑 (tr.155): Phân biệt「回想」và「回忆」: Cả hai đều là động từ chỉ việc nhớ lại chuyện quá khứ. Tuy nhiên về từ loại,「回想」CHỈ LÀ ĐỘNG TỪ (không làm danh từ); còn「回忆」vừa là động từ vừa là DANH TỪ (chỉ ký ức, kỷ niệm). Ở đây nó nhận định ngữ「痛苦的」và làm tân ngữ cho「留下」, nên bắt buộc phải dùng danh từ「回忆」.",
     "template": "那次{A}的经历给姐姐{B}了{C}的{D}。",
     "segments": [
       "不幸",
@@ -11040,8 +11204,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "那次(A)不幸的经历给姐姐(B)留下了(C)痛苦的(D)回想。",
     "correctedSentence": "那次不幸的经历给姐姐留下了痛苦的回忆。",
+    "correctedPinyin": "Nà cì bùxìng de jīnglì gěi jiějie liúxià le tòngkǔ de huíyì.",
+    "translationVi": "Trải nghiệm bất hạnh lần ấy đã để lại cho chị gái những ký ức đau buồn.",
     "wrongIndex": 3,
+    "wrongPinyin": "huíxiǎng",
     "correction": "回忆",
+    "correctionPinyin": "huíyì",
     "acceptedCorrections": [
       "回忆"
     ]
@@ -11053,7 +11221,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 155,
     "needs_review": false,
-    "explanation": "Theo mục 答疑解惑 (tr.155), chỉ「回忆」làm danh từ làm tân ngữ cho động từ「陷入」(陷入回忆), không dùng「回想」.",
+    "explanation": "Theo 答疑解惑 (tr.155): Động từ「陷入」(rơi vào, chìm vào) đòi hỏi phía sau phải là một DANH TỪ trừu tượng (như 陷入沉思、陷入困境、陷入回忆). Vì「回想」không có chức năng danh từ, chỉ có「回忆」mới kết hợp được thành cụm「陷入回忆」.",
     "template": "老人{A}在松树下，{B}上了眼睛，{C}了{D}。",
     "segments": [
       "坐",
@@ -11063,8 +11231,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "老人(A)坐在松树下，(B)闭上了眼睛，(C)陷入了(D)回想。",
     "correctedSentence": "老人坐在松树下，闭上了眼睛，陷入了回忆。",
+    "correctedPinyin": "Lǎorén zuò zài sōngshù xià, bìshàng le yǎnjing, xiànrù le huíyì.",
+    "translationVi": "Cụ già ngồi dưới gốc cây thông, nhắm mắt lại, chìm vào dòng hồi ức.",
     "wrongIndex": 3,
+    "wrongPinyin": "huíxiǎng",
     "correction": "回忆",
+    "correctionPinyin": "huíyì",
     "acceptedCorrections": [
       "回忆"
     ]
@@ -11076,7 +11248,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 153,
     "needs_review": false,
-    "explanation": "Theo mục 答疑解惑 (tr.153), miêu tả sự đầy đủ của thủ tục, điều kiện, pháp luật dùng「完备」(手续完备), không dùng「完美」.",
+    "explanation": "Theo 答疑解惑 (tr.153): Phân biệt「完备、完美、完满」:「完美」nghĩa là đẹp đẽ không tì vết (thường khen hình tượng, nghệ thuật, động tác);「完满」là viên mãn (kết quả công việc/hội nghị); còn「完备」mang nghĩa ĐẦY ĐỦ, hoàn chỉnh các bộ phận cần thiết, chuyên dùng cho trang thiết bị, thủ tục, điều kiện, luật pháp (手续完备、设备完备). Với「手续」(thủ tục), phải dùng「完备」.",
     "template": "由于{A}不够{B}，海关工作人员{C}他{D}。",
     "segments": [
       "手续",
@@ -11086,8 +11258,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "由于(A)手续不够(B)完美，海关工作人员(C)不同意他(D)入境。",
     "correctedSentence": "由于手续不够完备，海关工作人员不同意他入境。",
+    "correctedPinyin": "Yóuyú shǒuxù bùgòu wánbèi, hǎiguān gōngzuò rényuán bù tóngyì tā rùjìng.",
+    "translationVi": "Do thủ tục chưa đủ đầy đủ hoàn chỉnh, nhân viên hải quan không đồng ý cho anh ấy nhập cảnh.",
     "wrongIndex": 1,
+    "wrongPinyin": "wánměi",
     "correction": "完备",
+    "correctionPinyin": "wánbèi",
     "acceptedCorrections": [
       "完备"
     ]
@@ -11099,7 +11275,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 153,
     "needs_review": false,
-    "explanation": "Theo bài tập và mục 答疑解惑 (tr.153), cách nói cố định chỉ người cầu toàn là「完美主义者」, không dùng「完备」.",
+    "explanation": "Theo 答疑解惑 (tr.153):「完备」chỉ sự đầy đủ về mặt trang bị hay thủ tục (sắc thái trung tính), không ghép với khái niệm lý tưởng thẩm mỹ hay tính cách cầu toàn. Danh từ cố định chỉ người cầu toàn luôn đòi hỏi mọi thứ không tì vết là「完美主义者」(người theo chủ nghĩa hoàn hảo).",
     "template": "小娜的妈妈是{A}个{B}主义者，小娜已经{C}被挑剔来挑剔去{D}。",
     "segments": [
       "一",
@@ -11109,8 +11285,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "小娜的妈妈是(A)一个(B)完备主义者，小娜已经(C)习惯被挑剔来挑剔去(D)了。",
     "correctedSentence": "小娜的妈妈是一个完美主义者，小娜已经习惯被挑剔来挑剔去了。",
+    "correctedPinyin": "Xiǎo Nà de māma shì yī gè wánměi zhǔyìzhě, Xiǎo Nà yǐjīng xíguàn bèi tiāotì lái tiāotì qù le.",
+    "translationVi": "Mẹ của Tiểu Na là một người theo chủ nghĩa hoàn hảo, Tiểu Na đã quen với việc bị soi mói hết chỗ này đến chỗ khác rồi.",
     "wrongIndex": 1,
+    "wrongPinyin": "wánbèi",
     "correction": "完美",
+    "correctionPinyin": "wánměi",
     "acceptedCorrections": [
       "完美"
     ]
@@ -11122,7 +11302,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 155,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 1【链接】(tr.155), trong「只要X，不愁Y」, Y phải là việc đáng lo ngại và sau「不愁」thường có từ phủ định; câu này cần dùng「只要……，就……」.",
+    "explanation": "Theo 语言点 1【链接】(tr.155): Phân biệt「只要X，（就）不愁Y」với「只要X，就Y」: Trong mẫu「只要X，不愁Y」, vế Y phải là việc đáng lo ngại hoặc vế phủ định biểu thị \"không sợ không đạt được\" (như 只要努力，不愁考不上大学); còn ở câu này vế sau chỉ hành động bình thường「跟他一起去参加会议」, nên phải dùng câu điều kiện chuẩn「只要……，就……」.",
     "template": "只要{A}同意，我{B}跟他一起{C}参加{D}。",
     "segments": [
       "他",
@@ -11132,8 +11312,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "只要(A)他同意，我(B)不愁跟他一起(C)去参加(D)会议。",
     "correctedSentence": "只要他同意，我就跟他一起去参加会议。",
+    "correctedPinyin": "Zhǐyào tā tóngyì, wǒ jiù gēn tā yīqǐ qù cānjiā huìyì.",
+    "translationVi": "Chỉ cần anh ấy đồng ý, tôi sẽ cùng anh ấy đi tham dự cuộc họp.",
     "wrongIndex": 1,
+    "wrongPinyin": "bù chóu",
     "correction": "就",
+    "correctionPinyin": "jiù",
     "acceptedCorrections": [
       "就",
       "就会"
@@ -11146,7 +11330,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 155,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 2 (tr.155),「一味」mang nghĩa cố chấp không thay đổi và thường dùng với sắc thái tiêu cực (biếm nghĩa), không hợp để khen hành động tốt.",
+    "explanation": "Theo 语言点 2 (tr.155): Phó từ「一味」nghĩa là \"cứ một mực, khư khư\" (bất chấp hoàn cảnh đúng sai), thường mang sắc thái TIÊU CỰC / phê phán (贬义), VD: 一味批评、一味羡慕. Không dùng「一味」cho việc làm tốt được khen ngợi như「热情帮助同学」mà phải dùng phó từ trung tính/tích cực như「一直」(luôn luôn).",
     "template": "她{A}地{B}帮助同学，{C}受到了老师的{D}。",
     "segments": [
       "一味",
@@ -11156,8 +11340,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "她(A)一味地(B)热情帮助同学，(C)因此受到了老师的(D)表扬。",
     "correctedSentence": "她一直地热情帮助同学，因此受到了老师的表扬。",
+    "correctedPinyin": "Tā yīzhí de rèqíng bāngzhù tóngxué, yīncǐ shòudào le lǎoshī de biǎoyáng.",
+    "translationVi": "Cô ấy luôn luôn nhiệt tình giúp đỡ bạn học, vì vậy đã được thầy cô biểu dương.",
     "wrongIndex": 0,
+    "wrongPinyin": "yīwèi",
     "correction": "一直",
+    "correctionPinyin": "yīzhí",
     "acceptedCorrections": [
       "一直",
       "总是",
@@ -11171,7 +11359,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 157,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 5 (tr.157),「不予」là dạng phủ định (không cho/không chấp nhận); khen ngợi đánh giá cao phải dùng động từ khẳng định「给予」.",
+    "explanation": "Theo 语言点 5 (tr.157): Cả「给予」và「不予」đều là động từ văn viết đi với danh từ/động từ song âm tiết. Tuy nhiên「不予」là hình thức PHỦ ĐỊNH (tức 不给予 = không cấp, không chấp nhận, không giải quyết, VD: 不予批准、不予理睬). Vì vế sau khen ngợi「高度的评价」(đánh giá cao), câu mang nghĩa khẳng định nên bắt buộc dùng「给予」(hoặc「予以」).",
     "template": "专家们对{A}专著{B}了{C}的{D}。",
     "segments": [
       "这部",
@@ -11181,8 +11369,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "专家们对(A)这部专著(B)不予了(C)高度的(D)评价。",
     "correctedSentence": "专家们对这部专著给予了高度的评价。",
+    "correctedPinyin": "Zhuānjiāmen duì zhè bù zhuānzhù jǐyǔ le gāodù de píngjià.",
+    "translationVi": "Các chuyên gia đã dành sự đánh giá rất cao cho cuốn sách chuyên khảo này.",
     "wrongIndex": 1,
+    "wrongPinyin": "bùyǔ",
     "correction": "给予",
+    "correctionPinyin": "jǐyǔ",
     "acceptedCorrections": [
       "给予"
     ]
@@ -11194,7 +11386,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 157,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 6 (tr.157),「不得」phải đặt sau động từ/tính từ (như「哭笑不得」), không đặt phía trước.",
+    "explanation": "Theo 语言点 6 (tr.157): Hình vị「不得」khi biểu thị \"không thể, không được phép\" (cực kỳ bất lực hoặc cấm kỵ) luôn đứng SAU động từ hoặc tính từ làm bổ ngữ (cấu trúc V/Adj + 不得, VD: 哭笑不得、吃不得、马虎不得). Tuyệt đối không đặt「不得」ra trước cụm động từ thành「不得哭笑」.",
     "template": "这么小的孩子{A}会唱这么多爱情歌曲，我们都{B}，真是{C}让人{D}。",
     "segments": [
       "居然",
@@ -11204,8 +11396,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "这么小的孩子(A)居然会唱这么多爱情歌曲，我们都(B)不得哭笑，真是(C)太让人(D)惊讶了。",
     "correctedSentence": "这么小的孩子居然会唱这么多爱情歌曲，我们都哭笑不得，真是太让人惊讶了。",
+    "correctedPinyin": "Zhème xiǎo de háizi jūrán huì chàng zhème duō àiqíng gēqǔ, wǒmen dōu kūxiào bùdé, zhēn shì tài ràng rén jīngyà le.",
+    "translationVi": "Đứa trẻ nhỏ xíu thế này mà lại biết hát nhiều bài hát tình yêu đến vậy, chúng tôi ai nấy đều dở khóc dở cười, thật khiến người ta quá đỗi ngạc nhiên.",
     "wrongIndex": 1,
+    "wrongPinyin": "bùdé kūxiào",
     "correction": "哭笑不得",
+    "correctionPinyin": "kūxiào bùdé",
     "acceptedCorrections": [
       "哭笑不得"
     ]
@@ -11217,7 +11413,7 @@ window.QUESTIONS = [
     "source": "generated",
     "page": 156,
     "needs_review": false,
-    "explanation": "Theo mục 语言点 4 (tr.156),「照例」chỉ việc làm theo thông lệ/thói quen thường ngày, mâu thuẫn với sự việc lần đầu tiên trong đời (生平第一次).",
+    "explanation": "Theo 语言点 4 (tr.156): Phó từ「照例」nghĩa là \"theo thông lệ, như thường lệ, giống mọi lần trước\", đòi hỏi hành động phải mang tính lặp đi lặp lại thành lệ. Điều này mâu thuẫn hoàn toàn về logic với trạng ngữ「生平第一次出国」(lần đầu tiên trong đời ra nước ngoài). Vì câu diễn đạt quan hệ nhân quả (lần đầu đi nên căng thẳng), phải sửa「照例」thành liên từ「因为」.",
     "template": "他{A}生平第一次出国，{B}显得{C}十分{D}。",
     "segments": [
       "照例",
@@ -11227,8 +11423,12 @@ window.QUESTIONS = [
     ],
     "sentenceWithMarks": "他(A)照例生平第一次出国，(B)心里显得(C)觉得十分(D)紧张。",
     "correctedSentence": "他因为生平第一次出国，心里显得觉得十分紧张。",
+    "correctedPinyin": "Tā yīnwèi shēngpíng dì yī cì chūguó, xīnlǐ xiǎnde juéde shífēn jǐnzhāng.",
+    "translationVi": "Vì đây là lần đầu tiên trong đời đi nước ngoài nên trong lòng anh ấy tỏ ra cảm thấy vô cùng hồi hộp.",
     "wrongIndex": 0,
+    "wrongPinyin": "zhàolì",
     "correction": "因为",
+    "correctionPinyin": "yīnwèi",
     "acceptedCorrections": [
       "因为",
       "是"
@@ -11944,7 +12144,25 @@ window.QUESTIONS = [
       "不管怎么样",
       "非常努力地想办法"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "形容眼泪一滴一滴落下来": {
+        "pinyin": "xíngróng yǎnlèi yī dī yī dī luò xiàlái",
+        "meaningVi": "Tí tách, lã chã (tiếng nước mắt rơi)"
+      },
+      "经历了很多苦难和忧愁": {
+        "pinyin": "jīnglì le hěn duō kǔnàn hé yōuchóu",
+        "meaningVi": "Trải qua nhiều gian khổ, ưu phiền"
+      },
+      "不管怎么样": {
+        "pinyin": "bùguǎn zěnmeyàng",
+        "meaningVi": "Dù thế nào đi nữa, bất kể ra sao"
+      },
+      "非常努力地想办法": {
+        "pinyin": "fēicháng nǔlì de xiǎng bànfǎ",
+        "meaningVi": "Vắt óc suy nghĩ, suy nghĩ sâu xa"
+      }
+    }
   },
   {
     "id": "L1-exp-002",
@@ -11967,7 +12185,25 @@ window.QUESTIONS = [
       "形容眼泪一滴一滴落下来",
       "非常努力地想办法"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "一会儿睁开，一会儿闭上": {
+        "pinyin": "yīhuìr zhēngkāi, yīhuìr bìshàng",
+        "meaningVi": "Lúc mở lúc khép, chớp mở liên tục"
+      },
+      "经历了很多苦难和忧愁": {
+        "pinyin": "jīnglì le hěn duō kǔnàn hé yōuchóu",
+        "meaningVi": "Trải qua nhiều gian khổ, ưu phiền"
+      },
+      "形容眼泪一滴一滴落下来": {
+        "pinyin": "xíngróng yǎnlèi yī dī yī dī luò xiàlái",
+        "meaningVi": "Tí tách, lã chã (tiếng nước mắt rơi)"
+      },
+      "非常努力地想办法": {
+        "pinyin": "fēicháng nǔlì de xiǎng bànfǎ",
+        "meaningVi": "Vắt óc suy nghĩ, suy nghĩ sâu xa"
+      }
+    }
   },
   {
     "id": "L1-exp-003",
@@ -11990,7 +12226,25 @@ window.QUESTIONS = [
       "一会儿睁开，一会儿闭上",
       "形容眼泪一滴一滴落下来"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "不管怎么样": {
+        "pinyin": "bùguǎn zěnmeyàng",
+        "meaningVi": "Dù thế nào đi nữa, bất kể ra sao"
+      },
+      "经历了很多苦难和忧愁": {
+        "pinyin": "jīnglì le hěn duō kǔnàn hé yōuchóu",
+        "meaningVi": "Trải qua nhiều gian khổ, ưu phiền"
+      },
+      "一会儿睁开，一会儿闭上": {
+        "pinyin": "yīhuìr zhēngkāi, yīhuìr bìshàng",
+        "meaningVi": "Lúc mở lúc khép, chớp mở liên tục"
+      },
+      "形容眼泪一滴一滴落下来": {
+        "pinyin": "xíngróng yǎnlèi yī dī yī dī luò xiàlái",
+        "meaningVi": "Tí tách, lã chã (tiếng nước mắt rơi)"
+      }
+    }
   },
   {
     "id": "L1-exp-004",
@@ -12013,7 +12267,25 @@ window.QUESTIONS = [
       "用尽一切办法",
       "非常着急、匆匆忙忙"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "一点儿也不知道": {
+        "pinyin": "yīdiǎnr yě bù zhīdào",
+        "meaningVi": "Hoàn toàn không hay biết gì"
+      },
+      "显得很神秘的样子": {
+        "pinyin": "xiǎnde hěn shénmì de yàngzi",
+        "meaningVi": "Thần bí, ra vẻ bí mật"
+      },
+      "用尽一切办法": {
+        "pinyin": "yòng jìn yīqiè bànfǎ",
+        "meaningVi": "Nghĩ hết mọi cách"
+      },
+      "非常着急、匆匆忙忙": {
+        "pinyin": "fēicháng zháojí, cōngcōng mángmáng",
+        "meaningVi": "Vội vội vàng vàng, hấp tấp"
+      }
+    }
   },
   {
     "id": "L1-exp-005",
@@ -12036,7 +12308,25 @@ window.QUESTIONS = [
       "非常多，数不清",
       "一点儿也不知道"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "用尽一切办法": {
+        "pinyin": "yòng jìn yīqiè bànfǎ",
+        "meaningVi": "Nghĩ hết mọi cách"
+      },
+      "非常着急、匆匆忙忙": {
+        "pinyin": "fēicháng zháojí, cōngcōng mángmáng",
+        "meaningVi": "Vội vội vàng vàng, hấp tấp"
+      },
+      "非常多，数不清": {
+        "pinyin": "fēicháng duō, shǔ bù qīng",
+        "meaningVi": "Rất nhiều, vô số"
+      },
+      "一点儿也不知道": {
+        "pinyin": "yīdiǎnr yě bù zhīdào",
+        "meaningVi": "Hoàn toàn không hay biết gì"
+      }
+    }
   },
   {
     "id": "L1-exp-006",
@@ -12059,7 +12349,25 @@ window.QUESTIONS = [
       "非常着急、匆匆忙忙",
       "一点儿也不知道"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "非常努力地想办法": {
+        "pinyin": "fēicháng nǔlì de xiǎng bànfǎ",
+        "meaningVi": "Vắt óc suy nghĩ, suy nghĩ sâu xa"
+      },
+      "显得很神秘的样子": {
+        "pinyin": "xiǎnde hěn shénmì de yàngzi",
+        "meaningVi": "Thần bí, ra vẻ bí mật"
+      },
+      "非常着急、匆匆忙忙": {
+        "pinyin": "fēicháng zháojí, cōngcōng mángmáng",
+        "meaningVi": "Vội vội vàng vàng, hấp tấp"
+      },
+      "一点儿也不知道": {
+        "pinyin": "yīdiǎnr yě bù zhīdào",
+        "meaningVi": "Hoàn toàn không hay biết gì"
+      }
+    }
   },
   {
     "id": "L1-exp-007",
@@ -12082,7 +12390,25 @@ window.QUESTIONS = [
       "一会儿睁开，一会儿闭上",
       "非常努力地想办法"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "一点儿也不知道": {
+        "pinyin": "yīdiǎnr yě bù zhīdào",
+        "meaningVi": "Hoàn toàn không hay biết gì"
+      },
+      "不管怎么样": {
+        "pinyin": "bùguǎn zěnmeyàng",
+        "meaningVi": "Dù thế nào đi nữa, bất kể ra sao"
+      },
+      "一会儿睁开，一会儿闭上": {
+        "pinyin": "yīhuìr zhēngkāi, yīhuìr bìshàng",
+        "meaningVi": "Lúc mở lúc khép, chớp mở liên tục"
+      },
+      "非常努力地想办法": {
+        "pinyin": "fēicháng nǔlì de xiǎng bànfǎ",
+        "meaningVi": "Vắt óc suy nghĩ, suy nghĩ sâu xa"
+      }
+    }
   },
   {
     "id": "L1-exp-008",
@@ -12105,7 +12431,25 @@ window.QUESTIONS = [
       "显得很神秘的样子",
       "用尽一切办法"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "一点儿也不知道": {
+        "pinyin": "yīdiǎnr yě bù zhīdào",
+        "meaningVi": "Hoàn toàn không hay biết gì"
+      },
+      "非常多，数不清": {
+        "pinyin": "fēicháng duō, shǔ bù qīng",
+        "meaningVi": "Rất nhiều, vô số"
+      },
+      "显得很神秘的样子": {
+        "pinyin": "xiǎnde hěn shénmì de yàngzi",
+        "meaningVi": "Thần bí, ra vẻ bí mật"
+      },
+      "用尽一切办法": {
+        "pinyin": "yòng jìn yīqiè bànfǎ",
+        "meaningVi": "Nghĩ hết mọi cách"
+      }
+    }
   },
   {
     "id": "L1-exp-009",
@@ -12128,7 +12472,25 @@ window.QUESTIONS = [
       "用尽一切办法",
       "非常努力地想办法"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "显得很神秘的样子": {
+        "pinyin": "xiǎnde hěn shénmì de yàngzi",
+        "meaningVi": "Thần bí, ra vẻ bí mật"
+      },
+      "非常着急、匆匆忙忙": {
+        "pinyin": "fēicháng zháojí, cōngcōng mángmáng",
+        "meaningVi": "Vội vội vàng vàng, hấp tấp"
+      },
+      "用尽一切办法": {
+        "pinyin": "yòng jìn yīqiè bànfǎ",
+        "meaningVi": "Nghĩ hết mọi cách"
+      },
+      "非常努力地想办法": {
+        "pinyin": "fēicháng nǔlì de xiǎng bànfǎ",
+        "meaningVi": "Vắt óc suy nghĩ, suy nghĩ sâu xa"
+      }
+    }
   },
   {
     "id": "L1-exp-010",
@@ -12151,7 +12513,25 @@ window.QUESTIONS = [
       "不管怎么样",
       "形容眼泪一滴一滴落下来"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "一会儿睁开，一会儿闭上": {
+        "pinyin": "yīhuìr zhēngkāi, yīhuìr bìshàng",
+        "meaningVi": "Lúc mở lúc khép, chớp mở liên tục"
+      },
+      "经历了很多苦难和忧愁": {
+        "pinyin": "jīnglì le hěn duō kǔnàn hé yōuchóu",
+        "meaningVi": "Trải qua nhiều gian khổ, ưu phiền"
+      },
+      "不管怎么样": {
+        "pinyin": "bùguǎn zěnmeyàng",
+        "meaningVi": "Dù thế nào đi nữa, bất kể ra sao"
+      },
+      "形容眼泪一滴一滴落下来": {
+        "pinyin": "xíngróng yǎnlèi yī dī yī dī luò xiàlái",
+        "meaningVi": "Tí tách, lã chã (tiếng nước mắt rơi)"
+      }
+    }
   },
   {
     "id": "L6-exp-001",
@@ -12174,7 +12554,25 @@ window.QUESTIONS = [
       "非常华丽高大",
       "声音响亮有节奏"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "字数很多的大作品": {
+        "pinyin": "zìshù hěn duō de dà zuòpǐn",
+        "meaningVi": "Tác phẩm lớn, chữ nghĩa đồ sộ"
+      },
+      "什么都没有": {
+        "pinyin": "shénme dōu méiyǒu",
+        "meaningVi": "Không có gì cả, trắng tay"
+      },
+      "非常华丽高大": {
+        "pinyin": "fēicháng huálì gāodà",
+        "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy"
+      },
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      }
+    }
   },
   {
     "id": "L6-exp-002",
@@ -12197,7 +12595,25 @@ window.QUESTIONS = [
       "晃来晃去 / 走得不稳",
       "声音响亮有节奏"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "什么都没有": {
+        "pinyin": "shénme dōu méiyǒu",
+        "meaningVi": "Không có gì cả, trắng tay"
+      },
+      "字数很多的大作品": {
+        "pinyin": "zìshù hěn duō de dà zuòpǐn",
+        "meaningVi": "Tác phẩm lớn, chữ nghĩa đồ sộ"
+      },
+      "晃来晃去 / 走得不稳": {
+        "pinyin": "huàng lái huàng qù / zǒu de bù wěn",
+        "meaningVi": "Lắc lư, đi đứng không vững"
+      },
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      }
+    }
   },
   {
     "id": "L6-exp-003",
@@ -12220,7 +12636,25 @@ window.QUESTIONS = [
       "自己种地、自己织布",
       "声音响亮有节奏"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "非常华丽高大": {
+        "pinyin": "fēicháng huálì gāodà",
+        "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy"
+      },
+      "晃来晃去 / 走得不稳": {
+        "pinyin": "huàng lái huàng qù / zǒu de bù wěn",
+        "meaningVi": "Lắc lư, đi đứng không vững"
+      },
+      "自己种地、自己织布": {
+        "pinyin": "zìjǐ zhòngdì, zìjǐ zhībù",
+        "meaningVi": "Tự cày tự dệt (tự cung tự cấp)"
+      },
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      }
+    }
   },
   {
     "id": "L6-exp-004",
@@ -12243,7 +12677,25 @@ window.QUESTIONS = [
       "字数很多的大作品",
       "什么都没有"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "非常华丽高大": {
+        "pinyin": "fēicháng huálì gāodà",
+        "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy"
+      },
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      },
+      "字数很多的大作品": {
+        "pinyin": "zìshù hěn duō de dà zuòpǐn",
+        "meaningVi": "Tác phẩm lớn, chữ nghĩa đồ sộ"
+      },
+      "什么都没有": {
+        "pinyin": "shénme dōu méiyǒu",
+        "meaningVi": "Không có gì cả, trắng tay"
+      }
+    }
   },
   {
     "id": "L6-exp-005",
@@ -12266,7 +12718,25 @@ window.QUESTIONS = [
       "晃来晃去 / 走得不稳",
       "字数很多的大作品"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      },
+      "非常华丽高大": {
+        "pinyin": "fēicháng huálì gāodà",
+        "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy"
+      },
+      "晃来晃去 / 走得不稳": {
+        "pinyin": "huàng lái huàng qù / zǒu de bù wěn",
+        "meaningVi": "Lắc lư, đi đứng không vững"
+      },
+      "字数很多的大作品": {
+        "pinyin": "zìshù hěn duō de dà zuòpǐn",
+        "meaningVi": "Tác phẩm lớn, chữ nghĩa đồ sộ"
+      }
+    }
   },
   {
     "id": "L6-exp-006",
@@ -12289,7 +12759,25 @@ window.QUESTIONS = [
       "声音响亮有节奏",
       "非常华丽高大"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "自己种地、自己织布": {
+        "pinyin": "zìjǐ zhòngdì, zìjǐ zhībù",
+        "meaningVi": "Tự cày tự dệt (tự cung tự cấp)"
+      },
+      "什么都没有": {
+        "pinyin": "shénme dōu méiyǒu",
+        "meaningVi": "Không có gì cả, trắng tay"
+      },
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      },
+      "非常华丽高大": {
+        "pinyin": "fēicháng huálì gāodà",
+        "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy"
+      }
+    }
   },
   {
     "id": "L6-exp-007",
@@ -12312,7 +12800,25 @@ window.QUESTIONS = [
       "自己种地、自己织布",
       "总的来说 / 总之"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "声音响亮有节奏": {
+        "pinyin": "shēngyīn xiǎngliàng yǒu jiézòu",
+        "meaningVi": "Âm điệu vang dội, nhịp nhàng"
+      },
+      "跟人打交道 / 与人相处": {
+        "pinyin": "gēn rén dǎ jiāodào / yǔ rén xiāngchǔ",
+        "meaningVi": "Đối nhân xử thế"
+      },
+      "自己种地、自己织布": {
+        "pinyin": "zìjǐ zhòngdì, zìjǐ zhībù",
+        "meaningVi": "Tự cày tự dệt (tự cung tự cấp)"
+      },
+      "总的来说 / 总之": {
+        "pinyin": "zǒngde lái shuō / zǒngzhī",
+        "meaningVi": "Nói tóm lại"
+      }
+    }
   },
   {
     "id": "L6-exp-008",
@@ -12335,7 +12841,25 @@ window.QUESTIONS = [
       "晃来晃去 / 走得不稳",
       "非常华丽高大"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "跟人打交道 / 与人相处": {
+        "pinyin": "gēn rén dǎ jiāodào / yǔ rén xiāngchǔ",
+        "meaningVi": "Đối nhân xử thế"
+      },
+      "总的来说 / 总之": {
+        "pinyin": "zǒngde lái shuō / zǒngzhī",
+        "meaningVi": "Nói tóm lại"
+      },
+      "晃来晃去 / 走得不稳": {
+        "pinyin": "huàng lái huàng qù / zǒu de bù wěn",
+        "meaningVi": "Lắc lư, đi đứng không vững"
+      },
+      "非常华丽高大": {
+        "pinyin": "fēicháng huálì gāodà",
+        "meaningVi": "Tráng lệ, huy hoàng, lộng lẫy"
+      }
+    }
   },
   {
     "id": "L7-exp-001",
@@ -12358,7 +12882,25 @@ window.QUESTIONS = [
       "非常热闹",
       "智力很普通"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "没有光彩，没精神": {
+        "pinyin": "méiyǒu guāngcǎi, méi jīngshen",
+        "meaningVi": "Tối sầm vô hồn"
+      },
+      "脸色发黄，身体很瘦": {
+        "pinyin": "liǎnsè fāhuáng, shēntǐ hěn shòu",
+        "meaningVi": "Mặt vàng gầy gò, ốm yếu"
+      },
+      "非常热闹": {
+        "pinyin": "fēicháng rènao",
+        "meaningVi": "Náo nhiệt phi thường"
+      },
+      "智力很普通": {
+        "pinyin": "zhìlì hěn pǔtōng",
+        "meaningVi": "Trí tuệ tầm thường"
+      }
+    }
   },
   {
     "id": "L7-exp-002",
@@ -12381,7 +12923,25 @@ window.QUESTIONS = [
       "瘦得只剩骨头",
       "身体轻巧，动作灵活"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "两只眼睛看不见": {
+        "pinyin": "liǎng zhī yǎnjing kàn bù jiàn",
+        "meaningVi": "Mù cả hai mắt"
+      },
+      "野兽在森林里大声叫": {
+        "pinyin": "yěshòu zài sēnlín lǐ dàshēng jiào",
+        "meaningVi": "Vượn hú sói tru"
+      },
+      "瘦得只剩骨头": {
+        "pinyin": "shòu de zhǐ shèng gǔtou",
+        "meaningVi": "Gầy trơ xương"
+      },
+      "身体轻巧，动作灵活": {
+        "pinyin": "shēntǐ qīngqiǎo, dòngzuò línghuó",
+        "meaningVi": "Thân nhẹ như chim én"
+      }
+    }
   },
   {
     "id": "L7-exp-003",
@@ -12404,7 +12964,25 @@ window.QUESTIONS = [
       "眼睛重新能看见",
       "你看我我看你，不知怎么办"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "树林很密，挡住了太阳": {
+        "pinyin": "shùlín hěn mì, dǎngzhù le tàiyáng",
+        "meaningVi": "Rừng rậm che khuất mặt trời"
+      },
+      "脸色发黄，身体很瘦": {
+        "pinyin": "liǎnsè fāhuáng, shēntǐ hěn shòu",
+        "meaningVi": "Mặt vàng gầy gò, ốm yếu"
+      },
+      "眼睛重新能看见": {
+        "pinyin": "yǎnjing chóngxīn néng kànjiàn",
+        "meaningVi": "Nhìn thấy ánh sáng trở lại"
+      },
+      "你看我我看你，不知怎么办": {
+        "pinyin": "nǐ kàn wǒ wǒ kàn nǐ, bù zhī zěnme bàn",
+        "meaningVi": "Nhìn nhau không nói nên lời"
+      }
+    }
   },
   {
     "id": "L7-exp-004",
@@ -12427,7 +13005,25 @@ window.QUESTIONS = [
       "绿草像地毯一样茂密",
       "听不清也看不清"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "所有的病都好了": {
+        "pinyin": "suǒyǒu de bìng dōu hǎo le",
+        "meaningVi": "Mọi bệnh tật đều tiêu tan"
+      },
+      "毫不犹豫，非常坚决": {
+        "pinyin": "háo bù yóuyù, fēicháng jiānjué",
+        "meaningVi": "Kiên quyết, dứt khoát"
+      },
+      "绿草像地毯一样茂密": {
+        "pinyin": "lǜ cǎo xiàng dìtǎn yīyàng màomì",
+        "meaningVi": "Cỏ xanh mượt như thảm"
+      },
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      }
+    }
   },
   {
     "id": "L7-exp-005",
@@ -12450,7 +13046,25 @@ window.QUESTIONS = [
       "你看我我看你，不知怎么办",
       "听不清也看不清"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "树林很密，挡住了太阳": {
+        "pinyin": "shùlín hěn mì, dǎngzhù le tàiyáng",
+        "meaningVi": "Rừng rậm che khuất mặt trời"
+      },
+      "毫不犹豫，非常坚决": {
+        "pinyin": "háo bù yóuyù, fēicháng jiānjué",
+        "meaningVi": "Kiên quyết, dứt khoát"
+      },
+      "你看我我看你，不知怎么办": {
+        "pinyin": "nǐ kàn wǒ wǒ kàn nǐ, bù zhī zěnme bàn",
+        "meaningVi": "Nhìn nhau không nói nên lời"
+      },
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      }
+    }
   },
   {
     "id": "L7-exp-006",
@@ -12473,7 +13087,25 @@ window.QUESTIONS = [
       "说话不敢直接说出来",
       "路上长满有刺的植物"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "眼睛重新能看见": {
+        "pinyin": "yǎnjing chóngxīn néng kànjiàn",
+        "meaningVi": "Nhìn thấy ánh sáng trở lại"
+      },
+      "在野外吃饭睡觉，很辛苦": {
+        "pinyin": "zài yěwài chīfàn shuìjiào, hěn xīnkǔ",
+        "meaningVi": "Ăn gió nằm sương"
+      },
+      "说话不敢直接说出来": {
+        "pinyin": "shuōhuà bù gǎn zhíjiē shuō chūlái",
+        "meaningVi": "Ấp úng, ngập ngừng"
+      },
+      "路上长满有刺的植物": {
+        "pinyin": "lùshang zhǎngmǎn yǒu cì de zhíwù",
+        "meaningVi": "Gai góc mọc đầy đường"
+      }
+    }
   },
   {
     "id": "L7-exp-007",
@@ -12496,7 +13128,25 @@ window.QUESTIONS = [
       "听不清也看不清",
       "吃生肉喝生血的原始生活"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "树林很密，挡住了太阳": {
+        "pinyin": "shùlín hěn mì, dǎngzhù le tàiyáng",
+        "meaningVi": "Rừng rậm che khuất mặt trời"
+      },
+      "不愁吃穿": {
+        "pinyin": "bù chóu chīchuān",
+        "meaningVi": "Không lo cơm ăn áo mặc"
+      },
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      },
+      "吃生肉喝生血的原始生活": {
+        "pinyin": "chī shēngròu hē shēngxuè de yuánshǐ shēnghuó",
+        "meaningVi": "Ăn lông ở lỗ (thời nguyên thủy)"
+      }
+    }
   },
   {
     "id": "L7-exp-008",
@@ -12519,7 +13169,25 @@ window.QUESTIONS = [
       "不抱怨也不后悔",
       "野兽在森林里大声叫"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "十年": {
+        "pinyin": "shí nián",
+        "meaningVi": "Mười năm ròng rã"
+      },
+      "说话不敢直接说出来": {
+        "pinyin": "shuōhuà bù gǎn zhíjiē shuō chūlái",
+        "meaningVi": "Ấp úng, ngập ngừng"
+      },
+      "不抱怨也不后悔": {
+        "pinyin": "bù bàoyuàn yě bù hòuhuǐ",
+        "meaningVi": "Không oán không hối"
+      },
+      "野兽在森林里大声叫": {
+        "pinyin": "yěshòu zài sēnlín lǐ dàshēng jiào",
+        "meaningVi": "Vượn hú sói tru"
+      }
+    }
   },
   {
     "id": "L7-exp-009",
@@ -12542,7 +13210,25 @@ window.QUESTIONS = [
       "吃生肉喝生血的原始生活",
       "情况很危险，随时可能出事"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "树林很密，挡住了太阳": {
+        "pinyin": "shùlín hěn mì, dǎngzhù le tàiyáng",
+        "meaningVi": "Rừng rậm che khuất mặt trời"
+      },
+      "山路弯曲 / 困境中出现转机": {
+        "pinyin": "shānlù wānqū / kùnjìng zhōng chūxiàn zhuǎnjī",
+        "meaningVi": "Đường núi quanh co (bước ngoặt)"
+      },
+      "吃生肉喝生血的原始生活": {
+        "pinyin": "chī shēngròu hē shēngxuè de yuánshǐ shēnghuó",
+        "meaningVi": "Ăn lông ở lỗ (thời nguyên thủy)"
+      },
+      "情况很危险，随时可能出事": {
+        "pinyin": "qíngkuàng hěn wēixiǎn, suíshí kěnéng chūshì",
+        "meaningVi": "Sớm không giữ nổi tối (nguy cấp)"
+      }
+    }
   },
   {
     "id": "L7-exp-010",
@@ -12565,7 +13251,25 @@ window.QUESTIONS = [
       "脸色发黄，身体很瘦",
       "绿草像地毯一样茂密"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "不愁吃穿": {
+        "pinyin": "bù chóu chīchuān",
+        "meaningVi": "Không lo cơm ăn áo mặc"
+      },
+      "路上长满有刺的植物": {
+        "pinyin": "lùshang zhǎngmǎn yǒu cì de zhíwù",
+        "meaningVi": "Gai góc mọc đầy đường"
+      },
+      "脸色发黄，身体很瘦": {
+        "pinyin": "liǎnsè fāhuáng, shēntǐ hěn shòu",
+        "meaningVi": "Mặt vàng gầy gò, ốm yếu"
+      },
+      "绿草像地毯一样茂密": {
+        "pinyin": "lǜ cǎo xiàng dìtǎn yīyàng màomì",
+        "meaningVi": "Cỏ xanh mượt như thảm"
+      }
+    }
   },
   {
     "id": "L7-exp-011",
@@ -12588,7 +13292,25 @@ window.QUESTIONS = [
       "瘦得只剩骨头",
       "说话不敢直接说出来"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "两只眼睛看不见": {
+        "pinyin": "liǎng zhī yǎnjing kàn bù jiàn",
+        "meaningVi": "Mù cả hai mắt"
+      },
+      "没有光彩，没精神": {
+        "pinyin": "méiyǒu guāngcǎi, méi jīngshen",
+        "meaningVi": "Tối sầm vô hồn"
+      },
+      "瘦得只剩骨头": {
+        "pinyin": "shòu de zhǐ shèng gǔtou",
+        "meaningVi": "Gầy trơ xương"
+      },
+      "说话不敢直接说出来": {
+        "pinyin": "shuōhuà bù gǎn zhíjiē shuō chūlái",
+        "meaningVi": "Ấp úng, ngập ngừng"
+      }
+    }
   },
   {
     "id": "L7-exp-012",
@@ -12611,7 +13333,25 @@ window.QUESTIONS = [
       "从土里长出来",
       "十年"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "说话不敢直接说出来": {
+        "pinyin": "shuōhuà bù gǎn zhíjiē shuō chūlái",
+        "meaningVi": "Ấp úng, ngập ngừng"
+      },
+      "没有光彩，没精神": {
+        "pinyin": "méiyǒu guāngcǎi, méi jīngshen",
+        "meaningVi": "Tối sầm vô hồn"
+      },
+      "从土里长出来": {
+        "pinyin": "cóng tǔ lǐ zhǎng chūlái",
+        "meaningVi": "Đội đất vươn lên"
+      },
+      "十年": {
+        "pinyin": "shí nián",
+        "meaningVi": "Mười năm ròng rã"
+      }
+    }
   },
   {
     "id": "L7-exp-013",
@@ -12634,7 +13374,25 @@ window.QUESTIONS = [
       "不抱怨也不后悔",
       "在野外吃饭睡觉，很辛苦"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "从土里长出来": {
+        "pinyin": "cóng tǔ lǐ zhǎng chūlái",
+        "meaningVi": "Đội đất vươn lên"
+      },
+      "十年": {
+        "pinyin": "shí nián",
+        "meaningVi": "Mười năm ròng rã"
+      },
+      "不抱怨也不后悔": {
+        "pinyin": "bù bàoyuàn yě bù hòuhuǐ",
+        "meaningVi": "Không oán không hối"
+      },
+      "在野外吃饭睡觉，很辛苦": {
+        "pinyin": "zài yěwài chīfàn shuìjiào, hěn xīnkǔ",
+        "meaningVi": "Ăn gió nằm sương"
+      }
+    }
   },
   {
     "id": "L7-exp-014",
@@ -12657,7 +13415,25 @@ window.QUESTIONS = [
       "情况很危险，随时可能出事",
       "吃生肉喝生血的原始生活"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "山路弯曲 / 困境中出现转机": {
+        "pinyin": "shānlù wānqū / kùnjìng zhōng chūxiàn zhuǎnjī",
+        "meaningVi": "Đường núi quanh co (bước ngoặt)"
+      },
+      "非常荒凉，没有人住": {
+        "pinyin": "fēicháng huāngliáng, méiyǒu rén zhù",
+        "meaningVi": "Hoang vu không bóng người"
+      },
+      "情况很危险，随时可能出事": {
+        "pinyin": "qíngkuàng hěn wēixiǎn, suíshí kěnéng chūshì",
+        "meaningVi": "Sớm không giữ nổi tối (nguy cấp)"
+      },
+      "吃生肉喝生血的原始生活": {
+        "pinyin": "chī shēngròu hē shēngxuè de yuánshǐ shēnghuó",
+        "meaningVi": "Ăn lông ở lỗ (thời nguyên thủy)"
+      }
+    }
   },
   {
     "id": "L7-exp-015",
@@ -12680,7 +13456,25 @@ window.QUESTIONS = [
       "不愁吃穿",
       "路上长满有刺的植物"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "走路又快又有力": {
+        "pinyin": "zǒulù yòu kuài yòu yǒulì",
+        "meaningVi": "Bước đi nhanh như bay"
+      },
+      "稳定而且有秩序": {
+        "pinyin": "wěndìng érqiě yǒu zhìxù",
+        "meaningVi": "Ổn định và có trật tự"
+      },
+      "不愁吃穿": {
+        "pinyin": "bù chóu chīchuān",
+        "meaningVi": "Không lo cơm ăn áo mặc"
+      },
+      "路上长满有刺的植物": {
+        "pinyin": "lùshang zhǎngmǎn yǒu cì de zhíwù",
+        "meaningVi": "Gai góc mọc đầy đường"
+      }
+    }
   },
   {
     "id": "L7-exp-016",
@@ -12703,7 +13497,25 @@ window.QUESTIONS = [
       "非常荒凉，没有人住",
       "山路弯曲 / 困境中出现转机"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "身体轻巧，动作灵活": {
+        "pinyin": "shēntǐ qīngqiǎo, dòngzuò línghuó",
+        "meaningVi": "Thân nhẹ như chim én"
+      },
+      "走路又快又有力": {
+        "pinyin": "zǒulù yòu kuài yòu yǒulì",
+        "meaningVi": "Bước đi nhanh như bay"
+      },
+      "非常荒凉，没有人住": {
+        "pinyin": "fēicháng huāngliáng, méiyǒu rén zhù",
+        "meaningVi": "Hoang vu không bóng người"
+      },
+      "山路弯曲 / 困境中出现转机": {
+        "pinyin": "shānlù wānqū / kùnjìng zhōng chūxiàn zhuǎnjī",
+        "meaningVi": "Đường núi quanh co (bước ngoặt)"
+      }
+    }
   },
   {
     "id": "L7-exp-017",
@@ -12726,7 +13538,25 @@ window.QUESTIONS = [
       "两只眼睛看不见",
       "翻来覆去睡不着"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "野兽在森林里大声叫": {
+        "pinyin": "yěshòu zài sēnlín lǐ dàshēng jiào",
+        "meaningVi": "Vượn hú sói tru"
+      },
+      "在野外吃饭睡觉，很辛苦": {
+        "pinyin": "zài yěwài chīfàn shuìjiào, hěn xīnkǔ",
+        "meaningVi": "Ăn gió nằm sương"
+      },
+      "两只眼睛看不见": {
+        "pinyin": "liǎng zhī yǎnjing kàn bù jiàn",
+        "meaningVi": "Mù cả hai mắt"
+      },
+      "翻来覆去睡不着": {
+        "pinyin": "fān lái fù qù shuì bù zháo",
+        "meaningVi": "Trằn trọc khó ngủ"
+      }
+    }
   },
   {
     "id": "L7-exp-018",
@@ -12749,7 +13579,25 @@ window.QUESTIONS = [
       "稳定而且有秩序",
       "在野外吃饭睡觉，很辛苦"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "毫不犹豫，非常坚决": {
+        "pinyin": "háo bù yóuyù, fēicháng jiānjué",
+        "meaningVi": "Kiên quyết, dứt khoát"
+      },
+      "绿草像地毯一样茂密": {
+        "pinyin": "lǜ cǎo xiàng dìtǎn yīyàng màomì",
+        "meaningVi": "Cỏ xanh mượt như thảm"
+      },
+      "稳定而且有秩序": {
+        "pinyin": "wěndìng érqiě yǒu zhìxù",
+        "meaningVi": "Ổn định và có trật tự"
+      },
+      "在野外吃饭睡觉，很辛苦": {
+        "pinyin": "zài yěwài chīfàn shuìjiào, hěn xīnkǔ",
+        "meaningVi": "Ăn gió nằm sương"
+      }
+    }
   },
   {
     "id": "L7-exp-019",
@@ -12772,7 +13620,25 @@ window.QUESTIONS = [
       "你看我我看你，不知怎么办",
       "吃生肉喝生血的原始生活"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "山路弯曲 / 困境中出现转机": {
+        "pinyin": "shānlù wānqū / kùnjìng zhōng chūxiàn zhuǎnjī",
+        "meaningVi": "Đường núi quanh co (bước ngoặt)"
+      },
+      "精神非常好": {
+        "pinyin": "jīngshen fēicháng hǎo",
+        "meaningVi": "Tinh thần phấn chấn, rạng rỡ"
+      },
+      "你看我我看你，不知怎么办": {
+        "pinyin": "nǐ kàn wǒ wǒ kàn nǐ, bù zhī zěnme bàn",
+        "meaningVi": "Nhìn nhau không nói nên lời"
+      },
+      "吃生肉喝生血的原始生活": {
+        "pinyin": "chī shēngròu hē shēngxuè de yuánshǐ shēnghuó",
+        "meaningVi": "Ăn lông ở lỗ (thời nguyên thủy)"
+      }
+    }
   },
   {
     "id": "L7-exp-020",
@@ -12795,7 +13661,25 @@ window.QUESTIONS = [
       "智力很普通",
       "路上长满有刺的植物"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "稳定而且有秩序": {
+        "pinyin": "wěndìng érqiě yǒu zhìxù",
+        "meaningVi": "Ổn định và có trật tự"
+      },
+      "脸色发黄，身体很瘦": {
+        "pinyin": "liǎnsè fāhuáng, shēntǐ hěn shòu",
+        "meaningVi": "Mặt vàng gầy gò, ốm yếu"
+      },
+      "智力很普通": {
+        "pinyin": "zhìlì hěn pǔtōng",
+        "meaningVi": "Trí tuệ tầm thường"
+      },
+      "路上长满有刺的植物": {
+        "pinyin": "lùshang zhǎngmǎn yǒu cì de zhíwù",
+        "meaningVi": "Gai góc mọc đầy đường"
+      }
+    }
   },
   {
     "id": "L7-exp-021",
@@ -12818,7 +13702,25 @@ window.QUESTIONS = [
       "十年",
       "两只眼睛看不见"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "没有光彩，没精神": {
+        "pinyin": "méiyǒu guāngcǎi, méi jīngshen",
+        "meaningVi": "Tối sầm vô hồn"
+      },
+      "说话不敢直接说出来": {
+        "pinyin": "shuōhuà bù gǎn zhíjiē shuō chūlái",
+        "meaningVi": "Ấp úng, ngập ngừng"
+      },
+      "十年": {
+        "pinyin": "shí nián",
+        "meaningVi": "Mười năm ròng rã"
+      },
+      "两只眼睛看不见": {
+        "pinyin": "liǎng zhī yǎnjing kàn bù jiàn",
+        "meaningVi": "Mù cả hai mắt"
+      }
+    }
   },
   {
     "id": "L7-exp-022",
@@ -12841,7 +13743,25 @@ window.QUESTIONS = [
       "路上长满有刺的植物",
       "非常热闹"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "毫不犹豫，非常坚决": {
+        "pinyin": "háo bù yóuyù, fēicháng jiānjué",
+        "meaningVi": "Kiên quyết, dứt khoát"
+      },
+      "不抱怨也不后悔": {
+        "pinyin": "bù bàoyuàn yě bù hòuhuǐ",
+        "meaningVi": "Không oán không hối"
+      },
+      "路上长满有刺的植物": {
+        "pinyin": "lùshang zhǎngmǎn yǒu cì de zhíwù",
+        "meaningVi": "Gai góc mọc đầy đường"
+      },
+      "非常热闹": {
+        "pinyin": "fēicháng rènao",
+        "meaningVi": "Náo nhiệt phi thường"
+      }
+    }
   },
   {
     "id": "L7-exp-023",
@@ -12864,7 +13784,25 @@ window.QUESTIONS = [
       "走路又快又有力",
       "克服前进中的各种困难"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "说话不敢直接说出来": {
+        "pinyin": "shuōhuà bù gǎn zhíjiē shuō chūlái",
+        "meaningVi": "Ấp úng, ngập ngừng"
+      },
+      "身体轻巧，动作灵活": {
+        "pinyin": "shēntǐ qīngqiǎo, dòngzuò línghuó",
+        "meaningVi": "Thân nhẹ như chim én"
+      },
+      "走路又快又有力": {
+        "pinyin": "zǒulù yòu kuài yòu yǒulì",
+        "meaningVi": "Bước đi nhanh như bay"
+      },
+      "克服前进中的各种困难": {
+        "pinyin": "kèfú qiánjìn zhōng de gèzhǒng kùnnan",
+        "meaningVi": "Vượt mọi chông gai"
+      }
+    }
   },
   {
     "id": "L7-exp-024",
@@ -12887,7 +13825,25 @@ window.QUESTIONS = [
       "不抱怨也不后悔",
       "不愁吃穿"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "非常热闹": {
+        "pinyin": "fēicháng rènao",
+        "meaningVi": "Náo nhiệt phi thường"
+      },
+      "十年": {
+        "pinyin": "shí nián",
+        "meaningVi": "Mười năm ròng rã"
+      },
+      "不抱怨也不后悔": {
+        "pinyin": "bù bàoyuàn yě bù hòuhuǐ",
+        "meaningVi": "Không oán không hối"
+      },
+      "不愁吃穿": {
+        "pinyin": "bù chóu chīchuān",
+        "meaningVi": "Không lo cơm ăn áo mặc"
+      }
+    }
   },
   {
     "id": "L7-exp-025",
@@ -12910,7 +13866,25 @@ window.QUESTIONS = [
       "走路又快又有力",
       "绿草像地毯一样茂密"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      },
+      "毫不犹豫，非常坚决": {
+        "pinyin": "háo bù yóuyù, fēicháng jiānjué",
+        "meaningVi": "Kiên quyết, dứt khoát"
+      },
+      "走路又快又有力": {
+        "pinyin": "zǒulù yòu kuài yòu yǒulì",
+        "meaningVi": "Bước đi nhanh như bay"
+      },
+      "绿草像地毯一样茂密": {
+        "pinyin": "lǜ cǎo xiàng dìtǎn yīyàng màomì",
+        "meaningVi": "Cỏ xanh mượt như thảm"
+      }
+    }
   },
   {
     "id": "L7-exp-026",
@@ -12933,7 +13907,25 @@ window.QUESTIONS = [
       "不抱怨也不后悔",
       "克服前进中的各种困难"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "身体轻巧，动作灵活": {
+        "pinyin": "shēntǐ qīngqiǎo, dòngzuò línghuó",
+        "meaningVi": "Thân nhẹ như chim én"
+      },
+      "没有光彩，没精神": {
+        "pinyin": "méiyǒu guāngcǎi, méi jīngshen",
+        "meaningVi": "Tối sầm vô hồn"
+      },
+      "不抱怨也不后悔": {
+        "pinyin": "bù bàoyuàn yě bù hòuhuǐ",
+        "meaningVi": "Không oán không hối"
+      },
+      "克服前进中的各种困难": {
+        "pinyin": "kèfú qiánjìn zhōng de gèzhǒng kùnnan",
+        "meaningVi": "Vượt mọi chông gai"
+      }
+    }
   },
   {
     "id": "L7-exp-027",
@@ -12956,7 +13948,25 @@ window.QUESTIONS = [
       "身体轻巧，动作灵活",
       "从极危险的地方活下来"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      },
+      "绿草像地毯一样茂密": {
+        "pinyin": "lǜ cǎo xiàng dìtǎn yīyàng màomì",
+        "meaningVi": "Cỏ xanh mượt như thảm"
+      },
+      "身体轻巧，动作灵活": {
+        "pinyin": "shēntǐ qīngqiǎo, dòngzuò línghuó",
+        "meaningVi": "Thân nhẹ như chim én"
+      },
+      "从极危险的地方活下来": {
+        "pinyin": "cóng jí wēixiǎn de dìfang huó xiàlái",
+        "meaningVi": "Thoát chết trong gang tấc"
+      }
+    }
   },
   {
     "id": "L7-exp-028",
@@ -12979,7 +13989,25 @@ window.QUESTIONS = [
       "头发全白了，年纪很大",
       "智力很普通"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "野兽在森林里大声叫": {
+        "pinyin": "yěshòu zài sēnlín lǐ dàshēng jiào",
+        "meaningVi": "Vượn hú sói tru"
+      },
+      "从土里长出来": {
+        "pinyin": "cóng tǔ lǐ zhǎng chūlái",
+        "meaningVi": "Đội đất vươn lên"
+      },
+      "头发全白了，年纪很大": {
+        "pinyin": "tóufa quán bái le, niánjì hěn dà",
+        "meaningVi": "Tóc bạc phơ"
+      },
+      "智力很普通": {
+        "pinyin": "zhìlì hěn pǔtōng",
+        "meaningVi": "Trí tuệ tầm thường"
+      }
+    }
   },
   {
     "id": "L7-exp-029",
@@ -13002,7 +14030,25 @@ window.QUESTIONS = [
       "情况很危险，随时可能出事",
       "你看我我看你，不知怎么办"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "非常荒凉，没有人住": {
+        "pinyin": "fēicháng huāngliáng, méiyǒu rén zhù",
+        "meaningVi": "Hoang vu không bóng người"
+      },
+      "精神非常好": {
+        "pinyin": "jīngshen fēicháng hǎo",
+        "meaningVi": "Tinh thần phấn chấn, rạng rỡ"
+      },
+      "情况很危险，随时可能出事": {
+        "pinyin": "qíngkuàng hěn wēixiǎn, suíshí kěnéng chūshì",
+        "meaningVi": "Sớm không giữ nổi tối (nguy cấp)"
+      },
+      "你看我我看你，不知怎么办": {
+        "pinyin": "nǐ kàn wǒ wǒ kàn nǐ, bù zhī zěnme bàn",
+        "meaningVi": "Nhìn nhau không nói nên lời"
+      }
+    }
   },
   {
     "id": "L7-exp-030",
@@ -13025,7 +14071,25 @@ window.QUESTIONS = [
       "不抱怨也不后悔",
       "智力很普通"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "身体轻巧，动作灵活": {
+        "pinyin": "shēntǐ qīngqiǎo, dòngzuò línghuó",
+        "meaningVi": "Thân nhẹ như chim én"
+      },
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      },
+      "不抱怨也不后悔": {
+        "pinyin": "bù bàoyuàn yě bù hòuhuǐ",
+        "meaningVi": "Không oán không hối"
+      },
+      "智力很普通": {
+        "pinyin": "zhìlì hěn pǔtōng",
+        "meaningVi": "Trí tuệ tầm thường"
+      }
+    }
   },
   {
     "id": "L7-exp-031",
@@ -13048,7 +14112,25 @@ window.QUESTIONS = [
       "所有的病都好了",
       "绿草像地毯一样茂密"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "走路又快又有力": {
+        "pinyin": "zǒulù yòu kuài yòu yǒulì",
+        "meaningVi": "Bước đi nhanh như bay"
+      },
+      "脸色发黄，身体很瘦": {
+        "pinyin": "liǎnsè fāhuáng, shēntǐ hěn shòu",
+        "meaningVi": "Mặt vàng gầy gò, ốm yếu"
+      },
+      "所有的病都好了": {
+        "pinyin": "suǒyǒu de bìng dōu hǎo le",
+        "meaningVi": "Mọi bệnh tật đều tiêu tan"
+      },
+      "绿草像地毯一样茂密": {
+        "pinyin": "lǜ cǎo xiàng dìtǎn yīyàng màomì",
+        "meaningVi": "Cỏ xanh mượt như thảm"
+      }
+    }
   },
   {
     "id": "L7-exp-032",
@@ -13071,7 +14153,25 @@ window.QUESTIONS = [
       "十年",
       "克服前进中的各种困难"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "头发全白了，年纪很大": {
+        "pinyin": "tóufa quán bái le, niánjì hěn dà",
+        "meaningVi": "Tóc bạc phơ"
+      },
+      "没有光彩，没精神": {
+        "pinyin": "méiyǒu guāngcǎi, méi jīngshen",
+        "meaningVi": "Tối sầm vô hồn"
+      },
+      "十年": {
+        "pinyin": "shí nián",
+        "meaningVi": "Mười năm ròng rã"
+      },
+      "克服前进中的各种困难": {
+        "pinyin": "kèfú qiánjìn zhōng de gèzhǒng kùnnan",
+        "meaningVi": "Vượt mọi chông gai"
+      }
+    }
   },
   {
     "id": "L7-exp-033",
@@ -13094,7 +14194,25 @@ window.QUESTIONS = [
       "你看我我看你，不知怎么办",
       "听不清也看不清"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "脸色发黄，身体很瘦": {
+        "pinyin": "liǎnsè fāhuáng, shēntǐ hěn shòu",
+        "meaningVi": "Mặt vàng gầy gò, ốm yếu"
+      },
+      "从极危险的地方活下来": {
+        "pinyin": "cóng jí wēixiǎn de dìfang huó xiàlái",
+        "meaningVi": "Thoát chết trong gang tấc"
+      },
+      "你看我我看你，不知怎么办": {
+        "pinyin": "nǐ kàn wǒ wǒ kàn nǐ, bù zhī zěnme bàn",
+        "meaningVi": "Nhìn nhau không nói nên lời"
+      },
+      "听不清也看不清": {
+        "pinyin": "tīng bù qīng yě kàn bù qīng",
+        "meaningVi": "Thính lực và thị lực yếu"
+      }
+    }
   },
   {
     "id": "L8-exp-001",
@@ -13117,7 +14235,25 @@ window.QUESTIONS = [
       "一般人都会有的正常感情",
       "没有办法"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "不止一个，刚好有两个一样的": {
+        "pinyin": "bùzhǐ yī gè, gānghǎo yǒu liǎng gè yīyàng de",
+        "meaningVi": "Trùng hợp có đôi (thường chê)"
+      },
+      "比一般人更优秀、更成功": {
+        "pinyin": "bǐ yībān rén gèng yōuxiù, gèng chénggōng",
+        "meaningVi": "Vượt trội hơn người, thành đạt"
+      },
+      "一般人都会有的正常感情": {
+        "pinyin": "yībān rén dōu huì yǒu de zhèngcháng gǎnqíng",
+        "meaningVi": "Lẽ thường tình của con người"
+      },
+      "没有办法": {
+        "pinyin": "méiyǒu bànfǎ",
+        "meaningVi": "Bất lực, không biết làm sao"
+      }
+    }
   },
   {
     "id": "L8-exp-002",
@@ -13140,7 +14276,25 @@ window.QUESTIONS = [
       "难过或发愁地叹气",
       "说话太夸张，不符合事实"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "非常困难和辛苦": {
+        "pinyin": "fēicháng kùnnan hé xīnkǔ",
+        "meaningVi": "Gian nan khổ cực"
+      },
+      "平静自然地接受": {
+        "pinyin": "píngjìng zìrán de jiēshòu",
+        "meaningVi": "Bình thản đón nhận"
+      },
+      "难过或发愁地叹气": {
+        "pinyin": "nánguò huò fāchóu de tànqì",
+        "meaningVi": "Than ngắn thở dài"
+      },
+      "说话太夸张，不符合事实": {
+        "pinyin": "shuōhuà tài kuāzhāng, bù fúhé shìshí",
+        "meaningVi": "Nói quá sự thật"
+      }
+    }
   },
   {
     "id": "L8-exp-003",
@@ -13163,7 +14317,25 @@ window.QUESTIONS = [
       "比一般人更优秀、更成功",
       "不止一个，刚好有两个一样的"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "一般人都会有的正常感情": {
+        "pinyin": "yībān rén dōu huì yǒu de zhèngcháng gǎnqíng",
+        "meaningVi": "Lẽ thường tình của con người"
+      },
+      "经历很多困难和不幸": {
+        "pinyin": "jīnglì hěn duō kùnnan hé bùxìng",
+        "meaningVi": "Gập ghềnh lắm truân chuyên"
+      },
+      "比一般人更优秀、更成功": {
+        "pinyin": "bǐ yībān rén gèng yōuxiù, gèng chénggōng",
+        "meaningVi": "Vượt trội hơn người, thành đạt"
+      },
+      "不止一个，刚好有两个一样的": {
+        "pinyin": "bùzhǐ yī gè, gānghǎo yǒu liǎng gè yīyàng de",
+        "meaningVi": "Trùng hợp có đôi (thường chê)"
+      }
+    }
   },
   {
     "id": "L8-exp-004",
@@ -13186,7 +14358,25 @@ window.QUESTIONS = [
       "一般人都会有的正常感情",
       "经历很多困难和不幸"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "平静自然地接受": {
+        "pinyin": "píngjìng zìrán de jiēshòu",
+        "meaningVi": "Bình thản đón nhận"
+      },
+      "专心努力地工作": {
+        "pinyin": "zhuānxīn nǔlì de gōngzuò",
+        "meaningVi": "Cắm đầu chăm chỉ làm việc"
+      },
+      "一般人都会有的正常感情": {
+        "pinyin": "yībān rén dōu huì yǒu de zhèngcháng gǎnqíng",
+        "meaningVi": "Lẽ thường tình của con người"
+      },
+      "经历很多困难和不幸": {
+        "pinyin": "jīnglì hěn duō kùnnan hé bùxìng",
+        "meaningVi": "Gập ghềnh lắm truân chuyên"
+      }
+    }
   },
   {
     "id": "L8-exp-005",
@@ -13209,7 +14399,25 @@ window.QUESTIONS = [
       "分开一起吃",
       "难过或发愁地叹气"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "平静自然地接受": {
+        "pinyin": "píngjìng zìrán de jiēshòu",
+        "meaningVi": "Bình thản đón nhận"
+      },
+      "丢面子，不好看": {
+        "pinyin": "diū miànzi, bù hǎokàn",
+        "meaningVi": "Làm mất thể diện"
+      },
+      "分开一起吃": {
+        "pinyin": "fēnkāi yīqǐ chī",
+        "meaningVi": "Chia nhau cùng ăn"
+      },
+      "难过或发愁地叹气": {
+        "pinyin": "nánguò huò fāchóu de tànqì",
+        "meaningVi": "Than ngắn thở dài"
+      }
+    }
   },
   {
     "id": "L8-exp-006",
@@ -13232,7 +14440,25 @@ window.QUESTIONS = [
       "平静自然地接受",
       "继承父辈的事业"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "耐心恳切地提醒": {
+        "pinyin": "nàixīn kěnqiè de tíxǐng",
+        "meaningVi": "Ân cần răn dạy"
+      },
+      "难过或发愁地叹气": {
+        "pinyin": "nánguò huò fāchóu de tànqì",
+        "meaningVi": "Than ngắn thở dài"
+      },
+      "平静自然地接受": {
+        "pinyin": "píngjìng zìrán de jiēshòu",
+        "meaningVi": "Bình thản đón nhận"
+      },
+      "继承父辈的事业": {
+        "pinyin": "jìchéng fùbèi de shìyè",
+        "meaningVi": "Nối nghiệp cha ông"
+      }
+    }
   },
   {
     "id": "L8-exp-007",
@@ -13255,7 +14481,25 @@ window.QUESTIONS = [
       "非常困难和辛苦",
       "丢面子，不好看"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "分开一起吃": {
+        "pinyin": "fēnkāi yīqǐ chī",
+        "meaningVi": "Chia nhau cùng ăn"
+      },
+      "规矩老实，不做过分的事": {
+        "pinyin": "guīju lǎoshi, bù zuò guòfèn de shì",
+        "meaningVi": "An phận thủ thường"
+      },
+      "非常困难和辛苦": {
+        "pinyin": "fēicháng kùnnan hé xīnkǔ",
+        "meaningVi": "Gian nan khổ cực"
+      },
+      "丢面子，不好看": {
+        "pinyin": "diū miànzi, bù hǎokàn",
+        "meaningVi": "Làm mất thể diện"
+      }
+    }
   },
   {
     "id": "L8-exp-008",
@@ -13278,7 +14522,25 @@ window.QUESTIONS = [
       "没有办法",
       "子女长大后照顾父母"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "经历很多困难和不幸": {
+        "pinyin": "jīnglì hěn duō kùnnan hé bùxìng",
+        "meaningVi": "Gập ghềnh lắm truân chuyên"
+      },
+      "专心努力地工作": {
+        "pinyin": "zhuānxīn nǔlì de gōngzuò",
+        "meaningVi": "Cắm đầu chăm chỉ làm việc"
+      },
+      "没有办法": {
+        "pinyin": "méiyǒu bànfǎ",
+        "meaningVi": "Bất lực, không biết làm sao"
+      },
+      "子女长大后照顾父母": {
+        "pinyin": "zǐnǚ zhǎngdà hòu zhàogù fùmǔ",
+        "meaningVi": "Quạ con mớm mồi (báo hiếu)"
+      }
+    }
   },
   {
     "id": "L8-exp-009",
@@ -13301,7 +14563,25 @@ window.QUESTIONS = [
       "难过或发愁地叹气",
       "平静自然地接受"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "嫌弃穷人，喜欢富人": {
+        "pinyin": "xiánqì qióngrén, xǐhuan fùrén",
+        "meaningVi": "Ghét nghèo chuộng giàu"
+      },
+      "继承父辈的事业": {
+        "pinyin": "jìchéng fùbèi de shìyè",
+        "meaningVi": "Nối nghiệp cha ông"
+      },
+      "难过或发愁地叹气": {
+        "pinyin": "nánguò huò fāchóu de tànqì",
+        "meaningVi": "Than ngắn thở dài"
+      },
+      "平静自然地接受": {
+        "pinyin": "píngjìng zìrán de jiēshòu",
+        "meaningVi": "Bình thản đón nhận"
+      }
+    }
   },
   {
     "id": "L8-exp-010",
@@ -13324,7 +14604,25 @@ window.QUESTIONS = [
       "丢面子，不好看",
       "紧紧跟着，一点儿也不离开"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "规矩老实，不做过分的事": {
+        "pinyin": "guīju lǎoshi, bù zuò guòfèn de shì",
+        "meaningVi": "An phận thủ thường"
+      },
+      "继承父辈的事业": {
+        "pinyin": "jìchéng fùbèi de shìyè",
+        "meaningVi": "Nối nghiệp cha ông"
+      },
+      "丢面子，不好看": {
+        "pinyin": "diū miànzi, bù hǎokàn",
+        "meaningVi": "Làm mất thể diện"
+      },
+      "紧紧跟着，一点儿也不离开": {
+        "pinyin": "jǐnjǐn gēnzhe, yīdiǎnr yě bù líkāi",
+        "meaningVi": "Không rời nửa bước"
+      }
+    }
   },
   {
     "id": "L8-exp-011",
@@ -13347,7 +14645,25 @@ window.QUESTIONS = [
       "非常困难和辛苦",
       "说话太夸张，不符合事实"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "丢面子，不好看": {
+        "pinyin": "diū miànzi, bù hǎokàn",
+        "meaningVi": "Làm mất thể diện"
+      },
+      "吃剩下的饭菜": {
+        "pinyin": "chī shèngxià de fàncài",
+        "meaningVi": "Cơm thừa canh cặn"
+      },
+      "非常困难和辛苦": {
+        "pinyin": "fēicháng kùnnan hé xīnkǔ",
+        "meaningVi": "Gian nan khổ cực"
+      },
+      "说话太夸张，不符合事实": {
+        "pinyin": "shuōhuà tài kuāzhāng, bù fúhé shìshí",
+        "meaningVi": "Nói quá sự thật"
+      }
+    }
   },
   {
     "id": "L8-exp-012",
@@ -13370,7 +14686,25 @@ window.QUESTIONS = [
       "规矩老实，不做过分的事",
       "嫌弃穷人，喜欢富人"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "分开一起吃": {
+        "pinyin": "fēnkāi yīqǐ chī",
+        "meaningVi": "Chia nhau cùng ăn"
+      },
+      "非常困难和辛苦": {
+        "pinyin": "fēicháng kùnnan hé xīnkǔ",
+        "meaningVi": "Gian nan khổ cực"
+      },
+      "规矩老实，不做过分的事": {
+        "pinyin": "guīju lǎoshi, bù zuò guòfèn de shì",
+        "meaningVi": "An phận thủ thường"
+      },
+      "嫌弃穷人，喜欢富人": {
+        "pinyin": "xiánqì qióngrén, xǐhuan fùrén",
+        "meaningVi": "Ghét nghèo chuộng giàu"
+      }
+    }
   },
   {
     "id": "L8-exp-013",
@@ -13393,7 +14727,25 @@ window.QUESTIONS = [
       "专心努力地工作",
       "比一般人更优秀、更成功"
     ],
-    "answerIndex": 0
+    "answerIndex": 0,
+    "optionMeta": {
+      "子女长大后照顾父母": {
+        "pinyin": "zǐnǚ zhǎngdà hòu zhàogù fùmǔ",
+        "meaningVi": "Quạ con mớm mồi (báo hiếu)"
+      },
+      "不止一个，刚好有两个一样的": {
+        "pinyin": "bùzhǐ yī gè, gānghǎo yǒu liǎng gè yīyàng de",
+        "meaningVi": "Trùng hợp có đôi (thường chê)"
+      },
+      "专心努力地工作": {
+        "pinyin": "zhuānxīn nǔlì de gōngzuò",
+        "meaningVi": "Cắm đầu chăm chỉ làm việc"
+      },
+      "比一般人更优秀、更成功": {
+        "pinyin": "bǐ yībān rén gèng yōuxiù, gèng chénggōng",
+        "meaningVi": "Vượt trội hơn người, thành đạt"
+      }
+    }
   },
   {
     "id": "L8-exp-014",
@@ -13416,7 +14768,25 @@ window.QUESTIONS = [
       "吃剩下的饭菜",
       "嫌弃穷人，喜欢富人"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "子女长大后照顾父母": {
+        "pinyin": "zǐnǚ zhǎngdà hòu zhàogù fùmǔ",
+        "meaningVi": "Quạ con mớm mồi (báo hiếu)"
+      },
+      "难过或发愁地叹气": {
+        "pinyin": "nánguò huò fāchóu de tànqì",
+        "meaningVi": "Than ngắn thở dài"
+      },
+      "吃剩下的饭菜": {
+        "pinyin": "chī shèngxià de fàncài",
+        "meaningVi": "Cơm thừa canh cặn"
+      },
+      "嫌弃穷人，喜欢富人": {
+        "pinyin": "xiánqì qióngrén, xǐhuan fùrén",
+        "meaningVi": "Ghét nghèo chuộng giàu"
+      }
+    }
   },
   {
     "id": "L8-exp-015",
@@ -13439,7 +14809,25 @@ window.QUESTIONS = [
       "子女长大后照顾父母",
       "没有办法"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "经历很多困难和不幸": {
+        "pinyin": "jīnglì hěn duō kùnnan hé bùxìng",
+        "meaningVi": "Gập ghềnh lắm truân chuyên"
+      },
+      "一般人都会有的正常感情": {
+        "pinyin": "yībān rén dōu huì yǒu de zhèngcháng gǎnqíng",
+        "meaningVi": "Lẽ thường tình của con người"
+      },
+      "子女长大后照顾父母": {
+        "pinyin": "zǐnǚ zhǎngdà hòu zhàogù fùmǔ",
+        "meaningVi": "Quạ con mớm mồi (báo hiếu)"
+      },
+      "没有办法": {
+        "pinyin": "méiyǒu bànfǎ",
+        "meaningVi": "Bất lực, không biết làm sao"
+      }
+    }
   },
   {
     "id": "L8-exp-016",
@@ -13462,7 +14850,25 @@ window.QUESTIONS = [
       "没有办法",
       "专心努力地工作"
     ],
-    "answerIndex": 1
+    "answerIndex": 1,
+    "optionMeta": {
+      "经历很多困难和不幸": {
+        "pinyin": "jīnglì hěn duō kùnnan hé bùxìng",
+        "meaningVi": "Gập ghềnh lắm truân chuyên"
+      },
+      "不止一个，刚好有两个一样的": {
+        "pinyin": "bùzhǐ yī gè, gānghǎo yǒu liǎng gè yīyàng de",
+        "meaningVi": "Trùng hợp có đôi (thường chê)"
+      },
+      "没有办法": {
+        "pinyin": "méiyǒu bànfǎ",
+        "meaningVi": "Bất lực, không biết làm sao"
+      },
+      "专心努力地工作": {
+        "pinyin": "zhuānxīn nǔlì de gōngzuò",
+        "meaningVi": "Cắm đầu chăm chỉ làm việc"
+      }
+    }
   },
   {
     "id": "L8-exp-017",
@@ -13485,7 +14891,25 @@ window.QUESTIONS = [
       "平静自然地接受",
       "难过或发愁地叹气"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "规矩老实，不做过分的事": {
+        "pinyin": "guīju lǎoshi, bù zuò guòfèn de shì",
+        "meaningVi": "An phận thủ thường"
+      },
+      "吃剩下的饭菜": {
+        "pinyin": "chī shèngxià de fàncài",
+        "meaningVi": "Cơm thừa canh cặn"
+      },
+      "平静自然地接受": {
+        "pinyin": "píngjìng zìrán de jiēshòu",
+        "meaningVi": "Bình thản đón nhận"
+      },
+      "难过或发愁地叹气": {
+        "pinyin": "nánguò huò fāchóu de tànqì",
+        "meaningVi": "Than ngắn thở dài"
+      }
+    }
   },
   {
     "id": "L8-exp-018",
@@ -13508,7 +14932,25 @@ window.QUESTIONS = [
       "丢面子，不好看",
       "非常困难和辛苦"
     ],
-    "answerIndex": 2
+    "answerIndex": 2,
+    "optionMeta": {
+      "分开一起吃": {
+        "pinyin": "fēnkāi yīqǐ chī",
+        "meaningVi": "Chia nhau cùng ăn"
+      },
+      "规矩老实，不做过分的事": {
+        "pinyin": "guīju lǎoshi, bù zuò guòfèn de shì",
+        "meaningVi": "An phận thủ thường"
+      },
+      "丢面子，不好看": {
+        "pinyin": "diū miànzi, bù hǎokàn",
+        "meaningVi": "Làm mất thể diện"
+      },
+      "非常困难和辛苦": {
+        "pinyin": "fēicháng kùnnan hé xīnkǔ",
+        "meaningVi": "Gian nan khổ cực"
+      }
+    }
   },
   {
     "id": "L8-exp-019",
@@ -13531,7 +14973,25 @@ window.QUESTIONS = [
       "紧紧跟着，一点儿也不离开",
       "说话太夸张，不符合事实"
     ],
-    "answerIndex": 3
+    "answerIndex": 3,
+    "optionMeta": {
+      "吃剩下的饭菜": {
+        "pinyin": "chī shèngxià de fàncài",
+        "meaningVi": "Cơm thừa canh cặn"
+      },
+      "分开一起吃": {
+        "pinyin": "fēnkāi yīqǐ chī",
+        "meaningVi": "Chia nhau cùng ăn"
+      },
+      "紧紧跟着，一点儿也不离开": {
+        "pinyin": "jǐnjǐn gēnzhe, yīdiǎnr yě bù líkāi",
+        "meaningVi": "Không rời nửa bước"
+      },
+      "说话太夸张，不符合事实": {
+        "pinyin": "shuōhuà tài kuāzhāng, bù fúhé shìshí",
+        "meaningVi": "Nói quá sự thật"
+      }
+    }
   },
   {
     "id": "L1-exp-011",
@@ -14557,8 +16017,27 @@ window.QUESTIONS = [
       "盯"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "撅": {
+        "pinyin": "juē",
+        "meaningVi": "bĩu (môi)"
+      },
+      "皱": {
+        "pinyin": "zhòu",
+        "meaningVi": "nhíu (mày), nhăn"
+      },
+      "甩": {
+        "pinyin": "shuǎi",
+        "meaningVi": "vung, hất"
+      },
+      "盯": {
+        "pinyin": "dīng",
+        "meaningVi": "nhìn chằm chằm"
+      }
+    },
     "fullSentence": "事情越来越难办了，王主任不由得皱起了眉头。",
-    "pinyin": "shì qíng yuè lái yuè nán bàn le， wáng zhǔ rèn bù yóu de zhòu qǐ le méi tóu。"
+    "pinyin": "shì qíng yuè lái yuè nán bàn le， wáng zhǔ rèn bù yóu de zhòu qǐ le méi tóu。",
+    "translationVi": "Mọi việc ngày càng khó giải quyết, Chủ nhiệm Vương bất giác nhíu mày."
   },
   {
     "id": "L1-fib-002",
@@ -14577,8 +16056,27 @@ window.QUESTIONS = [
       "撅"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "咽": {
+        "pinyin": "yàn",
+        "meaningVi": "nuốt"
+      },
+      "皱": {
+        "pinyin": "zhòu",
+        "meaningVi": "nhíu (mày), nhăn"
+      },
+      "抹": {
+        "pinyin": "mǒ",
+        "meaningVi": "xóa, lau"
+      },
+      "撅": {
+        "pinyin": "juē",
+        "meaningVi": "bĩu (môi)"
+      }
+    },
     "fullSentence": "那个小孩儿撅着嘴，看样子他不太高兴。",
-    "pinyin": "nà ge xiǎo hái ér juē zhe zuǐ， kàn yàng zi tā bù tài gāo xìng。"
+    "pinyin": "nà ge xiǎo hái ér juē zhe zuǐ， kàn yàng zi tā bù tài gāo xìng。",
+    "translationVi": "Đứa bé kia cứ bĩu môi, xem chừng nó không được vui lắm."
   },
   {
     "id": "L1-fib-003",
@@ -14597,8 +16095,27 @@ window.QUESTIONS = [
       "投"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "待": {
+        "pinyin": "dài",
+        "meaningVi": "đối xử, đãi ngộ"
+      },
+      "引": {
+        "pinyin": "yǐn",
+        "meaningVi": "chọc, gây ra, khiến"
+      },
+      "凑": {
+        "pinyin": "còu",
+        "meaningVi": "lại gần, gom góp"
+      },
+      "投": {
+        "pinyin": "tóu",
+        "meaningVi": "ném, hướng tới, dồn (ánh mắt)"
+      }
+    },
     "fullSentence": "他凑近小王的耳朵，说了几句话。",
-    "pinyin": "tā còu jìn xiǎo wáng de ěr duǒ， shuō le jǐ jù huà。"
+    "pinyin": "tā còu jìn xiǎo wáng de ěr duǒ， shuō le jǐ jù huà。",
+    "translationVi": "Anh ấy ghé sát lại gần tai Tiểu Vương, nói mấy câu."
   },
   {
     "id": "L1-fib-004",
@@ -14617,8 +16134,27 @@ window.QUESTIONS = [
       "盯"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "凑": {
+        "pinyin": "còu",
+        "meaningVi": "lại gần, gom góp"
+      },
+      "引": {
+        "pinyin": "yǐn",
+        "meaningVi": "chọc, gây ra, khiến"
+      },
+      "投": {
+        "pinyin": "tóu",
+        "meaningVi": "ném, hướng tới, dồn (ánh mắt)"
+      },
+      "盯": {
+        "pinyin": "dīng",
+        "meaningVi": "nhìn chằm chằm"
+      }
+    },
     "fullSentence": "老李这一句话，引得大家笑了起来。",
-    "pinyin": "lǎo lǐ zhè yī jù huà， yǐn dé dà jiā xiào le qǐ lái。"
+    "pinyin": "lǎo lǐ zhè yī jù huà， yǐn dé dà jiā xiào le qǐ lái。",
+    "translationVi": "Câu nói này của lão Lý khiến mọi người bật cười."
   },
   {
     "id": "L1-fib-005",
@@ -14637,8 +16173,27 @@ window.QUESTIONS = [
       "抹"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "咽": {
+        "pinyin": "yàn",
+        "meaningVi": "nuốt"
+      },
+      "撅": {
+        "pinyin": "juē",
+        "meaningVi": "bĩu (môi)"
+      },
+      "甩": {
+        "pinyin": "shuǎi",
+        "meaningVi": "vung, hất"
+      },
+      "抹": {
+        "pinyin": "mǒ",
+        "meaningVi": "xóa, lau"
+      }
+    },
     "fullSentence": "他吃完饭把嘴一抹就走了，连声“谢谢”也没说。",
-    "pinyin": "tā chī wán fàn bǎ zuǐ yī mǒ jiù zǒu le， lián shēng “ xiè xiè ” yě méi shuō。"
+    "pinyin": "tā chī wán fàn bǎ zuǐ yī mǒ jiù zǒu le， lián shēng “ xiè xiè ” yě méi shuō。",
+    "translationVi": "Anh ta ăn cơm xong quệt miệng một cái rồi đi thẳng, ngay cả một tiếng \"cảm ơn\" cũng không nói."
   },
   {
     "id": "L1-fib-006",
@@ -14657,8 +16212,27 @@ window.QUESTIONS = [
       "盯"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "咽": {
+        "pinyin": "yàn",
+        "meaningVi": "nuốt"
+      },
+      "甩": {
+        "pinyin": "shuǎi",
+        "meaningVi": "vung, hất"
+      },
+      "抹": {
+        "pinyin": "mǒ",
+        "meaningVi": "xóa, lau"
+      },
+      "盯": {
+        "pinyin": "dīng",
+        "meaningVi": "nhìn chằm chằm"
+      }
+    },
     "fullSentence": "这么苦的药，我实在咽不下去。",
-    "pinyin": "zhè me kǔ de yào， wǒ shí zài yàn bù xià qù。"
+    "pinyin": "zhè me kǔ de yào， wǒ shí zài yàn bù xià qù。",
+    "translationVi": "Thuốc đắng thế này, tôi thật sự không nuốt trôi nổi."
   },
   {
     "id": "L1-fib-007",
@@ -14677,8 +16251,27 @@ window.QUESTIONS = [
       "投"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "凑": {
+        "pinyin": "còu",
+        "meaningVi": "lại gần, gom góp"
+      },
+      "皱": {
+        "pinyin": "zhòu",
+        "meaningVi": "nhíu (mày), nhăn"
+      },
+      "盯": {
+        "pinyin": "dīng",
+        "meaningVi": "nhìn chằm chằm"
+      },
+      "投": {
+        "pinyin": "tóu",
+        "meaningVi": "ném, hướng tới, dồn (ánh mắt)"
+      }
+    },
     "fullSentence": "他盯着墙上的照片，一声也不响。",
-    "pinyin": "tā dīng zhe qiáng shàng de zhào piān， yī shēng yě bù xiǎng。"
+    "pinyin": "tā dīng zhe qiáng shàng de zhào piān， yī shēng yě bù xiǎng。",
+    "translationVi": "Anh ấy nhìn chằm chằm vào bức ảnh trên tường, chẳng nói một lời."
   },
   {
     "id": "L1-fib-008",
@@ -14697,8 +16290,27 @@ window.QUESTIONS = [
       "凑"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "甩": {
+        "pinyin": "shuǎi",
+        "meaningVi": "vung, hất"
+      },
+      "抹": {
+        "pinyin": "mǒ",
+        "meaningVi": "xóa, lau"
+      },
+      "撅": {
+        "pinyin": "juē",
+        "meaningVi": "bĩu (môi)"
+      },
+      "凑": {
+        "pinyin": "còu",
+        "meaningVi": "lại gần, gom góp"
+      }
+    },
     "fullSentence": "她急了，一甩头就走了。",
-    "pinyin": "tā jí le， yī shuǎi tóu jiù zǒu le。"
+    "pinyin": "tā jí le， yī shuǎi tóu jiù zǒu le。",
+    "translationVi": "Cô ấy nóng nảy rồi, hất đầu một cái là bỏ đi ngay."
   },
   {
     "id": "L1-fib-009",
@@ -14717,8 +16329,27 @@ window.QUESTIONS = [
       "盯"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "待": {
+        "pinyin": "dài",
+        "meaningVi": "đối xử, đãi ngộ"
+      },
+      "引": {
+        "pinyin": "yǐn",
+        "meaningVi": "chọc, gây ra, khiến"
+      },
+      "投": {
+        "pinyin": "tóu",
+        "meaningVi": "ném, hướng tới, dồn (ánh mắt)"
+      },
+      "盯": {
+        "pinyin": "dīng",
+        "meaningVi": "nhìn chằm chằm"
+      }
+    },
     "fullSentence": "我们应该平等待人。",
-    "pinyin": "wǒ men yīng gāi píng děng dài rén。"
+    "pinyin": "wǒ men yīng gāi píng děng dài rén。",
+    "translationVi": "Chúng ta nên đối xử bình đẳng với mọi người."
   },
   {
     "id": "L1-fib-010",
@@ -14737,8 +16368,27 @@ window.QUESTIONS = [
       "凑"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "投": {
+        "pinyin": "tóu",
+        "meaningVi": "ném, hướng tới, dồn (ánh mắt)"
+      },
+      "待": {
+        "pinyin": "dài",
+        "meaningVi": "đối xử, đãi ngộ"
+      },
+      "引": {
+        "pinyin": "yǐn",
+        "meaningVi": "chọc, gây ra, khiến"
+      },
+      "凑": {
+        "pinyin": "còu",
+        "meaningVi": "lại gần, gom góp"
+      }
+    },
     "fullSentence": "大家把目光都投到了那个小偷身上。",
-    "pinyin": "dà jiā bǎ mù guāng dōu tóu dào le nà ge xiǎo tōu shēn shàng。"
+    "pinyin": "dà jiā bǎ mù guāng dōu tóu dào le nà ge xiǎo tōu shēn shàng。",
+    "translationVi": "Mọi người đều dồn ánh mắt về phía tên trộm kia."
   },
   {
     "id": "L1-fib-011",
@@ -14757,8 +16407,27 @@ window.QUESTIONS = [
       "满意"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "得意": {
+        "pinyin": "déyì",
+        "meaningVi": "đắc ý, mãn nguyện"
+      },
+      "深邃": {
+        "pinyin": "shēnsuì",
+        "meaningVi": "sâu thẳm, sâu sắc"
+      },
+      "忧愁": {
+        "pinyin": "yōuchóu",
+        "meaningVi": "lo âu"
+      },
+      "满意": {
+        "pinyin": "mǎnyì",
+        "meaningVi": "hài lòng, vừa ý"
+      }
+    },
     "fullSentence": "他把公司里的事告诉了外人，老板对他很不满意。",
-    "pinyin": "tā bǎ gōng sī lǐ de shì gào sù le wài rén， lǎo bǎn duì tā hěn bù mǎn yì。"
+    "pinyin": "tā bǎ gōng sī lǐ de shì gào sù le wài rén， lǎo bǎn duì tā hěn bù mǎn yì。",
+    "translationVi": "Anh ta đem chuyện trong công ty kể cho người ngoài, ông chủ rất không hài lòng về anh ta."
   },
   {
     "id": "L1-fib-012",
@@ -14777,8 +16446,27 @@ window.QUESTIONS = [
       "嘲笑"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "提醒": {
+        "pinyin": "tíxǐng",
+        "meaningVi": "nhắc nhở"
+      },
+      "提示": {
+        "pinyin": "tíshì",
+        "meaningVi": "đưa ra gợi ý"
+      },
+      "得意": {
+        "pinyin": "déyì",
+        "meaningVi": "đắc ý, mãn nguyện"
+      },
+      "嘲笑": {
+        "pinyin": "cháoxiào",
+        "meaningVi": "chế giễu, cười nhạo"
+      }
+    },
     "fullSentence": "她喜欢自己思考解决问题，实在想不出来的时候，才请老师提示一下。",
-    "pinyin": "tā xǐ huān zì jǐ sī kǎo jiě jué wèn tí， shí zài xiǎng bù chū lái de shí hòu， cái qǐng lǎo shī tí shì yī xià。"
+    "pinyin": "tā xǐ huān zì jǐ sī kǎo jiě jué wèn tí， shí zài xiǎng bù chū lái de shí hòu， cái qǐng lǎo shī tí shì yī xià。",
+    "translationVi": "Cô ấy thích tự mình suy nghĩ giải quyết vấn đề, khi thật sự nghĩ không ra mới nhờ thầy cô gợi ý một chút."
   },
   {
     "id": "L1-fib-013",
@@ -14797,8 +16485,27 @@ window.QUESTIONS = [
       "深刻"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "忧郁": {
+        "pinyin": "yōuyù",
+        "meaningVi": "u uất, sầu muộn"
+      },
+      "得意": {
+        "pinyin": "déyì",
+        "meaningVi": "đắc ý, mãn nguyện"
+      },
+      "满意": {
+        "pinyin": "mǎnyì",
+        "meaningVi": "hài lòng, vừa ý"
+      },
+      "深刻": {
+        "pinyin": "shēnkè",
+        "meaningVi": "sâu sắc"
+      }
+    },
     "fullSentence": "比赛还没结束呢，你别得意得太早了。",
-    "pinyin": "bǐ sài hái méi jié shù ne， nǐ bié dé yì dé tài zǎo le。"
+    "pinyin": "bǐ sài hái méi jié shù ne， nǐ bié dé yì dé tài zǎo le。",
+    "translationVi": "Trận đấu vẫn chưa kết thúc đâu, bạn đừng đắc ý quá sớm."
   },
   {
     "id": "L1-fib-014",
@@ -14817,8 +16524,27 @@ window.QUESTIONS = [
       "深刻"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "忧郁": {
+        "pinyin": "yōuyù",
+        "meaningVi": "u uất, sầu muộn"
+      },
+      "深邃": {
+        "pinyin": "shēnsuì",
+        "meaningVi": "sâu thẳm, sâu sắc"
+      },
+      "得意": {
+        "pinyin": "déyì",
+        "meaningVi": "đắc ý, mãn nguyện"
+      },
+      "深刻": {
+        "pinyin": "shēnkè",
+        "meaningVi": "sâu sắc"
+      }
+    },
     "fullSentence": "照片上的老人目光深邃，一看就知道这是一位很有智慧的老人。",
-    "pinyin": "zhào piān shàng de lǎo rén mù guāng shēn suì， yī kàn jiù zhī dào zhè shì yī wèi hěn yǒu zhì huì de lǎo rén。"
+    "pinyin": "zhào piān shàng de lǎo rén mù guāng shēn suì， yī kàn jiù zhī dào zhè shì yī wèi hěn yǒu zhì huì de lǎo rén。",
+    "translationVi": "Ánh mắt của cụ già trên bức ảnh thật sâu thẳm, nhìn là biết ngay đây là một bậc cao niên rất có trí tuệ."
   },
   {
     "id": "L1-fib-015",
@@ -14837,8 +16563,27 @@ window.QUESTIONS = [
       "深邃"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "满意": {
+        "pinyin": "mǎnyì",
+        "meaningVi": "hài lòng, vừa ý"
+      },
+      "忧愁": {
+        "pinyin": "yōuchóu",
+        "meaningVi": "lo âu"
+      },
+      "深刻": {
+        "pinyin": "shēnkè",
+        "meaningVi": "sâu sắc"
+      },
+      "深邃": {
+        "pinyin": "shēnsuì",
+        "meaningVi": "sâu thẳm, sâu sắc"
+      }
+    },
     "fullSentence": "别看他年纪不大，可是问题提得很深刻。",
-    "pinyin": "bié kàn tā nián jì bù dà， kě shì wèn tí tí dé hěn shēn kè。"
+    "pinyin": "bié kàn tā nián jì bù dà， kě shì wèn tí tí dé hěn shēn kè。",
+    "translationVi": "Tuy tuổi cậu ấy còn nhỏ nhưng đặt vấn đề rất sâu sắc."
   },
   {
     "id": "L1-fib-016",
@@ -14857,8 +16602,27 @@ window.QUESTIONS = [
       "提醒"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "得意": {
+        "pinyin": "déyì",
+        "meaningVi": "đắc ý, mãn nguyện"
+      },
+      "提示": {
+        "pinyin": "tíshì",
+        "meaningVi": "đưa ra gợi ý"
+      },
+      "嘲笑": {
+        "pinyin": "cháoxiào",
+        "meaningVi": "chế giễu, cười nhạo"
+      },
+      "提醒": {
+        "pinyin": "tíxǐng",
+        "meaningVi": "nhắc nhở"
+      }
+    },
     "fullSentence": "这么点事都记不住，我忍不住嘲笑起自己的“好记性”来。",
-    "pinyin": "zhè me diǎn shì dōu jì bú zhù， wǒ rěn bú zhù cháo xiào qǐ zì jǐ de “ hǎo jì xìng ” lái。"
+    "pinyin": "zhè me diǎn shì dōu jì bú zhù， wǒ rěn bú zhù cháo xiào qǐ zì jǐ de “ hǎo jì xìng ” lái。",
+    "translationVi": "Chút chuyện thế này mà cũng không nhớ nổi, tôi không nhịn được tự giễu cợt cái \"trí nhớ tốt\" của mình."
   },
   {
     "id": "L1-fib-017",
@@ -14877,8 +16641,27 @@ window.QUESTIONS = [
       "忧愁"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "忧郁": {
+        "pinyin": "yōuyù",
+        "meaningVi": "u uất, sầu muộn"
+      },
+      "得意": {
+        "pinyin": "déyì",
+        "meaningVi": "đắc ý, mãn nguyện"
+      },
+      "满意": {
+        "pinyin": "mǎnyì",
+        "meaningVi": "hài lòng, vừa ý"
+      },
+      "忧愁": {
+        "pinyin": "yōuchóu",
+        "meaningVi": "lo âu"
+      }
+    },
     "fullSentence": "近来公司生意不好，人人都很忧愁。",
-    "pinyin": "jìn lái gōng sī shēng yì bù hǎo， rén rén dōu hěn yōu chóu。"
+    "pinyin": "jìn lái gōng sī shēng yì bù hǎo， rén rén dōu hěn yōu chóu。",
+    "translationVi": "Gần đây việc làm ăn của công ty không tốt, ai nấy đều rất lo âu."
   },
   {
     "id": "L1-fib-018",
@@ -14897,8 +16680,27 @@ window.QUESTIONS = [
       "深刻"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "深邃": {
+        "pinyin": "shēnsuì",
+        "meaningVi": "sâu thẳm, sâu sắc"
+      },
+      "忧郁": {
+        "pinyin": "yōuyù",
+        "meaningVi": "u uất, sầu muộn"
+      },
+      "忧愁": {
+        "pinyin": "yōuchóu",
+        "meaningVi": "lo âu"
+      },
+      "深刻": {
+        "pinyin": "shēnkè",
+        "meaningVi": "sâu sắc"
+      }
+    },
     "fullSentence": "性格忧郁的人一般比较内向。",
-    "pinyin": "xìng gé yōu yù de rén yì bān bǐ jiào nèi xiàng。"
+    "pinyin": "xìng gé yōu yù de rén yì bān bǐ jiào nèi xiàng。",
+    "translationVi": "Người có tính cách u sầu thường khá hướng nội."
   },
   {
     "id": "L1-fib-019",
@@ -14917,8 +16719,27 @@ window.QUESTIONS = [
       "满意"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "提示": {
+        "pinyin": "tíshì",
+        "meaningVi": "đưa ra gợi ý"
+      },
+      "讥笑": {
+        "pinyin": "jīxiào",
+        "meaningVi": "chế nhạo, mỉa mai"
+      },
+      "提醒": {
+        "pinyin": "tíxǐng",
+        "meaningVi": "nhắc nhở"
+      },
+      "满意": {
+        "pinyin": "mǎnyì",
+        "meaningVi": "hài lòng, vừa ý"
+      }
+    },
     "fullSentence": "她也知道那些人是在讥笑她，所以总是瞪着眼睛，不说一句话，后来连头也不回了。",
-    "pinyin": "tā yě zhī dào nà xiē rén shì zài jī xiào tā， suǒ yǐ zǒng shì dèng zhuó yǎn jīng， bù shuō yī jù huà， hòu lái lián tóu yě bù huí le。"
+    "pinyin": "tā yě zhī dào nà xiē rén shì zài jī xiào tā， suǒ yǐ zǒng shì dèng zhuó yǎn jīng， bù shuō yī jù huà， hòu lái lián tóu yě bù huí le。",
+    "translationVi": "Cô ấy cũng biết những người đó đang chế nhạo mình, nên luôn trừng mắt nhìn, chẳng nói một lời, về sau thậm chí chẳng thèm ngoảnh đầu lại nữa."
   },
   {
     "id": "L1-fib-020",
@@ -14937,8 +16758,27 @@ window.QUESTIONS = [
       "讥笑"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "提醒": {
+        "pinyin": "tíxǐng",
+        "meaningVi": "nhắc nhở"
+      },
+      "提示": {
+        "pinyin": "tíshì",
+        "meaningVi": "đưa ra gợi ý"
+      },
+      "嘲笑": {
+        "pinyin": "cháoxiào",
+        "meaningVi": "chế giễu, cười nhạo"
+      },
+      "讥笑": {
+        "pinyin": "jīxiào",
+        "meaningVi": "chế nhạo, mỉa mai"
+      }
+    },
     "fullSentence": "在高速公路上，我提醒爱开快车的小王不要超速行驶。",
-    "pinyin": "zài gāo sù gōng lù shàng， wǒ tí xǐng ài kāi kuài chē de xiǎo wáng bú yào chāo sù xíng shǐ。"
+    "pinyin": "zài gāo sù gōng lù shàng， wǒ tí xǐng ài kāi kuài chē de xiǎo wáng bú yào chāo sù xíng shǐ。",
+    "translationVi": "Trên đường cao tốc, tôi nhắc nhở Tiểu Vương — người thích lái xe nhanh — đừng chạy quá tốc độ."
   },
   {
     "id": "L1-fib-021",
@@ -14957,8 +16797,27 @@ window.QUESTIONS = [
       "哈哈"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "呵呵": {
+        "pinyin": "hēhē",
+        "meaningVi": "hê hê, khà khà (tiếng cười nhẹ)"
+      },
+      "嘻嘻": {
+        "pinyin": "xīxī",
+        "meaningVi": "hi hi (tiếng cười nhỏ, tinh nghịch)"
+      },
+      "眯眯": {
+        "pinyin": "mīmī",
+        "meaningVi": "híp lại (mắt khi cười)"
+      },
+      "哈哈": {
+        "pinyin": "hāhā",
+        "meaningVi": "ha ha (tiếng cười lớn)"
+      }
+    },
     "fullSentence": "再盯着父亲的眼睛瞧，觉得他那双笑眯眯的小眼睛也和夜空一样深邃、神秘。",
-    "pinyin": "zài dīng zhe fù qīn de yǎn jīng qiáo， jué de tā nà shuāng xiào mī mī de xiǎo yǎn jīng yě hé yè kōng yī yàng shēn suì、 shén mì。"
+    "pinyin": "zài dīng zhe fù qīn de yǎn jīng qiáo， jué de tā nà shuāng xiào mī mī de xiǎo yǎn jīng yě hé yè kōng yī yàng shēn suì、 shén mì。",
+    "translationVi": "Nhìn kỹ lại đôi mắt của cha, cảm thấy đôi mắt nhỏ cười híp lại ấy của ông cũng sâu thẳm và huyền bí như bầu trời đêm vậy."
   },
   {
     "id": "L1-fib-022",
@@ -14977,8 +16836,27 @@ window.QUESTIONS = [
       "到"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "甚至": {
+        "pinyin": "shènzhì",
+        "meaningVi": "thậm chí"
+      },
+      "直到": {
+        "pinyin": "zhídào",
+        "meaningVi": "cho đến khi"
+      },
+      "一直": {
+        "pinyin": "yīzhí",
+        "meaningVi": "luôn luôn, liên tục, thẳng một mạch"
+      },
+      "到": {
+        "pinyin": "dào",
+        "meaningVi": "đến, tới; đạt được"
+      }
+    },
     "fullSentence": "当我苦思冥想，觉得小脑瓜子发涨的时候，父亲便会给予巧妙的提示，直到我得意地叫起来，他也“嘿嘿”地笑了。",
-    "pinyin": "dāng wǒ kǔ sī míng xiǎng， jué de xiǎo nǎo guā zi fā zhǎng de shí hòu， fù qīn biàn huì jǐ yǔ qiǎo miào de tí shì， zhí dào wǒ dé yì dì jiào qǐ lái， tā yě “ hēi hēi ” dì xiào le。"
+    "pinyin": "dāng wǒ kǔ sī míng xiǎng， jué de xiǎo nǎo guā zi fā zhǎng de shí hòu， fù qīn biàn huì jǐ yǔ qiǎo miào de tí shì， zhí dào wǒ dé yì dì jiào qǐ lái， tā yě “ hēi hēi ” dì xiào le。",
+    "translationVi": "Khi tôi vắt óc suy nghĩ, cảm thấy cái đầu nhỏ căng phồng lên, cha liền khéo léo gợi ý, cho đến khi tôi đắc ý reo lên, ông cũng cười \"hì hì\"."
   },
   {
     "id": "L1-fib-023",
@@ -14997,8 +16875,27 @@ window.QUESTIONS = [
       "打发"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "开发": {
+        "pinyin": "kāifā",
+        "meaningVi": "khai phá, phát triển"
+      },
+      "发现": {
+        "pinyin": "fāxiàn",
+        "meaningVi": "phát hiện"
+      },
+      "启发": {
+        "pinyin": "qǐfā",
+        "meaningVi": "gợi mở, khai sáng"
+      },
+      "打发": {
+        "pinyin": "dǎfa",
+        "meaningVi": "giết thời gian; sai bảo; đuổi khéo"
+      }
+    },
     "fullSentence": "我把这个谜语拿去考小伙伴们，把最后一句改成“镜子里有个小狗子”，也像父亲那样把眼睛一张一合地去启发他们。",
-    "pinyin": "wǒ bǎ zhè ge mí yǔ ná qù kǎo xiǎo huǒ bàn men， bǎ zuì hòu yī jù gǎi chéng “ jìng zi lǐ yǒu gè xiǎo gǒu zi ”， yě xiàng fù qīn nà yàng bǎ yǎn jīng yī zhāng yī hé dì qù qǐ fā tā men。"
+    "pinyin": "wǒ bǎ zhè ge mí yǔ ná qù kǎo xiǎo huǒ bàn men， bǎ zuì hòu yī jù gǎi chéng “ jìng zi lǐ yǒu gè xiǎo gǒu zi ”， yě xiàng fù qīn nà yàng bǎ yǎn jīng yī zhāng yī hé dì qù qǐ fā tā men。",
+    "translationVi": "Tôi đem câu đố này đi đố lũ bạn nhỏ, sửa câu cuối thành \"trong gương có một chú cún con\", cũng giống cha chớp mở mắt một cái để gợi ý cho chúng."
   },
   {
     "id": "L1-fib-024",
@@ -15017,8 +16914,27 @@ window.QUESTIONS = [
       "不能"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "不了": {
+        "pinyin": "bùliǎo",
+        "meaningVi": "không nổi, không thể xong (bổ ngữ khả năng)"
+      },
+      "不得": {
+        "pinyin": "bùdé",
+        "meaningVi": "không được phép, chẳng đặng"
+      },
+      "不行": {
+        "pinyin": "bùxíng",
+        "meaningVi": "không được; vô cùng, cực kỳ (sau 得)"
+      },
+      "不能": {
+        "pinyin": "bùnéng",
+        "meaningVi": "không thể"
+      }
+    },
     "fullSentence": "我忽然觉得委屈得不行，眼泪吧嗒吧嗒掉下来。",
-    "pinyin": "wǒ hū rán jué de wěi qū dé bù xíng， yǎn lèi bā dā bā dā diào xià lái。"
+    "pinyin": "wǒ hū rán jué de wěi qū dé bù xíng， yǎn lèi bā dā bā dā diào xià lái。",
+    "translationVi": "Tôi bỗng thấy tủi thân không chịu nổi, nước mắt cứ thế rơi lộp độp xuống."
   },
   {
     "id": "L1-fib-025",
@@ -15037,8 +16953,27 @@ window.QUESTIONS = [
       "再"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "反": {
+        "pinyin": "fǎn",
+        "meaningVi": "trái lại, ngược lại"
+      },
+      "又": {
+        "pinyin": "yòu",
+        "meaningVi": "lại, vừa... vừa..."
+      },
+      "还": {
+        "pinyin": "hái",
+        "meaningVi": "vẫn, còn"
+      },
+      "再": {
+        "pinyin": "zài",
+        "meaningVi": "lại, nữa, thêm lần nữa"
+      }
+    },
     "fullSentence": "一定是有一件东西你很喜欢，又不肯跟爸爸说，对不对？",
-    "pinyin": "yí dìng shì yǒu yī jiàn dōng xī nǐ hěn xǐ huān， yòu bù kěn gēn bà bà shuō， duì bú duì？"
+    "pinyin": "yí dìng shì yǒu yī jiàn dōng xī nǐ hěn xǐ huān， yòu bù kěn gēn bà bà shuō， duì bú duì？",
+    "translationVi": "Chắc chắn là có một món đồ con rất thích, nhưng lại không chịu nói với bố, đúng không nào?"
   },
   {
     "id": "L1-fib-026",
@@ -15057,8 +16992,27 @@ window.QUESTIONS = [
       "来"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "会": {
+        "pinyin": "huì",
+        "meaningVi": "biết, có thể, sẽ"
+      },
+      "中": {
+        "pinyin": "zhòng",
+        "meaningVi": "trúng, đoán trúng"
+      },
+      "出": {
+        "pinyin": "chū",
+        "meaningVi": "ra, thoát ra (bổ ngữ xu hướng/kết quả)"
+      },
+      "来": {
+        "pinyin": "lái",
+        "meaningVi": "đến, lại; được (bổ ngữ)"
+      }
+    },
     "fullSentence": "你猜不中的，也变不出来，这回得靠我自己。",
-    "pinyin": "nǐ cāi bù zhōng de， yě biàn bù chū lái， zhè huí dé kào wǒ zì jǐ。"
+    "pinyin": "nǐ cāi bù zhōng de， yě biàn bù chū lái， zhè huí dé kào wǒ zì jǐ。",
+    "translationVi": "Bố đoán không trúng đâu, cũng không biến ra được đâu, lần này phải tự con thôi."
   },
   {
     "id": "L1-fib-027",
@@ -15077,8 +17031,27 @@ window.QUESTIONS = [
       "尽"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "完": {
+        "pinyin": "wán",
+        "meaningVi": "xong, hết"
+      },
+      "透": {
+        "pinyin": "tòu",
+        "meaningVi": "thấu, triệt để, hoàn toàn"
+      },
+      "到": {
+        "pinyin": "dào",
+        "meaningVi": "đến, tới; đạt được"
+      },
+      "尽": {
+        "pinyin": "jìn",
+        "meaningVi": "hết, tận cùng"
+      }
+    },
     "fullSentence": "说不管他要什么，女儿都会想尽办法“变”出来的。",
-    "pinyin": "shuō bù guǎn tā yào shén me， nǚ ér dū huì xiǎng jǐn bàn fǎ “ biàn ” chū lái de。"
+    "pinyin": "shuō bù guǎn tā yào shén me， nǚ ér dū huì xiǎng jǐn bàn fǎ “ biàn ” chū lái de。",
+    "translationVi": "Nói rằng bất kể ông muốn thứ gì, con gái cũng sẽ nghĩ hết mọi cách để \"biến\" ra cho ông."
   },
   {
     "id": "L6-fib-001",
@@ -15097,8 +17070,27 @@ window.QUESTIONS = [
       "古怪"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "犹豫": {
+        "pinyin": "yóuyù",
+        "meaningVi": "do dự, lưỡng lự"
+      },
+      "奇怪": {
+        "pinyin": "qíguài",
+        "meaningVi": "kỳ lạ, lấy làm lạ"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "古怪": {
+        "pinyin": "gǔguài",
+        "meaningVi": "kỳ quặc, quái gở"
+      }
+    },
     "fullSentence": "他平时是个开朗活泼的人，最近忽然变得沉默寡言起来，大家都觉得有点奇怪。",
-    "pinyin": "tā píng shí shì gè kāi lǎng huó pō de rén， zuì jìn hū rán biàn dé chén mò guǎ yán qǐ lái， dà jiā dōu jué de yǒu diǎn qí guài。"
+    "pinyin": "tā píng shí shì gè kāi lǎng huó pō de rén， zuì jìn hū rán biàn dé chén mò guǎ yán qǐ lái， dà jiā dōu jué de yǒu diǎn qí guài。",
+    "translationVi": "Anh ấy bình thường là người cởi mở hoạt bát, gần đây bỗng nhiên trở nên ít nói hẳn đi, mọi người đều cảm thấy hơi kỳ lạ."
   },
   {
     "id": "L6-fib-002",
@@ -15117,8 +17109,27 @@ window.QUESTIONS = [
       "踌躇"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "约束": {
+        "pinyin": "yuēshù",
+        "meaningVi": "ràng buộc, hạn chế trong khuôn khổ"
+      },
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      },
+      "束缚": {
+        "pinyin": "shùfù",
+        "meaningVi": "trói buộc, gò bó"
+      },
+      "踌躇": {
+        "pinyin": "chóuchú",
+        "meaningVi": "do dự, trù trừ; đắc ý"
+      }
+    },
     "fullSentence": "在经济改革方面，我们不能让旧的观念束缚自己的手脚。",
-    "pinyin": "zài jīng jì gǎi gé fāng miàn， wǒ men bù néng ràng jiù de guān niàn shù fù zì jǐ de shǒu jiǎo。"
+    "pinyin": "zài jīng jì gǎi gé fāng miàn， wǒ men bù néng ràng jiù de guān niàn shù fù zì jǐ de shǒu jiǎo。",
+    "translationVi": "Trong công cuộc cải cách kinh tế, chúng ta không thể để những quan niệm cũ kỹ trói buộc tay chân mình."
   },
   {
     "id": "L6-fib-003",
@@ -15137,8 +17148,27 @@ window.QUESTIONS = [
       "古怪"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "犹豫": {
+        "pinyin": "yóuyù",
+        "meaningVi": "do dự, lưỡng lự"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "束缚": {
+        "pinyin": "shùfù",
+        "meaningVi": "trói buộc, gò bó"
+      },
+      "古怪": {
+        "pinyin": "gǔguài",
+        "meaningVi": "kỳ quặc, quái gở"
+      }
+    },
     "fullSentence": "这个假期小王打算去南方的一座名山旅游，但是，是去武夷山还是峨眉山，他还在犹豫不决。",
-    "pinyin": "zhè ge jià qī xiǎo wáng dǎ suàn qù nán fāng de yī zuò míng shān lǚ yóu， dàn shì， shì qù wǔ yí shān hái shì é méi shān， tā hái zài yóu yù bù jué。"
+    "pinyin": "zhè ge jià qī xiǎo wáng dǎ suàn qù nán fāng de yī zuò míng shān lǚ yóu， dàn shì， shì qù wǔ yí shān hái shì é méi shān， tā hái zài yóu yù bù jué。",
+    "translationVi": "Kỳ nghỉ này Tiểu Vương định đi du lịch một ngọn núi nổi tiếng ở miền Nam, nhưng nên đi núi Vũ Di hay núi Nga Mi thì cậu ấy vẫn còn đang do dự chưa quyết được."
   },
   {
     "id": "L6-fib-004",
@@ -15157,8 +17187,27 @@ window.QUESTIONS = [
       "懊恼"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      },
+      "奇怪": {
+        "pinyin": "qíguài",
+        "meaningVi": "kỳ lạ, lấy làm lạ"
+      },
+      "犹豫": {
+        "pinyin": "yóuyù",
+        "meaningVi": "do dự, lưỡng lự"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      }
+    },
     "fullSentence": "两年前我有一次出国留学的机会，但因为某些原因而放弃了，现在想起来很懊悔。",
-    "pinyin": "liǎng nián qián wǒ yǒu yī cì chū guó liú xué de jī huì， dàn yīn wèi mǒu xiē yuán yīn ér fàng qì le， xiàn zài xiǎng qǐ lái hěn ào huǐ。"
+    "pinyin": "liǎng nián qián wǒ yǒu yī cì chū guó liú xué de jī huì， dàn yīn wèi mǒu xiē yuán yīn ér fàng qì le， xiàn zài xiǎng qǐ lái hěn ào huǐ。",
+    "translationVi": "Hai năm trước tôi từng có một cơ hội đi du học nước ngoài, nhưng vì một số lý do mà từ bỏ, giờ nghĩ lại thấy rất hối hận."
   },
   {
     "id": "L6-fib-005",
@@ -15177,8 +17226,27 @@ window.QUESTIONS = [
       "奇怪"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "踌躇": {
+        "pinyin": "chóuchú",
+        "meaningVi": "do dự, trù trừ; đắc ý"
+      },
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      },
+      "束缚": {
+        "pinyin": "shùfù",
+        "meaningVi": "trói buộc, gò bó"
+      },
+      "奇怪": {
+        "pinyin": "qíguài",
+        "meaningVi": "kỳ lạ, lấy làm lạ"
+      }
+    },
     "fullSentence": "今天我和同屋在路上遇到小娜，我发现同屋的表情有些奇怪。",
-    "pinyin": "jīn tiān wǒ hé tóng wū zài lù shàng yù dào xiǎo nà， wǒ fā xiàn tóng wū de biǎo qíng yǒu xiē qí guài。"
+    "pinyin": "jīn tiān wǒ hé tóng wū zài lù shàng yù dào xiǎo nà， wǒ fā xiàn tóng wū de biǎo qíng yǒu xiē qí guài。",
+    "translationVi": "Hôm nay tôi và bạn cùng phòng gặp Tiểu Na trên đường, tôi phát hiện sắc mặt bạn cùng phòng có chút kỳ lạ."
   },
   {
     "id": "L6-fib-006",
@@ -15197,8 +17265,27 @@ window.QUESTIONS = [
       "犹豫"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "古怪": {
+        "pinyin": "gǔguài",
+        "meaningVi": "kỳ quặc, quái gở"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "约束": {
+        "pinyin": "yuēshù",
+        "meaningVi": "ràng buộc, hạn chế trong khuôn khổ"
+      },
+      "犹豫": {
+        "pinyin": "yóuyù",
+        "meaningVi": "do dự, lưỡng lự"
+      }
+    },
     "fullSentence": "时间都快到了，他还是犹豫着拿不定主意，真让人着急。",
-    "pinyin": "shí jiān dōu kuài dào le， tā hái shì yóu yù zhe ná bù dìng zhǔ yì， zhēn ràng rén zháo jí。"
+    "pinyin": "shí jiān dōu kuài dào le， tā hái shì yóu yù zhe ná bù dìng zhǔ yì， zhēn ràng rén zháo jí。",
+    "translationVi": "Sắp hết giờ rồi mà anh ta vẫn cứ lưỡng lự chưa quyết định nổi, thật khiến người ta sốt ruột."
   },
   {
     "id": "L6-fib-007",
@@ -15217,8 +17304,27 @@ window.QUESTIONS = [
       "懊悔"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "古怪": {
+        "pinyin": "gǔguài",
+        "meaningVi": "kỳ quặc, quái gở"
+      },
+      "踌躇": {
+        "pinyin": "chóuchú",
+        "meaningVi": "do dự, trù trừ; đắc ý"
+      },
+      "犹豫": {
+        "pinyin": "yóuyù",
+        "meaningVi": "do dự, lưỡng lự"
+      },
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      }
+    },
     "fullSentence": "他终于拿到了博士学位，一副踌躇满志的样子。",
-    "pinyin": "tā zhōng yú ná dào le bó shì xué wèi， yī fù chóu chú mǎn zhì de yàng zi。"
+    "pinyin": "tā zhōng yú ná dào le bó shì xué wèi， yī fù chóu chú mǎn zhì de yàng zi。",
+    "translationVi": "Anh ấy cuối cùng cũng lấy được học vị tiến sĩ, trông dáng vẻ vô cùng đắc ý mãn nguyện."
   },
   {
     "id": "L6-fib-008",
@@ -15237,8 +17343,27 @@ window.QUESTIONS = [
       "约束"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "束缚": {
+        "pinyin": "shùfù",
+        "meaningVi": "trói buộc, gò bó"
+      },
+      "奇怪": {
+        "pinyin": "qíguài",
+        "meaningVi": "kỳ lạ, lấy làm lạ"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "约束": {
+        "pinyin": "yuēshù",
+        "meaningVi": "ràng buộc, hạn chế trong khuôn khổ"
+      }
+    },
     "fullSentence": "这些歹徒进屋后，把我们的身体束缚起来，然后就开始抢劫财物。",
-    "pinyin": "zhè xiē dǎi tú jìn wū hòu， bǎ wǒ men de shēn tǐ shù fù qǐ lái， rán hòu jiù kāi shǐ qiǎng jié cái wù。"
+    "pinyin": "zhè xiē dǎi tú jìn wū hòu， bǎ wǒ men de shēn tǐ shù fù qǐ lái， rán hòu jiù kāi shǐ qiǎng jié cái wù。",
+    "translationVi": "Lũ côn đồ đó sau khi vào nhà liền trói chặt cơ thể chúng tôi lại, rồi bắt đầu cướp bóc tài sản."
   },
   {
     "id": "L6-fib-009",
@@ -15257,8 +17382,27 @@ window.QUESTIONS = [
       "犹豫"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      },
+      "约束": {
+        "pinyin": "yuēshù",
+        "meaningVi": "ràng buộc, hạn chế trong khuôn khổ"
+      },
+      "束缚": {
+        "pinyin": "shùfù",
+        "meaningVi": "trói buộc, gò bó"
+      },
+      "犹豫": {
+        "pinyin": "yóuyù",
+        "meaningVi": "do dự, lưỡng lự"
+      }
+    },
     "fullSentence": "每个学校都有一些约束学生的规章制度，这对孩子来说有好处。",
-    "pinyin": "měi gè xué xiào dōu yǒu yī xiē yuē shù xué shēng de guī zhāng zhì dù， zhè duì hái zi lái shuō yǒu hǎo chù。"
+    "pinyin": "měi gè xué xiào dōu yǒu yī xiē yuē shù xué shēng de guī zhāng zhì dù， zhè duì hái zi lái shuō yǒu hǎo chù。",
+    "translationVi": "Trường học nào cũng có một số quy chế nội quy để ràng buộc học sinh, điều này có lợi cho con trẻ."
   },
   {
     "id": "L6-fib-010",
@@ -15277,8 +17421,27 @@ window.QUESTIONS = [
       "奇怪"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "古怪": {
+        "pinyin": "gǔguài",
+        "meaningVi": "kỳ quặc, quái gở"
+      },
+      "束缚": {
+        "pinyin": "shùfù",
+        "meaningVi": "trói buộc, gò bó"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "奇怪": {
+        "pinyin": "qíguài",
+        "meaningVi": "kỳ lạ, lấy làm lạ"
+      }
+    },
     "fullSentence": "电影里的那个外星人样子非常古怪，脑袋比身体还要大，看起来有些吓人。",
-    "pinyin": "diàn yǐng lǐ de nà ge wài xīng rén yàng zi fēi cháng gǔ guài， nǎo dài bǐ shēn tǐ hái yào dà， kàn qǐ lái yǒu xiē xià rén。"
+    "pinyin": "diàn yǐng lǐ de nà ge wài xīng rén yàng zi fēi cháng gǔ guài， nǎo dài bǐ shēn tǐ hái yào dà， kàn qǐ lái yǒu xiē xià rén。",
+    "translationVi": "Người ngoài hành tinh trong phim có bộ dạng vô cùng kỳ quái, đầu còn to hơn cả thân mình, trông hơi đáng sợ."
   },
   {
     "id": "L6-fib-011",
@@ -15297,8 +17460,27 @@ window.QUESTIONS = [
       "奇怪"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      },
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "踌躇": {
+        "pinyin": "chóuchú",
+        "meaningVi": "do dự, trù trừ; đắc ý"
+      },
+      "奇怪": {
+        "pinyin": "qíguài",
+        "meaningVi": "kỳ lạ, lấy làm lạ"
+      }
+    },
     "fullSentence": "我小时候不懂事，嘲笑过一个身体有残疾的同学，现在想起来懊悔不已。",
-    "pinyin": "wǒ xiǎo shí hòu bù dǒng shì， cháo xiào guò yí gè shēn tǐ yǒu cán jí de tóng xué， xiàn zài xiǎng qǐ lái ào huǐ bù yǐ。"
+    "pinyin": "wǒ xiǎo shí hòu bù dǒng shì， cháo xiào guò yí gè shēn tǐ yǒu cán jí de tóng xué， xiàn zài xiǎng qǐ lái ào huǐ bù yǐ。",
+    "translationVi": "Hồi nhỏ tôi không hiểu chuyện, từng chế giễu một bạn học bị khuyết tật cơ thể, giờ nghĩ lại thấy hối hận khôn nguôi."
   },
   {
     "id": "L6-fib-012",
@@ -15317,8 +17499,27 @@ window.QUESTIONS = [
       "约束"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "懊恼": {
+        "pinyin": "àonǎo",
+        "meaningVi": "phiền muộn, bực bội"
+      },
+      "懊悔": {
+        "pinyin": "àohuǐ",
+        "meaningVi": "hối hận, ăn năn"
+      },
+      "古怪": {
+        "pinyin": "gǔguài",
+        "meaningVi": "kỳ quặc, quái gở"
+      },
+      "约束": {
+        "pinyin": "yuēshù",
+        "meaningVi": "ràng buộc, hạn chế trong khuôn khổ"
+      }
+    },
     "fullSentence": "由于自己不小心，把一些重要的证件都弄丢了，小张心里懊恼极了。",
-    "pinyin": "yóu yú zì jǐ bù xiǎo xīn， bǎ yī xiē zhòng yào de zhèng jiàn dōu nòng diū le， xiǎo zhāng xīn lǐ ào nǎo jí le。"
+    "pinyin": "yóu yú zì jǐ bù xiǎo xīn， bǎ yī xiē zhòng yào de zhèng jiàn dōu nòng diū le， xiǎo zhāng xīn lǐ ào nǎo jí le。",
+    "translationVi": "Do bất cẩn làm mất hết mấy giấy tờ quan trọng, trong lòng Tiểu Trương bực bội vô cùng."
   },
   {
     "id": "L6-fib-013",
@@ -15337,8 +17538,27 @@ window.QUESTIONS = [
       "浓重"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "浓郁": {
+        "pinyin": "nóngyù",
+        "meaningVi": "nồng nàn, thơm ngát (hương thơm, phong vị)"
+      },
+      "浓厚": {
+        "pinyin": "nónghòu",
+        "meaningVi": "đậm đà, nồng đậm, sâu sắc"
+      },
+      "浓烈": {
+        "pinyin": "nóngliè",
+        "meaningVi": "nồng nàn, mãnh liệt"
+      },
+      "浓重": {
+        "pinyin": "nóngzhòng",
+        "meaningVi": "đậm đặc, nặng (giọng địa phương, màu sắc)"
+      }
+    },
     "fullSentence": "他是四川人，说普通话时四川口音很浓重。",
-    "pinyin": "tā shì sì chuān rén， shuō pǔ tōng huà shí sì chuān kǒu yīn hěn nóng zhòng。"
+    "pinyin": "tā shì sì chuān rén， shuō pǔ tōng huà shí sì chuān kǒu yīn hěn nóng zhòng。",
+    "translationVi": "Anh ấy là người Tứ Xuyên, khi nói tiếng phổ thông giọng Tứ Xuyên rất nặng."
   },
   {
     "id": "L6-fib-014",
@@ -15357,8 +17577,27 @@ window.QUESTIONS = [
       "省"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "废": {
+        "pinyin": "fèi",
+        "meaningVi": "bỏ đi, phế bỏ"
+      },
+      "除": {
+        "pinyin": "chú",
+        "meaningVi": "trừ bỏ, loại trừ"
+      },
+      "免": {
+        "pinyin": "miǎn",
+        "meaningVi": "miễn, bỏ đi"
+      },
+      "省": {
+        "pinyin": "shěng",
+        "meaningVi": "tiết kiệm, bớt, đỡ phải"
+      }
+    },
     "fullSentence": "咱们俩是好朋友，这个忙我一定帮，但请我吃饭就免了吧。",
-    "pinyin": "zán men liǎ shì hǎo péng yǒu， zhè ge máng wǒ yí dìng bāng， dàn qǐng wǒ chī fàn jiù miǎn le ba。"
+    "pinyin": "zán men liǎ shì hǎo péng yǒu， zhè ge máng wǒ yí dìng bāng， dàn qǐng wǒ chī fàn jiù miǎn le ba。",
+    "translationVi": "Hai chúng ta là bạn thân, việc này tôi nhất định giúp, còn chuyện mời tôi đi ăn thì thôi bỏ qua đi nhé."
   },
   {
     "id": "L6-fib-015",
@@ -15377,8 +17616,27 @@ window.QUESTIONS = [
       "尝试"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "测试": {
+        "pinyin": "cèshì",
+        "meaningVi": "kiểm tra, trắc nghiệm, đo thử"
+      },
+      "试验": {
+        "pinyin": "shìyàn",
+        "meaningVi": "thí nghiệm, thử nghiệm"
+      },
+      "试行": {
+        "pinyin": "shìxíng",
+        "meaningVi": "áp dụng thử, thi hành thử"
+      },
+      "尝试": {
+        "pinyin": "chángshì",
+        "meaningVi": "thử, thử nghiệm"
+      }
+    },
     "fullSentence": "他是个好奇心非常强的人，什么新鲜事儿都想尝试一下。",
-    "pinyin": "tā shì gè hào qí xīn fēi cháng qiáng de rén， shén me xīn xiān shì ér dōu xiǎng cháng shì yī xià。"
+    "pinyin": "tā shì gè hào qí xīn fēi cháng qiáng de rén， shén me xīn xiān shì ér dōu xiǎng cháng shì yī xià。",
+    "translationVi": "Cậu ấy là người có tính hiếu kỳ rất mạnh, chuyện gì mới mẻ cũng muốn thử sức một chút."
   },
   {
     "id": "L6-fib-016",
@@ -15397,8 +17655,27 @@ window.QUESTIONS = [
       "隔绝"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "间隔": {
+        "pinyin": "jiàngé",
+        "meaningVi": "khoảng cách, giãn cách"
+      },
+      "隔离": {
+        "pinyin": "gélí",
+        "meaningVi": "cách ly"
+      },
+      "隔断": {
+        "pinyin": "géduàn",
+        "meaningVi": "ngăn cách, cắt đứt"
+      },
+      "隔绝": {
+        "pinyin": "géjué",
+        "meaningVi": "cách biệt, cắt đứt liên lạc"
+      }
+    },
     "fullSentence": "在那次战争中，全村人都逃进了深山里，过起了与世隔绝的生活。",
-    "pinyin": "zài nà cì zhàn zhēng zhōng， quán cūn rén dōu táo jìn le shēn shān lǐ， guò qǐ le yǔ shì gé jué de shēng huó。"
+    "pinyin": "zài nà cì zhàn zhēng zhōng， quán cūn rén dōu táo jìn le shēn shān lǐ， guò qǐ le yǔ shì gé jué de shēng huó。",
+    "translationVi": "Trong cuộc chiến tranh đó, cả làng đều trốn vào rừng sâu, sống cuộc sống tách biệt hoàn toàn với thế giới bên ngoài."
   },
   {
     "id": "L6-fib-017",
@@ -15417,8 +17694,27 @@ window.QUESTIONS = [
       "页"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "段": {
+        "pinyin": "duàn",
+        "meaningVi": "đoạn, khúc, quãng"
+      },
+      "帧": {
+        "pinyin": "zhēn",
+        "meaningVi": "bức, tấm (lượng từ cho tranh, ảnh)"
+      },
+      "篇": {
+        "pinyin": "piān",
+        "meaningVi": "bài, thiên (lượng từ cho bài viết)"
+      },
+      "页": {
+        "pinyin": "yè",
+        "meaningVi": "trang (sách, giấy)"
+      }
+    },
     "fullSentence": "这帧照片上的人就是我的爷爷奶奶。",
-    "pinyin": "zhè zhēn zhào piān shàng de rén jiù shì wǒ de yé yé nǎi nǎi。"
+    "pinyin": "zhè zhēn zhào piān shàng de rén jiù shì wǒ de yé yé nǎi nǎi。",
+    "translationVi": "Người trong bức ảnh này chính là ông bà nội của tôi."
   },
   {
     "id": "L6-fib-018",
@@ -15437,8 +17733,27 @@ window.QUESTIONS = [
       "灵敏"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "敏捷": {
+        "pinyin": "mǐnjié",
+        "meaningVi": "nhanh nhẹn, lanh lợi (động tác, tư duy)"
+      },
+      "敏感": {
+        "pinyin": "mǐngǎn",
+        "meaningVi": "nhạy cảm"
+      },
+      "敏锐": {
+        "pinyin": "mǐnruì",
+        "meaningVi": "sắc bén, nhạy bén (ánh mắt, trực giác)"
+      },
+      "灵敏": {
+        "pinyin": "língmǐn",
+        "meaningVi": "nhạy bén, tinh nhạy (máy móc, giác quan)"
+      }
+    },
     "fullSentence": "我这个人有个特点，就是对别人的情绪变化非常敏感。",
-    "pinyin": "wǒ zhè ge rén yǒu gè tè diǎn， jiù shì duì bié rén de qíng xù biàn huà fēi cháng mǐn gǎn。"
+    "pinyin": "wǒ zhè ge rén yǒu gè tè diǎn， jiù shì duì bié rén de qíng xù biàn huà fēi cháng mǐn gǎn。",
+    "translationVi": "Tôi có một đặc điểm là rất nhạy cảm với sự thay đổi cảm xúc của người khác."
   },
   {
     "id": "L6-fib-019",
@@ -15457,8 +17772,27 @@ window.QUESTIONS = [
       "眼色"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "气色": {
+        "pinyin": "qìsè",
+        "meaningVi": "khí sắc, sắc diện"
+      },
+      "神色": {
+        "pinyin": "shénsè",
+        "meaningVi": "thần sắc, vẻ mặt"
+      },
+      "脸色": {
+        "pinyin": "liǎnsè",
+        "meaningVi": "sắc mặt, nét mặt"
+      },
+      "眼色": {
+        "pinyin": "yǎnsè",
+        "meaningVi": "ánh mắt ra hiệu, sắc mặt"
+      }
+    },
     "fullSentence": "他向我们使了一个眼色，大家都心领神会地各自走开了。",
-    "pinyin": "tā xiàng wǒ men shǐ le yí gè yǎn sè， dà jiā dōu xīn lǐng shén huì dì gè zì zǒu kāi le。"
+    "pinyin": "tā xiàng wǒ men shǐ le yí gè yǎn sè， dà jiā dōu xīn lǐng shén huì dì gè zì zǒu kāi le。",
+    "translationVi": "Anh ấy nháy mắt ra hiệu cho chúng tôi một cái, mọi người đều hiểu ý rồi tự tản ra mỗi người một ngả."
   },
   {
     "id": "L6-fib-020",
@@ -15477,8 +17811,27 @@ window.QUESTIONS = [
       "显现"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "显露": {
+        "pinyin": "xiǎnlù",
+        "meaningVi": "bộc lộ, lộ ra"
+      },
+      "显示": {
+        "pinyin": "xiǎnshì",
+        "meaningVi": "hiển thị, tỏ rõ"
+      },
+      "显得": {
+        "pinyin": "xiǎnde",
+        "meaningVi": "trông có vẻ, tỏ ra"
+      },
+      "显现": {
+        "pinyin": "xiǎnxiàn",
+        "meaningVi": "hiện ra, lộ rõ"
+      }
+    },
     "fullSentence": "从他脸上显露出来的表情就可以知道，今天的事情成功了。",
-    "pinyin": "cóng tā liǎn shàng xiǎn lù chū lái de biǎo qíng jiù kě yǐ zhī dào， jīn tiān de shì qíng chéng gōng le。"
+    "pinyin": "cóng tā liǎn shàng xiǎn lù chū lái de biǎo qíng jiù kě yǐ zhī dào， jīn tiān de shì qíng chéng gōng le。",
+    "translationVi": "Nhìn vẻ mặt lộ rõ trên khuôn mặt anh ấy là có thể biết ngay chuyện hôm nay đã thành công rồi."
   },
   {
     "id": "L7-fib-001",
@@ -15497,8 +17850,27 @@ window.QUESTIONS = [
       "历程"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "过程": {
+        "pinyin": "guòchéng",
+        "meaningVi": "quá trình"
+      },
+      "屈服": {
+        "pinyin": "qūfú",
+        "meaningVi": "khuất phục, chịu thua"
+      },
+      "摸索": {
+        "pinyin": "mōsuǒ",
+        "meaningVi": "mò mẫm, tìm tòi"
+      },
+      "历程": {
+        "pinyin": "lìchéng",
+        "meaningVi": "chặng đường, quá trình trải qua"
+      }
+    },
     "fullSentence": "同学们从四面八方走到一起来，都有一个互相认识、互相了解的过程。",
-    "pinyin": "tóng xué men cóng sì miàn bā fāng zǒu dào yì qǐ lái， dōu yǒu yí gè hù xiāng rèn shí、 hù xiāng liǎo jiě de guò chéng。"
+    "pinyin": "tóng xué men cóng sì miàn bā fāng zǒu dào yì qǐ lái， dōu yǒu yí gè hù xiāng rèn shí、 hù xiāng liǎo jiě de guò chéng。",
+    "translationVi": "Các bạn học từ bốn phương tụ họp lại với nhau, đều cần có một quá trình làm quen và thấu hiểu lẫn nhau."
   },
   {
     "id": "L7-fib-002",
@@ -15517,8 +17889,27 @@ window.QUESTIONS = [
       "险峻"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "探索": {
+        "pinyin": "tànsuǒ",
+        "meaningVi": "khám phá, tìm tòi (bí ẩn, quy luật)"
+      },
+      "险恶": {
+        "pinyin": "xiǎn'è",
+        "meaningVi": "hiểm ác, nguy kịch, cực kỳ nguy hiểm"
+      },
+      "服从": {
+        "pinyin": "fúcóng",
+        "meaningVi": "phục tùng, nghe theo (mệnh lệnh, sắp xếp)"
+      },
+      "险峻": {
+        "pinyin": "xiǎnjùn",
+        "meaningVi": "hiểm trở, cao dốc"
+      }
+    },
     "fullSentence": "我喜欢险峻的高山，也喜欢平坦的草地。",
-    "pinyin": "wǒ xǐ huān xiǎn jùn de gāo shān， yě xǐ huān píng tǎn de cǎo dì。"
+    "pinyin": "wǒ xǐ huān xiǎn jùn de gāo shān， yě xǐ huān píng tǎn de cǎo dì。",
+    "translationVi": "Tôi thích những ngọn núi cao hiểm trở, và cũng thích những thảo nguyên bằng phẳng."
   },
   {
     "id": "L7-fib-003",
@@ -15537,8 +17928,27 @@ window.QUESTIONS = [
       "服从"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "屈服": {
+        "pinyin": "qūfú",
+        "meaningVi": "khuất phục, chịu thua"
+      },
+      "过程": {
+        "pinyin": "guòchéng",
+        "meaningVi": "quá trình"
+      },
+      "探索": {
+        "pinyin": "tànsuǒ",
+        "meaningVi": "khám phá, tìm tòi (bí ẩn, quy luật)"
+      },
+      "服从": {
+        "pinyin": "fúcóng",
+        "meaningVi": "phục tùng, nghe theo (mệnh lệnh, sắp xếp)"
+      }
+    },
     "fullSentence": "所有参与这次行动的人都必须服从总指挥部的指挥。",
-    "pinyin": "suǒ yǒu cān yù zhè cì xíng dòng de rén dōu bì xū fú cóng zǒng zhǐ huī bù de zhǐ huī。"
+    "pinyin": "suǒ yǒu cān yù zhè cì xíng dòng de rén dōu bì xū fú cóng zǒng zhǐ huī bù de zhǐ huī。",
+    "translationVi": "Tất cả những người tham gia hành động lần này đều bắt buộc phải phục tùng sự chỉ huy của Tổng chỉ huy bộ."
   },
   {
     "id": "L7-fib-004",
@@ -15557,8 +17967,27 @@ window.QUESTIONS = [
       "历程"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "探索": {
+        "pinyin": "tànsuǒ",
+        "meaningVi": "khám phá, tìm tòi (bí ẩn, quy luật)"
+      },
+      "险峻": {
+        "pinyin": "xiǎnjùn",
+        "meaningVi": "hiểm trở, cao dốc"
+      },
+      "摸索": {
+        "pinyin": "mōsuǒ",
+        "meaningVi": "mò mẫm, tìm tòi"
+      },
+      "历程": {
+        "pinyin": "lìchéng",
+        "meaningVi": "chặng đường, quá trình trải qua"
+      }
+    },
     "fullSentence": "你想，我们经过这许多年的摸索，到现在才总结出一点经验。",
-    "pinyin": "nǐ xiǎng， wǒ men jīng guò zhè xǔ duō nián de mō suǒ， dào xiàn zài cái zǒng jié chū yì diǎn jīng yàn。"
+    "pinyin": "nǐ xiǎng， wǒ men jīng guò zhè xǔ duō nián de mō suǒ， dào xiàn zài cái zǒng jié chū yì diǎn jīng yàn。",
+    "translationVi": "Bạn nghĩ xem, chúng tôi trải qua ngần ấy năm tự mày mò, đến tận bây giờ mới đúc kết được chút kinh nghiệm."
   },
   {
     "id": "L7-fib-005",
@@ -15577,8 +18006,27 @@ window.QUESTIONS = [
       "险恶"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "服从": {
+        "pinyin": "fúcóng",
+        "meaningVi": "phục tùng, nghe theo (mệnh lệnh, sắp xếp)"
+      },
+      "摸索": {
+        "pinyin": "mōsuǒ",
+        "meaningVi": "mò mẫm, tìm tòi"
+      },
+      "探索": {
+        "pinyin": "tànsuǒ",
+        "meaningVi": "khám phá, tìm tòi (bí ẩn, quy luật)"
+      },
+      "险恶": {
+        "pinyin": "xiǎn'è",
+        "meaningVi": "hiểm ác, nguy kịch, cực kỳ nguy hiểm"
+      }
+    },
     "fullSentence": "这个名为“看世界”的节目引导孩子们探索大千世界的奥秘。",
-    "pinyin": "zhè ge míng wèi “ kàn shì jiè ” de jié mù yǐn dǎo hái zi men tàn suǒ dà qiān shì jiè de ào mì。"
+    "pinyin": "zhè ge míng wèi “ kàn shì jiè ” de jié mù yǐn dǎo hái zi men tàn suǒ dà qiān shì jiè de ào mì。",
+    "translationVi": "Chương trình mang tên \"Ngắm nhìn thế giới\" này dẫn dắt trẻ em khám phá những điều bí ẩn của thế giới rộng lớn."
   },
   {
     "id": "L7-fib-006",
@@ -15597,8 +18045,27 @@ window.QUESTIONS = [
       "摸索"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "历程": {
+        "pinyin": "lìchéng",
+        "meaningVi": "chặng đường, quá trình trải qua"
+      },
+      "过程": {
+        "pinyin": "guòchéng",
+        "meaningVi": "quá trình"
+      },
+      "险峻": {
+        "pinyin": "xiǎnjùn",
+        "meaningVi": "hiểm trở, cao dốc"
+      },
+      "摸索": {
+        "pinyin": "mōsuǒ",
+        "meaningVi": "mò mẫm, tìm tòi"
+      }
+    },
     "fullSentence": "这些老兵谁也忘不了几十年前共同走过的那段艰苦的战斗历程。",
-    "pinyin": "zhè xiē lǎo bīng shuí yě wàng bù liǎo jǐ shí nián qián gòng tóng zǒu guò de nà duàn jiān kǔ de zhàn dòu lì chéng。"
+    "pinyin": "zhè xiē lǎo bīng shuí yě wàng bù liǎo jǐ shí nián qián gòng tóng zǒu guò de nà duàn jiān kǔ de zhàn dòu lì chéng。",
+    "translationVi": "Những người lính già ấy không ai quên nổi chặng đường chiến đấu gian khổ từng cùng nhau đi qua mấy chục năm về trước."
   },
   {
     "id": "L7-fib-007",
@@ -15617,8 +18084,27 @@ window.QUESTIONS = [
       "历程"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "服从": {
+        "pinyin": "fúcóng",
+        "meaningVi": "phục tùng, nghe theo (mệnh lệnh, sắp xếp)"
+      },
+      "屈服": {
+        "pinyin": "qūfú",
+        "meaningVi": "khuất phục, chịu thua"
+      },
+      "险恶": {
+        "pinyin": "xiǎn'è",
+        "meaningVi": "hiểm ác, nguy kịch, cực kỳ nguy hiểm"
+      },
+      "历程": {
+        "pinyin": "lìchéng",
+        "meaningVi": "chặng đường, quá trình trải qua"
+      }
+    },
     "fullSentence": "他屈服于外界的压力，放弃了自己的计划。",
-    "pinyin": "tā qū fú yú wài jiè de yā lì， fàng qì le zì jǐ de jì huà。"
+    "pinyin": "tā qū fú yú wài jiè de yā lì， fàng qì le zì jǐ de jì huà。",
+    "translationVi": "Anh ấy đã khuất phục trước áp lực từ bên ngoài, từ bỏ kế hoạch của mình."
   },
   {
     "id": "L7-fib-008",
@@ -15637,8 +18123,27 @@ window.QUESTIONS = [
       "屈服"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "险恶": {
+        "pinyin": "xiǎn'è",
+        "meaningVi": "hiểm ác, nguy kịch, cực kỳ nguy hiểm"
+      },
+      "险峻": {
+        "pinyin": "xiǎnjùn",
+        "meaningVi": "hiểm trở, cao dốc"
+      },
+      "过程": {
+        "pinyin": "guòchéng",
+        "meaningVi": "quá trình"
+      },
+      "屈服": {
+        "pinyin": "qūfú",
+        "meaningVi": "khuất phục, chịu thua"
+      }
+    },
     "fullSentence": "她现在的处境十分险恶，我们必须想尽一切办法把她救出来。",
-    "pinyin": "tā xiàn zài de chǔ jìng shí fēn xiǎn è， wǒ men bì xū xiǎng jǐn yī qiè bàn fǎ bǎ tā jiù chū lái。"
+    "pinyin": "tā xiàn zài de chǔ jìng shí fēn xiǎn è， wǒ men bì xū xiǎng jǐn yī qiè bàn fǎ bǎ tā jiù chū lái。",
+    "translationVi": "Tình cảnh của cô ấy hiện giờ vô cùng nguy hiểm, chúng ta phải nghĩ hết mọi cách để cứu cô ấy ra."
   },
   {
     "id": "L7-fib-009",
@@ -15657,8 +18162,27 @@ window.QUESTIONS = [
       "有"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "怀": {
+        "pinyin": "huái",
+        "meaningVi": "ôm ấp, mang trong lòng"
+      },
+      "找": {
+        "pinyin": "zhǎo",
+        "meaningVi": "tìm, kiếm"
+      },
+      "带": {
+        "pinyin": "dài",
+        "meaningVi": "mang theo, dẫn dắt"
+      },
+      "有": {
+        "pinyin": "yǒu",
+        "meaningVi": "có"
+      }
+    },
     "fullSentence": "四个人怀着不同的目的，一起出发了。",
-    "pinyin": "sì gè rén huái zhe bù tóng de mù dì， yì qǐ chū fā le。"
+    "pinyin": "sì gè rén huái zhe bù tóng de mù dì， yì qǐ chū fā le。",
+    "translationVi": "Bốn người ôm ấp những mục đích khác nhau, cùng nhau lên đường."
   },
   {
     "id": "L7-fib-010",
@@ -15677,8 +18201,27 @@ window.QUESTIONS = [
       "还"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "再": {
+        "pinyin": "zài",
+        "meaningVi": "lại, nữa, thêm lần nữa"
+      },
+      "越": {
+        "pinyin": "yuè",
+        "meaningVi": "vượt qua; càng"
+      },
+      "更": {
+        "pinyin": "gèng",
+        "meaningVi": "càng, hơn nữa"
+      },
+      "还": {
+        "pinyin": "hái",
+        "meaningVi": "vẫn, còn"
+      }
+    },
     "fullSentence": "东边路西边路南边路，五里铺七里铺十里铺，他们行一步盼一步更艰难一步。",
-    "pinyin": "dōng biān lù xī biān lù nán biān lù， wǔ lǐ pù qī lǐ pù shí lǐ pù， tā men xíng yī bù pàn yī bù gèng jiān nán yī bù。"
+    "pinyin": "dōng biān lù xī biān lù nán biān lù， wǔ lǐ pù qī lǐ pù shí lǐ pù， tā men xíng yī bù pàn yī bù gèng jiān nán yī bù。",
+    "translationVi": "Đường phía đông đường phía tây đường phía nam, trạm năm dặm trạm bảy dặm trạm mười dặm, họ bước một bước mong một bước lại càng gian nan thêm một bước."
   },
   {
     "id": "L7-fib-011",
@@ -15697,8 +18240,27 @@ window.QUESTIONS = [
       "啼"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "喊": {
+        "pinyin": "hǎn",
+        "meaningVi": "hét, gọi to"
+      },
+      "叮": {
+        "pinyin": "dīng",
+        "meaningVi": "đốt, chích (muỗi, côn trùng)"
+      },
+      "咬": {
+        "pinyin": "yǎo",
+        "meaningVi": "cắn"
+      },
+      "啼": {
+        "pinyin": "tí",
+        "meaningVi": "hú, hót, kêu (vượn, chim)"
+      }
+    },
     "fullSentence": "荆棘布道，密林蔽日，猿啼狼啸……",
-    "pinyin": "jīng jí bù dào， mì lín bì rì， yuán tí láng xiào ……"
+    "pinyin": "jīng jí bù dào， mì lín bì rì， yuán tí láng xiào ……",
+    "translationVi": "Gai góc giăng kín lối, rừng rậm che khuất mặt trời, vượn hú sói tru…"
   },
   {
     "id": "L7-fib-012",
@@ -15717,8 +18279,27 @@ window.QUESTIONS = [
       "克服"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "征服": {
+        "pinyin": "zhēngfú",
+        "meaningVi": "chinh phục"
+      },
+      "服从": {
+        "pinyin": "fúcóng",
+        "meaningVi": "phục tùng, nghe theo (mệnh lệnh, sắp xếp)"
+      },
+      "屈服": {
+        "pinyin": "qūfú",
+        "meaningVi": "khuất phục, chịu thua"
+      },
+      "克服": {
+        "pinyin": "kèfú",
+        "meaningVi": "khắc phục"
+      }
+    },
     "fullSentence": "……他们没有害怕屈服。",
-    "pinyin": "…… tā men méi yǒu hài pà qū fú。"
+    "pinyin": "…… tā men méi yǒu hài pà qū fú。",
+    "translationVi": "…họ không hề sợ hãi hay khuất phục."
   },
   {
     "id": "L7-fib-013",
@@ -15737,8 +18318,27 @@ window.QUESTIONS = [
       "奔"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "迈": {
+        "pinyin": "mài",
+        "meaningVi": "bước, sải bước"
+      },
+      "走": {
+        "pinyin": "zǒu",
+        "meaningVi": "đi, bước đi"
+      },
+      "跨": {
+        "pinyin": "kuà",
+        "meaningVi": "bước qua, vượt qua"
+      },
+      "奔": {
+        "pinyin": "bēn",
+        "meaningVi": "chạy nhanh, lao tới"
+      }
+    },
     "fullSentence": "他们总迈着匆匆的脚步。",
-    "pinyin": "tā men zǒng mài zhe cōng cōng de jiǎo bù。"
+    "pinyin": "tā men zǒng mài zhe cōng cōng de jiǎo bù。",
+    "translationVi": "Họ luôn sải những bước chân vội vã."
   },
   {
     "id": "L7-fib-014",
@@ -15757,8 +18357,27 @@ window.QUESTIONS = [
       "暖和"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "温暖": {
+        "pinyin": "wēnnuǎn",
+        "meaningVi": "ấm áp"
+      },
+      "温和": {
+        "pinyin": "wēnhé",
+        "meaningVi": "ôn hòa, dịu dàng"
+      },
+      "和气": {
+        "pinyin": "héqi",
+        "meaningVi": "hòa nhã, dễ gần"
+      },
+      "暖和": {
+        "pinyin": "nuǎnhuo",
+        "meaningVi": "ấm áp, ấm cúng (thời tiết, chỗ ở)"
+      }
+    },
     "fullSentence": "他们告别了温暖的渔村。",
-    "pinyin": "tā men gào bié le wēn nuǎn de yú cūn。"
+    "pinyin": "tā men gào bié le wēn nuǎn de yú cūn。",
+    "translationVi": "Họ tạm biệt làng chài ấm áp."
   },
   {
     "id": "L7-fib-015",
@@ -15777,8 +18396,27 @@ window.QUESTIONS = [
       "茫茫"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "蒙蒙": {
+        "pinyin": "méngméng",
+        "meaningVi": "mờ mịt, lất phất"
+      },
+      "苍苍": {
+        "pinyin": "cāngcāng",
+        "meaningVi": "trắng xóa, bạc trắng"
+      },
+      "皑皑": {
+        "pinyin": "ái’ái",
+        "meaningVi": "trắng xóa (sương, tuyết)"
+      },
+      "茫茫": {
+        "pinyin": "mángmáng",
+        "meaningVi": "mênh mông, mịt mù"
+      }
+    },
     "fullSentence": "穿过湿热的丛林，翻过皑皑的雪山。",
-    "pinyin": "chuān guò shī rè de cóng lín， fān guò ái ái de xuě shān。"
+    "pinyin": "chuān guò shī rè de cóng lín， fān guò ái ái de xuě shān。",
+    "translationVi": "Băng qua khu rừng rậm ẩm ướt nóng bức, trèo qua những ngọn núi tuyết trắng xóa."
   },
   {
     "id": "L7-fib-016",
@@ -15797,8 +18435,27 @@ window.QUESTIONS = [
       "黯淡"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "发黑": {
+        "pinyin": "fāhēi",
+        "meaningVi": "sạm đen, hóa đen"
+      },
+      "黑暗": {
+        "pinyin": "hēi'àn",
+        "meaningVi": "tối tăm, đen tối"
+      },
+      "灰暗": {
+        "pinyin": "huī'àn",
+        "meaningVi": "xám xịt, ảm đạm"
+      },
+      "黯淡": {
+        "pinyin": "àndàn",
+        "meaningVi": "ảm đạm, mờ tối"
+      }
+    },
     "fullSentence": "“某个人”的眼神黯淡无光。",
-    "pinyin": "“ mǒu gè rén ” de yǎn shén àn dàn wú guāng。"
+    "pinyin": "“ mǒu gè rén ” de yǎn shén àn dàn wú guāng。",
+    "translationVi": "Ánh mắt của \"Một Người Nào Đó\" tối sầm vô hồn."
   },
   {
     "id": "L7-fib-017",
@@ -15817,8 +18474,27 @@ window.QUESTIONS = [
       "住"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "起": {
+        "pinyin": "qǐ",
+        "meaningVi": "lên, nảy lên, bắt đầu (bổ ngữ)"
+      },
+      "出": {
+        "pinyin": "chū",
+        "meaningVi": "ra, thoát ra (bổ ngữ xu hướng/kết quả)"
+      },
+      "下": {
+        "pinyin": "xià",
+        "meaningVi": "xuống, lưu lại (bổ ngữ xu hướng/kết quả)"
+      },
+      "住": {
+        "pinyin": "zhù",
+        "meaningVi": "chặt, vững, cố định (bổ ngữ kết quả)"
+      }
+    },
     "fullSentence": "岁月的刻刀磨去他们年少的轻狂，在他们额头眼角刻下沧桑。",
-    "pinyin": "suì yuè de kè dāo mó qù tā men nián shào de qīng kuáng， zài tā men é tóu yǎn jiǎo kè xià cāng sāng。"
+    "pinyin": "suì yuè de kè dāo mó qù tā men nián shào de qīng kuáng， zài tā men é tóu yǎn jiǎo kè xià cāng sāng。",
+    "translationVi": "Con dao khắc của năm tháng mài mòn đi sự ngông cuồng thuở thiếu thời của họ, khắc xuống nơi trán và khóe mắt nét tang thương."
   },
   {
     "id": "L7-fib-018",
@@ -15837,8 +18513,27 @@ window.QUESTIONS = [
       "终于"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "毕竟": {
+        "pinyin": "bìjìng",
+        "meaningVi": "suy cho cùng, rốt cuộc (khẳng định)"
+      },
+      "到底": {
+        "pinyin": "dàodǐ",
+        "meaningVi": "rốt cuộc, đến cùng"
+      },
+      "究竟": {
+        "pinyin": "jiūjìng",
+        "meaningVi": "rốt cuộc (thường dùng trong câu hỏi)"
+      },
+      "终于": {
+        "pinyin": "zhōngyú",
+        "meaningVi": "cuối cùng cũng"
+      }
+    },
     "fullSentence": "毕竟，这是去找仙果的路上最后一个可以遇到的人类居住的地方了。",
-    "pinyin": "bì jìng， zhè shì qù zhǎo xiān guǒ de lù shàng zuì hòu yí gè kě yǐ yù dào de rén lèi jū zhù de dì fāng le。"
+    "pinyin": "bì jìng， zhè shì qù zhǎo xiān guǒ de lù shàng zuì hòu yí gè kě yǐ yù dào de rén lèi jū zhù de dì fāng le。",
+    "translationVi": "Suy cho cùng, đây đã là nơi cuối cùng có thể gặp được chốn cư ngụ của con người trên con đường đi tìm tiên quả rồi."
   },
   {
     "id": "L7-fib-019",
@@ -15857,8 +18552,27 @@ window.QUESTIONS = [
       "全部"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "整个": {
+        "pinyin": "zhěnggè",
+        "meaningVi": "toàn bộ, cả (trước danh từ)"
+      },
+      "完整": {
+        "pinyin": "wánzhěng",
+        "meaningVi": "hoàn chỉnh, trọn vẹn"
+      },
+      "整整": {
+        "pinyin": "zhěngzhěng",
+        "meaningVi": "tròn, nguyên vẹn (trước số lượng)"
+      },
+      "全部": {
+        "pinyin": "quánbù",
+        "meaningVi": "toàn bộ, tất cả"
+      }
+    },
     "fullSentence": "又过了整整二十年……",
-    "pinyin": "yòu guò le zhěng zhěng èr shí nián ……"
+    "pinyin": "yòu guò le zhěng zhěng èr shí nián ……",
+    "translationVi": "Lại trôi qua tròn hai mươi năm nữa…"
   },
   {
     "id": "L7-fib-020",
@@ -15877,8 +18591,27 @@ window.QUESTIONS = [
       "吞吞吐吐"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "面面相觑": {
+        "pinyin": "miànmiàn xiāng qù",
+        "meaningVi": "nhìn nhau ngơ ngác, nhìn nhau không nói nên lời"
+      },
+      "神采奕奕": {
+        "pinyin": "shéncǎi yìyì",
+        "meaningVi": "thần sắc rạng rỡ, tinh thần phấn chấn"
+      },
+      "死里逃生": {
+        "pinyin": "sǐ lǐ táo shēng",
+        "meaningVi": "thoát chết trong gang tấc"
+      },
+      "吞吞吐吐": {
+        "pinyin": "tūntūntǔtǔ",
+        "meaningVi": "ấp úng, ngập ngừng"
+      }
+    },
     "fullSentence": "面对着尴尬的局面，他俩面面相觑，不知怎么办才好。",
-    "pinyin": "miàn duì zhe gān gà de jú miàn， tā liǎ miàn miàn xiāng qù， bù zhī zěn me bàn cái hǎo。"
+    "pinyin": "miàn duì zhe gān gà de jú miàn， tā liǎ miàn miàn xiāng qù， bù zhī zěn me bàn cái hǎo。",
+    "translationVi": "Trước tình huống khó xử ấy, hai người họ nhìn nhau ngơ ngác, chẳng biết làm thế nào cho phải."
   },
   {
     "id": "L7-fib-021",
@@ -15897,8 +18630,27 @@ window.QUESTIONS = [
       "面面相觑"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "神采奕奕": {
+        "pinyin": "shéncǎi yìyì",
+        "meaningVi": "thần sắc rạng rỡ, tinh thần phấn chấn"
+      },
+      "披荆斩棘": {
+        "pinyin": "pī jīng zhǎn jí",
+        "meaningVi": "vượt mọi chông gai, mở đường tiến bước"
+      },
+      "面黄肌瘦": {
+        "pinyin": "miàn huáng jī shòu",
+        "meaningVi": "mặt vàng da bủng, gầy gò ốm yếu"
+      },
+      "面面相觑": {
+        "pinyin": "miànmiàn xiāng qù",
+        "meaningVi": "nhìn nhau ngơ ngác, nhìn nhau không nói nên lời"
+      }
+    },
     "fullSentence": "这位老人一生饱经沧桑，但依然神采奕奕。",
-    "pinyin": "zhè wèi lǎo rén yī shēng bǎo jīng cāng sāng， dàn yī rán shén cǎi yì yì。"
+    "pinyin": "zhè wèi lǎo rén yī shēng bǎo jīng cāng sāng， dàn yī rán shén cǎi yì yì。",
+    "translationVi": "Cụ già này cả đời nếm trải nhiều thăng trầm, nhưng trông vẫn tinh thần phấn chấn, rạng rỡ."
   },
   {
     "id": "L7-fib-022",
@@ -15917,8 +18669,27 @@ window.QUESTIONS = [
       "茹毛饮血"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "风餐露宿": {
+        "pinyin": "fēng cān lù sù",
+        "meaningVi": "ăn gió nằm sương"
+      },
+      "死里逃生": {
+        "pinyin": "sǐ lǐ táo shēng",
+        "meaningVi": "thoát chết trong gang tấc"
+      },
+      "披荆斩棘": {
+        "pinyin": "pī jīng zhǎn jí",
+        "meaningVi": "vượt mọi chông gai, mở đường tiến bước"
+      },
+      "茹毛饮血": {
+        "pinyin": "rú máo yǐn xuè",
+        "meaningVi": "ăn lông ở lỗ, ăn sống nuốt tươi"
+      }
+    },
     "fullSentence": "这次战斗中，他的战友们都牺牲了，只有他一个人死里逃生。",
-    "pinyin": "zhè cì zhàn dòu zhōng， tā de zhàn yǒu men dōu xī shēng le， zhǐ yǒu tā yí gè rén sǐ lǐ táo shēng。"
+    "pinyin": "zhè cì zhàn dòu zhōng， tā de zhàn yǒu men dōu xī shēng le， zhǐ yǒu tā yí gè rén sǐ lǐ táo shēng。",
+    "translationVi": "Trong trận chiến đấu ấy, đồng đội của ông đều đã hy sinh cả, chỉ có một mình ông thoát chết trong gang tấc."
   },
   {
     "id": "L7-fib-023",
@@ -15937,8 +18708,27 @@ window.QUESTIONS = [
       "披荆斩棘"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "风餐露宿": {
+        "pinyin": "fēng cān lù sù",
+        "meaningVi": "ăn gió nằm sương"
+      },
+      "面黄肌瘦": {
+        "pinyin": "miàn huáng jī shòu",
+        "meaningVi": "mặt vàng da bủng, gầy gò ốm yếu"
+      },
+      "死里逃生": {
+        "pinyin": "sǐ lǐ táo shēng",
+        "meaningVi": "thoát chết trong gang tấc"
+      },
+      "披荆斩棘": {
+        "pinyin": "pī jīng zhǎn jí",
+        "meaningVi": "vượt mọi chông gai, mở đường tiến bước"
+      }
+    },
     "fullSentence": "这儿的丛林中根本没有路，探险队员们披荆斩棘，历尽艰辛，才找到了这条河的源头。",
-    "pinyin": "zhè ér de cóng lín zhōng gēn běn méi yǒu lù， tàn xiǎn duì yuán men pī jīng zhǎn jí， lì jìn jiān xīn， cái zhǎo dào le zhè tiáo hé de yuán tóu。"
+    "pinyin": "zhè ér de cóng lín zhōng gēn běn méi yǒu lù， tàn xiǎn duì yuán men pī jīng zhǎn jí， lì jìn jiān xīn， cái zhǎo dào le zhè tiáo hé de yuán tóu。",
+    "translationVi": "Trong rừng rậm ở đây vốn chẳng có đường đi, các thành viên đoàn thám hiểm vượt mọi chông gai, trải qua bao gian khổ mới tìm được đầu nguồn con sông này."
   },
   {
     "id": "L7-fib-024",
@@ -15957,8 +18747,27 @@ window.QUESTIONS = [
       "风餐露宿"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "吞吞吐吐": {
+        "pinyin": "tūntūntǔtǔ",
+        "meaningVi": "ấp úng, ngập ngừng"
+      },
+      "神采奕奕": {
+        "pinyin": "shéncǎi yìyì",
+        "meaningVi": "thần sắc rạng rỡ, tinh thần phấn chấn"
+      },
+      "面面相觑": {
+        "pinyin": "miànmiàn xiāng qù",
+        "meaningVi": "nhìn nhau ngơ ngác, nhìn nhau không nói nên lời"
+      },
+      "风餐露宿": {
+        "pinyin": "fēng cān lù sù",
+        "meaningVi": "ăn gió nằm sương"
+      }
+    },
     "fullSentence": "她吞吞吐吐地说了半天，我也没弄明白她的意思是什么。",
-    "pinyin": "tā tūn tūn tǔ tǔ dì shuō le bàn tiān， wǒ yě méi nòng míng bái tā de yì si shì shén me。"
+    "pinyin": "tā tūn tūn tǔ tǔ dì shuō le bàn tiān， wǒ yě méi nòng míng bái tā de yì si shì shén me。",
+    "translationVi": "Cô ấy nói năng ấp a ấp úng suốt nửa buổi, tôi cũng chẳng hiểu được ý cô ấy muốn nói gì."
   },
   {
     "id": "L7-fib-025",
@@ -15977,8 +18786,27 @@ window.QUESTIONS = [
       "风餐露宿"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "茹毛饮血": {
+        "pinyin": "rú máo yǐn xuè",
+        "meaningVi": "ăn lông ở lỗ, ăn sống nuốt tươi"
+      },
+      "披荆斩棘": {
+        "pinyin": "pī jīng zhǎn jí",
+        "meaningVi": "vượt mọi chông gai, mở đường tiến bước"
+      },
+      "死里逃生": {
+        "pinyin": "sǐ lǐ táo shēng",
+        "meaningVi": "thoát chết trong gang tấc"
+      },
+      "风餐露宿": {
+        "pinyin": "fēng cān lù sù",
+        "meaningVi": "ăn gió nằm sương"
+      }
+    },
     "fullSentence": "他一个人长期在野外风餐露宿，别人觉得很苦，他自己却无怨无悔。",
-    "pinyin": "tā yí gè rén cháng qī zài yě wài fēng cān lù sù， bié rén jué de hěn kǔ， tā zì jǐ què wú yuàn wú huǐ。"
+    "pinyin": "tā yí gè rén cháng qī zài yě wài fēng cān lù sù， bié rén jué de hěn kǔ， tā zì jǐ què wú yuàn wú huǐ。",
+    "translationVi": "Một mình anh ấy ăn gió nằm sương ngoài trời trong thời gian dài, người khác thấy rất khổ cực, nhưng bản thân anh ấy lại không một lời oán trách hay hối hận."
   },
   {
     "id": "L7-fib-026",
@@ -15997,8 +18825,27 @@ window.QUESTIONS = [
       "风餐露宿"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "吞吞吐吐": {
+        "pinyin": "tūntūntǔtǔ",
+        "meaningVi": "ấp úng, ngập ngừng"
+      },
+      "面黄肌瘦": {
+        "pinyin": "miàn huáng jī shòu",
+        "meaningVi": "mặt vàng da bủng, gầy gò ốm yếu"
+      },
+      "神采奕奕": {
+        "pinyin": "shéncǎi yìyì",
+        "meaningVi": "thần sắc rạng rỡ, tinh thần phấn chấn"
+      },
+      "风餐露宿": {
+        "pinyin": "fēng cān lù sù",
+        "meaningVi": "ăn gió nằm sương"
+      }
+    },
     "fullSentence": "这些灾民个个面黄肌瘦，营养不良。",
-    "pinyin": "zhè xiē zāi mín gè gè miàn huáng jī shòu， yíng yǎng bù liáng。"
+    "pinyin": "zhè xiē zāi mín gè gè miàn huáng jī shòu， yíng yǎng bù liáng。",
+    "translationVi": "Những người dân vùng thiên tai này ai nấy đều mặt vàng gầy gò, suy dinh dưỡng."
   },
   {
     "id": "L7-fib-027",
@@ -16017,8 +18864,27 @@ window.QUESTIONS = [
       "茹毛饮血"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "披荆斩棘": {
+        "pinyin": "pī jīng zhǎn jí",
+        "meaningVi": "vượt mọi chông gai, mở đường tiến bước"
+      },
+      "面黄肌瘦": {
+        "pinyin": "miàn huáng jī shòu",
+        "meaningVi": "mặt vàng da bủng, gầy gò ốm yếu"
+      },
+      "风餐露宿": {
+        "pinyin": "fēng cān lù sù",
+        "meaningVi": "ăn gió nằm sương"
+      },
+      "茹毛饮血": {
+        "pinyin": "rú máo yǐn xuè",
+        "meaningVi": "ăn lông ở lỗ, ăn sống nuốt tươi"
+      }
+    },
     "fullSentence": "那些人远离现代文明，依然过着茹毛饮血的生活。",
-    "pinyin": "nà xiē rén yuǎn lí xiàn dài wén míng， yī rán guò zhe rú máo yǐn xuè de shēng huó。"
+    "pinyin": "nà xiē rén yuǎn lí xiàn dài wén míng， yī rán guò zhe rú máo yǐn xuè de shēng huó。",
+    "translationVi": "Những người đó sống cách biệt với văn minh hiện đại, vẫn giữ lối sống ăn lông ở lỗ."
   },
   {
     "id": "L8-fib-001",
@@ -16037,8 +18903,27 @@ window.QUESTIONS = [
       "用心"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "敬业": {
+        "pinyin": "jìngyè",
+        "meaningVi": "yêu nghề, tận tụy với nghề"
+      },
+      "安然": {
+        "pinyin": "ānrán",
+        "meaningVi": "bình thản, yên ổn"
+      },
+      "教导": {
+        "pinyin": "jiàodǎo",
+        "meaningVi": "dạy bảo, chỉ bảo"
+      },
+      "用心": {
+        "pinyin": "yòngxīn",
+        "meaningVi": "dụng tâm, chuyên tâm; ý đồ"
+      }
+    },
     "fullSentence": "临上场前，教练还谆谆教导这些小运动员，要把心理包袱统统放下来，轻松上阵。",
-    "pinyin": "lín shàng chǎng qián， jiào liàn hái zhūn zhūn jiào dǎo zhè xiē xiǎo yùn dòng yuán， yào bǎ xīn lǐ bāo fú tǒng tǒng fàng xià lái， qīng sōng shàng zhèn。"
+    "pinyin": "lín shàng chǎng qián， jiào liàn hái zhūn zhūn jiào dǎo zhè xiē xiǎo yùn dòng yuán， yào bǎ xīn lǐ bāo fú tǒng tǒng fàng xià lái， qīng sōng shàng zhèn。",
+    "translationVi": "Trước khi ra sân thi đấu, huấn luyện viên còn ân cần chỉ bảo các vận động viên trẻ này phải gạt bỏ hết gánh nặng tâm lý, nhẹ nhàng ra trận."
   },
   {
     "id": "L8-fib-002",
@@ -16057,8 +18942,27 @@ window.QUESTIONS = [
       "体面"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "敬业": {
+        "pinyin": "jìngyè",
+        "meaningVi": "yêu nghề, tận tụy với nghề"
+      },
+      "用心": {
+        "pinyin": "yòngxīn",
+        "meaningVi": "dụng tâm, chuyên tâm; ý đồ"
+      },
+      "义气": {
+        "pinyin": "yìqi",
+        "meaningVi": "nghĩa khí, tình nghĩa"
+      },
+      "体面": {
+        "pinyin": "tǐmiàn",
+        "meaningVi": "thể diện, sĩ diện"
+      }
+    },
     "fullSentence": "在招聘新职员的时候，老板都很看重应聘者是否具有敬业精神。",
-    "pinyin": "zài zhāo pìn xīn zhí yuán de shí hòu， lǎo bǎn dōu hěn kàn zhòng yìng pìn zhě shì fǒu jù yǒu jìng yè jīng shén。"
+    "pinyin": "zài zhāo pìn xīn zhí yuán de shí hòu， lǎo bǎn dōu hěn kàn zhòng yìng pìn zhě shì fǒu jù yǒu jìng yè jīng shén。",
+    "translationVi": "Khi tuyển dụng nhân viên mới, các ông chủ đều rất coi trọng xem ứng viên có tinh thần tận tụy với nghề hay không."
   },
   {
     "id": "L8-fib-003",
@@ -16077,8 +18981,27 @@ window.QUESTIONS = [
       "状元"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "谬论": {
+        "pinyin": "miùlùn",
+        "meaningVi": "ngụy biện, luận điệu sai trái"
+      },
+      "美誉": {
+        "pinyin": "měiyù",
+        "meaningVi": "tiếng thơm, danh tiếng tốt đẹp"
+      },
+      "顶尖": {
+        "pinyin": "dǐngjiān",
+        "meaningVi": "đỉnh cao, hàng đầu"
+      },
+      "状元": {
+        "pinyin": "zhuàngyuan",
+        "meaningVi": "trạng nguyên; người giỏi nhất ngành"
+      }
+    },
     "fullSentence": "那个学生就是今年北京市高考文科状元。他的全家甚至学校的老师同学都为他感到无上的光荣。",
-    "pinyin": "nà ge xué shēng jiù shì jīn nián běi jīng shì gāo kǎo wén kē zhuàng yuán。 tā de quán jiā shèn zhì xué xiào de lǎo shī tóng xué dōu wèi tā gǎn dào wú shàng de guāng róng。"
+    "pinyin": "nà ge xué shēng jiù shì jīn nián běi jīng shì gāo kǎo wén kē zhuàng yuán。 tā de quán jiā shèn zhì xué xiào de lǎo shī tóng xué dōu wèi tā gǎn dào wú shàng de guāng róng。",
+    "translationVi": "Em học sinh kia chính là thủ khoa khối xã hội kỳ thi đại học thành phố Bắc Kinh năm nay. Cả gia đình em thậm chí thầy cô và bạn học ở trường đều cảm thấy vô cùng vinh dự cho em."
   },
   {
     "id": "L8-fib-004",
@@ -16097,8 +19020,27 @@ window.QUESTIONS = [
       "丝毫"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "敬业": {
+        "pinyin": "jìngyè",
+        "meaningVi": "yêu nghề, tận tụy với nghề"
+      },
+      "教导": {
+        "pinyin": "jiàodǎo",
+        "meaningVi": "dạy bảo, chỉ bảo"
+      },
+      "用心": {
+        "pinyin": "yòngxīn",
+        "meaningVi": "dụng tâm, chuyên tâm; ý đồ"
+      },
+      "丝毫": {
+        "pinyin": "sīháo",
+        "meaningVi": "mảy may, chút ít"
+      }
+    },
     "fullSentence": "为了孩子得到高分，有的父母费尽心思，真可谓用心良苦，但效果又如何呢？",
-    "pinyin": "wèi le hái zi dé dào gāo fēn， yǒu de fù mǔ fèi jìn xīn sī， zhēn kě wèi yòng xīn liáng kǔ， dàn xiào guǒ yòu rú hé ne？"
+    "pinyin": "wèi le hái zi dé dào gāo fēn， yǒu de fù mǔ fèi jìn xīn sī， zhēn kě wèi yòng xīn liáng kǔ， dàn xiào guǒ yòu rú hé ne？",
+    "translationVi": "Để con đạt điểm cao, có những bậc cha mẹ vắt óc suy tính trăm bề, quả thật có thể nói là dụng tâm sâu sắc, nhưng hiệu quả thì sao chứ?"
   },
   {
     "id": "L8-fib-005",
@@ -16117,8 +19059,27 @@ window.QUESTIONS = [
       "谬论"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "体面": {
+        "pinyin": "tǐmiàn",
+        "meaningVi": "thể diện, sĩ diện"
+      },
+      "美誉": {
+        "pinyin": "měiyù",
+        "meaningVi": "tiếng thơm, danh tiếng tốt đẹp"
+      },
+      "踪迹": {
+        "pinyin": "zōngjì",
+        "meaningVi": "dấu vết, tung tích"
+      },
+      "谬论": {
+        "pinyin": "miùlùn",
+        "meaningVi": "ngụy biện, luận điệu sai trái"
+      }
+    },
     "fullSentence": "如今，即使是在森林中，也很难发现老虎的踪迹。",
-    "pinyin": "rú jīn， jí shǐ shì zài sēn lín zhōng， yě hěn nán fā xiàn lǎo hǔ de zōng jì。"
+    "pinyin": "rú jīn， jí shǐ shì zài sēn lín zhōng， yě hěn nán fā xiàn lǎo hǔ de zōng jì。",
+    "translationVi": "Ngày nay, ngay cả ở trong rừng rậm cũng rất khó phát hiện ra dấu vết của loài hổ."
   },
   {
     "id": "L8-fib-006",
@@ -16137,8 +19098,27 @@ window.QUESTIONS = [
       "无上"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "顶尖": {
+        "pinyin": "dǐngjiān",
+        "meaningVi": "đỉnh cao, hàng đầu"
+      },
+      "丝毫": {
+        "pinyin": "sīháo",
+        "meaningVi": "mảy may, chút ít"
+      },
+      "安然": {
+        "pinyin": "ānrán",
+        "meaningVi": "bình thản, yên ổn"
+      },
+      "无上": {
+        "pinyin": "wúshàng",
+        "meaningVi": "vô thượng, cao nhất"
+      }
+    },
     "fullSentence": "上海的轻工业一直保持着国内顶尖水平，其产品一直在全国享有美誉。",
-    "pinyin": "shàng hǎi de qīng gōng yè yì zhí bǎo chí zhe guó nèi dǐng jiān shuǐ píng， qí chǎn pǐn yì zhí zài quán guó xiǎng yǒu měi yù。"
+    "pinyin": "shàng hǎi de qīng gōng yè yì zhí bǎo chí zhe guó nèi dǐng jiān shuǐ píng， qí chǎn pǐn yì zhí zài quán guó xiǎng yǒu měi yù。",
+    "translationVi": "Ngành công nghiệp nhẹ của Thượng Hải luôn giữ vững trình độ hàng đầu trong nước, sản phẩm của nó luôn được tiếng thơm trên toàn quốc."
   },
   {
     "id": "L8-fib-007",
@@ -16157,8 +19137,27 @@ window.QUESTIONS = [
       "敬业"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "美誉": {
+        "pinyin": "měiyù",
+        "meaningVi": "tiếng thơm, danh tiếng tốt đẹp"
+      },
+      "体面": {
+        "pinyin": "tǐmiàn",
+        "meaningVi": "thể diện, sĩ diện"
+      },
+      "义气": {
+        "pinyin": "yìqi",
+        "meaningVi": "nghĩa khí, tình nghĩa"
+      },
+      "敬业": {
+        "pinyin": "jìngyè",
+        "meaningVi": "yêu nghề, tận tụy với nghề"
+      }
+    },
     "fullSentence": "在中国的武侠小说中，一般除了表现侠客的机智、勇敢以外，还特别突出他们讲义气的一面，所谓“路见不平，拔刀相助”、“为朋友两肋（lèi）插刀”。他们讲公道、重情义，完全不考虑自己的个人利益。",
-    "pinyin": "zài zhōng guó de wǔ xiá xiǎo shuō zhōng， yì bān chú le biǎo xiàn xiá kè de jī zhì、 yǒng gǎn yǐ wài， hái tè bié tū chū tā men jiǎng yì qì de yí miàn， suǒ wèi “ lù jiàn bù píng， bá dāo xiāng zhù ”、“ wèi péng yǒu liǎng lē （lèi） chā dāo ”。 tā men jiǎng gōng dào、 zhòng qíng yì， wán quán bù kǎo lǜ zì jǐ de gè rén lì yì。"
+    "pinyin": "zài zhōng guó de wǔ xiá xiǎo shuō zhōng， yì bān chú le biǎo xiàn xiá kè de jī zhì、 yǒng gǎn yǐ wài， hái tè bié tū chū tā men jiǎng yì qì de yí miàn， suǒ wèi “ lù jiàn bù píng， bá dāo xiāng zhù ”、“ wèi péng yǒu liǎng lē （lèi） chā dāo ”。 tā men jiǎng gōng dào、 zhòng qíng yì， wán quán bù kǎo lǜ zì jǐ de gè rén lì yì。",
+    "translationVi": "Trong tiểu thuyết võ hiệp Trung Quốc, thông thường ngoài việc thể hiện sự cơ trí, dũng cảm của hiệp khách, còn đặc biệt nhấn mạnh mặt trọng nghĩa khí của họ — cái gọi là \"thấy chuyện bất bình, rút đao tương trợ\", \"vì bạn bè sẵn sàng xả thân\". Họ trọng lẽ phải, nặng tình nghĩa, hoàn toàn không màng đến lợi ích cá nhân của mình."
   },
   {
     "id": "L8-fib-008",
@@ -16177,8 +19176,27 @@ window.QUESTIONS = [
       "体面"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "义气": {
+        "pinyin": "yìqi",
+        "meaningVi": "nghĩa khí, tình nghĩa"
+      },
+      "安然": {
+        "pinyin": "ānrán",
+        "meaningVi": "bình thản, yên ổn"
+      },
+      "美誉": {
+        "pinyin": "měiyù",
+        "meaningVi": "tiếng thơm, danh tiếng tốt đẹp"
+      },
+      "体面": {
+        "pinyin": "tǐmiàn",
+        "meaningVi": "thể diện, sĩ diện"
+      }
+    },
     "fullSentence": "穿破旧的衣服赴宴是否有失体面？",
-    "pinyin": "chuān pò jiù de yī fú fù yàn shì fǒu yǒu shī tǐ miàn？"
+    "pinyin": "chuān pò jiù de yī fú fù yàn shì fǒu yǒu shī tǐ miàn？",
+    "translationVi": "Mặc quần áo rách rưới đi dự tiệc chẳng phải là làm mất thể diện sao?"
   },
   {
     "id": "L8-fib-009",
@@ -16197,8 +19215,27 @@ window.QUESTIONS = [
       "谬论"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "踪迹": {
+        "pinyin": "zōngjì",
+        "meaningVi": "dấu vết, tung tích"
+      },
+      "教导": {
+        "pinyin": "jiàodǎo",
+        "meaningVi": "dạy bảo, chỉ bảo"
+      },
+      "美誉": {
+        "pinyin": "měiyù",
+        "meaningVi": "tiếng thơm, danh tiếng tốt đẹp"
+      },
+      "谬论": {
+        "pinyin": "miùlùn",
+        "meaningVi": "ngụy biện, luận điệu sai trái"
+      }
+    },
     "fullSentence": "在文中，他驳斥了“人不为己，天诛（zhū）地灭”的谬论，宣扬了“人人为我，我为人人”的思想。",
-    "pinyin": "zài wén zhōng， tā bó chì le “ rén bù wèi jǐ， tiān zhū （zhū） dì miè ” de miù lùn， xuān yáng le “ rén rén wéi wǒ， wǒ wéi rén rén ” de sī xiǎng。"
+    "pinyin": "zài wén zhōng， tā bó chì le “ rén bù wèi jǐ， tiān zhū （zhū） dì miè ” de miù lùn， xuān yáng le “ rén rén wéi wǒ， wǒ wéi rén rén ” de sī xiǎng。",
+    "translationVi": "Trong bài viết, ông đã bác bỏ luận điệu sai trái \"người không vì mình, trời tru đất diệt\", đồng thời đề cao tư tưởng \"mọi người vì ta, ta vì mọi người\"."
   },
   {
     "id": "L8-fib-010",
@@ -16217,8 +19254,27 @@ window.QUESTIONS = [
       "安然"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "体面": {
+        "pinyin": "tǐmiàn",
+        "meaningVi": "thể diện, sĩ diện"
+      },
+      "敬业": {
+        "pinyin": "jìngyè",
+        "meaningVi": "yêu nghề, tận tụy với nghề"
+      },
+      "无上": {
+        "pinyin": "wúshàng",
+        "meaningVi": "vô thượng, cao nhất"
+      },
+      "安然": {
+        "pinyin": "ānrán",
+        "meaningVi": "bình thản, yên ổn"
+      }
+    },
     "fullSentence": "摔坏了腿，你倒很安然，可把父母急坏了。",
-    "pinyin": "shuāi huài le tuǐ， nǐ dào hěn ān rán， kě bǎ fù mǔ jí huài le。"
+    "pinyin": "shuāi huài le tuǐ， nǐ dào hěn ān rán， kě bǎ fù mǔ jí huài le。",
+    "translationVi": "Ngã gãy chân rồi mà cậu lại bình thản quá nhỉ, làm bố mẹ lo lắng cuống quýt cả lên."
   },
   {
     "id": "L8-fib-011",
@@ -16237,8 +19293,27 @@ window.QUESTIONS = [
       "回忆"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "回想": {
+        "pinyin": "huíxiǎng",
+        "meaningVi": "hồi tưởng, nhớ lại"
+      },
+      "完满": {
+        "pinyin": "wánmǎn",
+        "meaningVi": "viên mãn, trọn vẹn"
+      },
+      "相信": {
+        "pinyin": "xiāngxìn",
+        "meaningVi": "tin tưởng, tin là thật"
+      },
+      "回忆": {
+        "pinyin": "huíyì",
+        "meaningVi": "hồi ức, ký ức; hồi tưởng"
+      }
+    },
     "fullSentence": "那段生活给他留下了痛苦的回忆。",
-    "pinyin": "nà duàn shēng huó gěi tā liú xià le tòng kǔ de huí yì。"
+    "pinyin": "nà duàn shēng huó gěi tā liú xià le tòng kǔ de huí yì。",
+    "translationVi": "Quãng đời ấy đã để lại cho ông những ký ức đau buồn."
   },
   {
     "id": "L8-fib-012",
@@ -16257,8 +19332,27 @@ window.QUESTIONS = [
       "回想"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "信任": {
+        "pinyin": "xìnrèn",
+        "meaningVi": "tín nhiệm, tin tưởng giao phó"
+      },
+      "信赖": {
+        "pinyin": "xìnlài",
+        "meaningVi": "tin cậy, tin tưởng dựa vào"
+      },
+      "相信": {
+        "pinyin": "xiāngxìn",
+        "meaningVi": "tin tưởng, tin là thật"
+      },
+      "回想": {
+        "pinyin": "huíxiǎng",
+        "meaningVi": "hồi tưởng, nhớ lại"
+      }
+    },
     "fullSentence": "我相信他说的话全是真的。",
-    "pinyin": "wǒ xiāng xìn tā shuō de huà quán shì zhēn de。"
+    "pinyin": "wǒ xiāng xìn tā shuō de huà quán shì zhēn de。",
+    "translationVi": "Tôi tin những lời anh ấy nói hoàn toàn là sự thật."
   },
   {
     "id": "L8-fib-013",
@@ -16277,8 +19371,27 @@ window.QUESTIONS = [
       "信任"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "完美": {
+        "pinyin": "wánměi",
+        "meaningVi": "hoàn mỹ, đẹp không tì vết"
+      },
+      "完满": {
+        "pinyin": "wánmǎn",
+        "meaningVi": "viên mãn, trọn vẹn"
+      },
+      "完备": {
+        "pinyin": "wánbèi",
+        "meaningVi": "đầy đủ, hoàn bị (thiết bị, thủ tục)"
+      },
+      "信任": {
+        "pinyin": "xìnrèn",
+        "meaningVi": "tín nhiệm, tin tưởng giao phó"
+      }
+    },
     "fullSentence": "祝贺大家完满地完成了各项任务。",
-    "pinyin": "zhù hè dà jiā wán mǎn dì wán chéng le gè xiàng rèn wù。"
+    "pinyin": "zhù hè dà jiā wán mǎn dì wán chéng le gè xiàng rèn wù。",
+    "translationVi": "Chúc mừng mọi người đã hoàn thành viên mãn mọi nhiệm vụ."
   },
   {
     "id": "L8-fib-014",
@@ -16297,8 +19410,27 @@ window.QUESTIONS = [
       "回忆"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "信任": {
+        "pinyin": "xìnrèn",
+        "meaningVi": "tín nhiệm, tin tưởng giao phó"
+      },
+      "完备": {
+        "pinyin": "wánbèi",
+        "meaningVi": "đầy đủ, hoàn bị (thiết bị, thủ tục)"
+      },
+      "相信": {
+        "pinyin": "xiāngxìn",
+        "meaningVi": "tin tưởng, tin là thật"
+      },
+      "回忆": {
+        "pinyin": "huíyì",
+        "meaningVi": "hồi ức, ký ức; hồi tưởng"
+      }
+    },
     "fullSentence": "我们信任他们，像信任自己的良心。",
-    "pinyin": "wǒ men xìn rèn tā men， xiàng xìn rèn zì jǐ de liáng xīn。"
+    "pinyin": "wǒ men xìn rèn tā men， xiàng xìn rèn zì jǐ de liáng xīn。",
+    "translationVi": "Chúng tôi tin tưởng họ, giống như tin vào lương tâm của chính mình."
   },
   {
     "id": "L8-fib-015",
@@ -16317,8 +19449,27 @@ window.QUESTIONS = [
       "完满"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "完备": {
+        "pinyin": "wánbèi",
+        "meaningVi": "đầy đủ, hoàn bị (thiết bị, thủ tục)"
+      },
+      "完美": {
+        "pinyin": "wánměi",
+        "meaningVi": "hoàn mỹ, đẹp không tì vết"
+      },
+      "信赖": {
+        "pinyin": "xìnlài",
+        "meaningVi": "tin cậy, tin tưởng dựa vào"
+      },
+      "完满": {
+        "pinyin": "wánmǎn",
+        "meaningVi": "viên mãn, trọn vẹn"
+      }
+    },
     "fullSentence": "这家新厂设备还不完备，无法开工。",
-    "pinyin": "zhè jiā xīn chǎng shè bèi hái bù wán bèi， wú fǎ kāi gōng。"
+    "pinyin": "zhè jiā xīn chǎng shè bèi hái bù wán bèi， wú fǎ kāi gōng。",
+    "translationVi": "Trang thiết bị của nhà máy mới này vẫn chưa đầy đủ, chưa thể khởi công."
   },
   {
     "id": "L8-fib-016",
@@ -16337,8 +19488,27 @@ window.QUESTIONS = [
       "信赖"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "回想": {
+        "pinyin": "huíxiǎng",
+        "meaningVi": "hồi tưởng, nhớ lại"
+      },
+      "完美": {
+        "pinyin": "wánměi",
+        "meaningVi": "hoàn mỹ, đẹp không tì vết"
+      },
+      "相信": {
+        "pinyin": "xiāngxìn",
+        "meaningVi": "tin tưởng, tin là thật"
+      },
+      "信赖": {
+        "pinyin": "xìnlài",
+        "meaningVi": "tin cậy, tin tưởng dựa vào"
+      }
+    },
     "fullSentence": "他是个值得信赖的人，把这些工作交给他，你尽管放心。",
-    "pinyin": "tā shì gè zhí de xìn lài de rén， bǎ zhè xiē gōng zuò jiāo gěi tā， nǐ jǐn guǎn fàng xīn。"
+    "pinyin": "tā shì gè zhí de xìn lài de rén， bǎ zhè xiē gōng zuò jiāo gěi tā， nǐ jǐn guǎn fàng xīn。",
+    "translationVi": "Anh ấy là một người đáng tin cậy, giao những công việc này cho anh ấy thì bạn cứ yên tâm đi."
   },
   {
     "id": "L8-fib-017",
@@ -16357,8 +19527,27 @@ window.QUESTIONS = [
       "回忆"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "完备": {
+        "pinyin": "wánbèi",
+        "meaningVi": "đầy đủ, hoàn bị (thiết bị, thủ tục)"
+      },
+      "完满": {
+        "pinyin": "wánmǎn",
+        "meaningVi": "viên mãn, trọn vẹn"
+      },
+      "完美": {
+        "pinyin": "wánměi",
+        "meaningVi": "hoàn mỹ, đẹp không tì vết"
+      },
+      "回忆": {
+        "pinyin": "huíyì",
+        "meaningVi": "hồi ức, ký ức; hồi tưởng"
+      }
+    },
     "fullSentence": "这幅画构图十分完美。",
-    "pinyin": "zhè fú huà gòu tú shí fēn wán měi。"
+    "pinyin": "zhè fú huà gòu tú shí fēn wán měi。",
+    "translationVi": "Bố cục bức tranh này vô cùng hoàn mỹ."
   },
   {
     "id": "L8-fib-018",
@@ -16377,8 +19566,27 @@ window.QUESTIONS = [
       "完备"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "完满": {
+        "pinyin": "wánmǎn",
+        "meaningVi": "viên mãn, trọn vẹn"
+      },
+      "相信": {
+        "pinyin": "xiāngxìn",
+        "meaningVi": "tin tưởng, tin là thật"
+      },
+      "回想": {
+        "pinyin": "huíxiǎng",
+        "meaningVi": "hồi tưởng, nhớ lại"
+      },
+      "完备": {
+        "pinyin": "wánbèi",
+        "meaningVi": "đầy đủ, hoàn bị (thiết bị, thủ tục)"
+      }
+    },
     "fullSentence": "去年夏天的那些事情，他现在回想起来，觉得就像做梦一样。",
-    "pinyin": "qù nián xià tiān de nà xiē shì qíng， tā xiàn zài huí xiǎng qǐ lái， jué de jiù xiàng zuò mèng yī yàng。"
+    "pinyin": "qù nián xià tiān de nà xiē shì qíng， tā xiàn zài huí xiǎng qǐ lái， jué de jiù xiàng zuò mèng yī yàng。",
+    "translationVi": "Những chuyện mùa hè năm ngoái, giờ anh ấy hồi tưởng lại cứ thấy ngỡ như một giấc mơ vậy."
   },
   {
     "id": "L8-fib-019",
@@ -16397,8 +19605,27 @@ window.QUESTIONS = [
       "每"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "任何": {
+        "pinyin": "rènhé",
+        "meaningVi": "bất kỳ"
+      },
+      "各": {
+        "pinyin": "gè",
+        "meaningVi": "mỗi, các"
+      },
+      "所有": {
+        "pinyin": "suǒyǒu",
+        "meaningVi": "tất cả, mọi"
+      },
+      "每": {
+        "pinyin": "měi",
+        "meaningVi": "mỗi"
+      }
+    },
     "fullSentence": "投身到任何一个行当，只好埋头苦干。",
-    "pinyin": "tóu shēn dào rèn hé yí gè háng dāng， zhǐ hǎo mái tóu kǔ gàn。"
+    "pinyin": "tóu shēn dào rèn hé yí gè háng dāng， zhǐ hǎo mái tóu kǔ gàn。",
+    "translationVi": "Dấn thân vào bất kỳ một ngành nghề nào cũng chỉ có thể cắm đầu chăm chỉ làm việc."
   },
   {
     "id": "L8-fib-020",
@@ -16417,8 +19644,27 @@ window.QUESTIONS = [
       "起"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "出": {
+        "pinyin": "chū",
+        "meaningVi": "ra, thoát ra (bổ ngữ xu hướng/kết quả)"
+      },
+      "来": {
+        "pinyin": "lái",
+        "meaningVi": "đến, lại; được (bổ ngữ)"
+      },
+      "生": {
+        "pinyin": "shēng",
+        "meaningVi": "nảy sinh, sinh ra"
+      },
+      "起": {
+        "pinyin": "qǐ",
+        "meaningVi": "lên, nảy lên, bắt đầu (bổ ngữ)"
+      }
+    },
     "fullSentence": "有人只看见和尚吃馒头，没看见和尚受戒，遂生羡慕别人之心。",
-    "pinyin": "yǒu rén zhǐ kàn jiàn hé shàng chī mán tou， méi kàn jiàn hé shàng shòu jiè， suì shēng xiàn mù bié rén zhī xīn。"
+    "pinyin": "yǒu rén zhǐ kàn jiàn hé shàng chī mán tou， méi kàn jiàn hé shàng shòu jiè， suì shēng xiàn mù bié rén zhī xīn。",
+    "translationVi": "Có người chỉ nhìn thấy nhà sư ăn bánh bao chứ chẳng thấy nhà sư chịu giới luật, bèn nảy sinh lòng ngưỡng mộ người khác."
   },
   {
     "id": "L8-fib-021",
@@ -16437,8 +19683,27 @@ window.QUESTIONS = [
       "以"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "了": {
+        "pinyin": "le",
+        "meaningVi": "đã, rồi (trợ từ động thái/ngữ khí)"
+      },
+      "为": {
+        "pinyin": "wéi",
+        "meaningVi": "làm, là, trở thành"
+      },
+      "于": {
+        "pinyin": "yú",
+        "meaningVi": "với, ở, tại (giới từ văn viết)"
+      },
+      "以": {
+        "pinyin": "yǐ",
+        "meaningVi": "dùng, lấy, để (giới từ văn viết)"
+      }
+    },
     "fullSentence": "很多知道敬业的人不但自己满足于他的行当，而且教导他的子弟步武他的踪迹……",
-    "pinyin": "hěn duō zhī dào jìng yè de rén bù dàn zì jǐ mǎn zú yú tā de háng dāng， ér qiě jiào dǎo tā de zǐ dì bù wǔ tā de zōng jì ……"
+    "pinyin": "hěn duō zhī dào jìng yè de rén bù dàn zì jǐ mǎn zú yú tā de háng dāng， ér qiě jiào dǎo tā de zǐ dì bù wǔ tā de zōng jì ……",
+    "translationVi": "Nhiều người hiểu đạo lý tận tụy với nghề không những bản thân hài lòng với ngành nghề của mình, mà còn dạy bảo con cháu noi theo dấu chân của mình…"
   },
   {
     "id": "L8-fib-022",
@@ -16457,8 +19722,27 @@ window.QUESTIONS = [
       "挽"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "扶": {
+        "pinyin": "fú",
+        "meaningVi": "đỡ, vịn, nâng dậy"
+      },
+      "搀": {
+        "pinyin": "chān",
+        "meaningVi": "dìu, đỡ"
+      },
+      "拄": {
+        "pinyin": "zhǔ",
+        "meaningVi": "chống (gậy)"
+      },
+      "挽": {
+        "pinyin": "wǎn",
+        "meaningVi": "khoác (tay), kéo lại"
+      }
+    },
     "fullSentence": "乞丐拄着一根杖，提着一个钵……",
-    "pinyin": "qǐ gài zhǔ zhe yī gēn zhàng， tí zhe yí gè bō ……"
+    "pinyin": "qǐ gài zhǔ zhe yī gēn zhàng， tí zhe yí gè bō ……",
+    "translationVi": "Người ăn mày chống một cây gậy, xách một chiếc bát…"
   },
   {
     "id": "L8-fib-023",
@@ -16477,8 +19761,27 @@ window.QUESTIONS = [
       "藉"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "凭": {
+        "pinyin": "píng",
+        "meaningVi": "dựa vào"
+      },
+      "由": {
+        "pinyin": "yóu",
+        "meaningVi": "do, từ"
+      },
+      "因": {
+        "pinyin": "yīn",
+        "meaningVi": "vì, bởi vì, nhân lúc"
+      },
+      "藉": {
+        "pinyin": "jiè",
+        "meaningVi": "mượn, dựa vào"
+      }
+    },
     "fullSentence": "这是藉乌鸦反哺来劝孝的歌。",
-    "pinyin": "zhè shì jí wū yā fǎn bǔ lái quàn xiào de gē。"
+    "pinyin": "zhè shì jí wū yā fǎn bǔ lái quàn xiào de gē。",
+    "translationVi": "Đây là bài ca mượn chuyện quạ con mớm mồi báo hiếu để khuyên răn lòng hiếu thảo."
   },
   {
     "id": "L8-fib-024",
@@ -16497,8 +19800,27 @@ window.QUESTIONS = [
       "下来"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "下去": {
+        "pinyin": "xiàqù",
+        "meaningVi": "tiếp tục về sau (bổ ngữ xu hướng)"
+      },
+      "过去": {
+        "pinyin": "guòqù",
+        "meaningVi": "qua đi; quá khứ"
+      },
+      "起来": {
+        "pinyin": "qǐlái",
+        "meaningVi": "lên, bắt đầu (bổ ngữ xu hướng)"
+      },
+      "下来": {
+        "pinyin": "xiàlái",
+        "meaningVi": "xuống, tiếp nối đến nay (bổ ngữ)"
+      }
+    },
     "fullSentence": "不过嫌贫爱富恐怕是人之常情，不嫌家贫这份美誉恐怕要让狗来独享下去。",
-    "pinyin": "bù guò xián pín ài fù kǒng pà shì rén zhī cháng qíng， bù xián jiā pín zhè fèn měi yù kǒng pà yào ràng gǒu lái dú xiǎng xià qù。"
+    "pinyin": "bù guò xián pín ài fù kǒng pà shì rén zhī cháng qíng， bù xián jiā pín zhè fèn měi yù kǒng pà yào ràng gǒu lái dú xiǎng xià qù。",
+    "translationVi": "Thế nhưng ghét nghèo chuộng giàu e rằng là lẽ thường tình của con người, cái tiếng thơm không chê nhà nghèo e rằng đành để loài chó độc hưởng tiếp vậy."
   },
   {
     "id": "L8-fib-025",
@@ -16517,8 +19839,27 @@ window.QUESTIONS = [
       "所属"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "所为": {
+        "pinyin": "suǒwéi",
+        "meaningVi": "hành vi, việc làm"
+      },
+      "所有": {
+        "pinyin": "suǒyǒu",
+        "meaningVi": "tất cả, mọi"
+      },
+      "所谓": {
+        "pinyin": "suǒwèi",
+        "meaningVi": "cái gọi là"
+      },
+      "所属": {
+        "pinyin": "suǒshǔ",
+        "meaningVi": "trực thuộc, thuộc về"
+      }
+    },
     "fullSentence": "有两位受过所谓“高等教育”的人……",
-    "pinyin": "yǒu liǎng wèi shòu guò suǒ wèi “ gāo děng jiào yù ” de rén ……"
+    "pinyin": "yǒu liǎng wèi shòu guò suǒ wèi “ gāo děng jiào yù ” de rén ……",
+    "translationVi": "Có hai người từng thụ hưởng cái gọi là \"giáo dục đại học\"…"
   },
   {
     "id": "L8-fib-026",
@@ -16537,8 +19878,27 @@ window.QUESTIONS = [
       "无可奈何"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "安分守己": {
+        "pinyin": "ānfèn shǒujǐ",
+        "meaningVi": "an phận thủ thường"
+      },
+      "唉声叹气": {
+        "pinyin": "āi shēng tàn qì",
+        "meaningVi": "than ngắn thở dài"
+      },
+      "言过其实": {
+        "pinyin": "yán guò qí shí",
+        "meaningVi": "nói quá sự thật, phóng đại"
+      },
+      "无可奈何": {
+        "pinyin": "wúkě nàihé",
+        "meaningVi": "không còn cách nào, bất lực"
+      }
+    },
     "fullSentence": "整天无精打采、唉声叹气没有用，你得振作起来。",
-    "pinyin": "zhěng tiān wú jīng dǎ cǎi、 āi shēng tàn qì méi yǒu yòng， nǐ dé zhèn zuò qǐ lái。"
+    "pinyin": "zhěng tiān wú jīng dǎ cǎi、 āi shēng tàn qì méi yǒu yòng， nǐ dé zhèn zuò qǐ lái。",
+    "translationVi": "Cả ngày ủ rũ, than ngắn thở dài thì chẳng ích gì đâu, bạn phải phấn chấn lên chứ."
   },
   {
     "id": "L8-fib-027",
@@ -16557,8 +19917,27 @@ window.QUESTIONS = [
       "言过其实"
     ],
     "answerIndex": 3,
+    "optionMeta": {
+      "无独有偶": {
+        "pinyin": "wú dú yǒu ǒu",
+        "meaningVi": "trùng hợp thay, không chỉ có một"
+      },
+      "唉声叹气": {
+        "pinyin": "āi shēng tàn qì",
+        "meaningVi": "than ngắn thở dài"
+      },
+      "出人头地": {
+        "pinyin": "chū rén tóu dì",
+        "meaningVi": "hơn người, xuất chúng"
+      },
+      "言过其实": {
+        "pinyin": "yán guò qí shí",
+        "meaningVi": "nói quá sự thật, phóng đại"
+      }
+    },
     "fullSentence": "这些报道未免有点儿言过其实，不可全信。",
-    "pinyin": "zhè xiē bào dào wèi miǎn yǒu diǎn ér yán guò qí shí， bù kě quán xìn。"
+    "pinyin": "zhè xiē bào dào wèi miǎn yǒu diǎn ér yán guò qí shí， bù kě quán xìn。",
+    "translationVi": "Những bản tin này e là có chút nói quá sự thật, không thể tin hoàn toàn được."
   },
   {
     "id": "L8-fib-028",
@@ -16577,8 +19956,27 @@ window.QUESTIONS = [
       "寸步不离"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "安分守己": {
+        "pinyin": "ānfèn shǒujǐ",
+        "meaningVi": "an phận thủ thường"
+      },
+      "出人头地": {
+        "pinyin": "chū rén tóu dì",
+        "meaningVi": "hơn người, xuất chúng"
+      },
+      "无独有偶": {
+        "pinyin": "wú dú yǒu ǒu",
+        "meaningVi": "trùng hợp thay, không chỉ có một"
+      },
+      "寸步不离": {
+        "pinyin": "cùn bù bù lí",
+        "meaningVi": "không rời nửa bước"
+      }
+    },
     "fullSentence": "所谓“望子成龙”，意思就是父母希望子女出人头地。",
-    "pinyin": "suǒ wèi “ wàng zi chéng lóng ”， yì si jiù shì fù mǔ xī wàng zǐ nǚ chū rén tóu dì。"
+    "pinyin": "suǒ wèi “ wàng zi chéng lóng ”， yì si jiù shì fù mǔ xī wàng zǐ nǚ chū rén tóu dì。",
+    "translationVi": "Cái gọi là \"vọng tử thành long\" ý chỉ cha mẹ mong muốn con cái thành đạt hơn người."
   },
   {
     "id": "L8-fib-029",
@@ -16597,8 +19995,27 @@ window.QUESTIONS = [
       "无可奈何"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "寸步不离": {
+        "pinyin": "cùn bù bù lí",
+        "meaningVi": "không rời nửa bước"
+      },
+      "言过其实": {
+        "pinyin": "yán guò qí shí",
+        "meaningVi": "nói quá sự thật, phóng đại"
+      },
+      "无独有偶": {
+        "pinyin": "wú dú yǒu ǒu",
+        "meaningVi": "trùng hợp thay, không chỉ có một"
+      },
+      "无可奈何": {
+        "pinyin": "wúkě nàihé",
+        "meaningVi": "không còn cách nào, bất lực"
+      }
+    },
     "fullSentence": "他们俩一个整天抽烟，一个整天喝酒，真是无独有偶。",
-    "pinyin": "tā men liǎ yí gè zhěng tiān chōu yān， yí gè zhěng tiān hē jiǔ， zhēn shì wú dú yǒu ǒu。"
+    "pinyin": "tā men liǎ yí gè zhěng tiān chōu yān， yí gè zhěng tiān hē jiǔ， zhēn shì wú dú yǒu ǒu。",
+    "translationVi": "Hai người họ một người suốt ngày hút thuốc, một người suốt ngày uống rượu, thật đúng là trùng hợp có đôi."
   },
   {
     "id": "L8-fib-030",
@@ -16617,8 +20034,27 @@ window.QUESTIONS = [
       "安分守己"
     ],
     "answerIndex": 0,
+    "optionMeta": {
+      "寸步不离": {
+        "pinyin": "cùn bù bù lí",
+        "meaningVi": "không rời nửa bước"
+      },
+      "出人头地": {
+        "pinyin": "chū rén tóu dì",
+        "meaningVi": "hơn người, xuất chúng"
+      },
+      "唉声叹气": {
+        "pinyin": "āi shēng tàn qì",
+        "meaningVi": "than ngắn thở dài"
+      },
+      "安分守己": {
+        "pinyin": "ānfèn shǒujǐ",
+        "meaningVi": "an phận thủ thường"
+      }
+    },
     "fullSentence": "姐妹俩感情深厚，寸步不离。",
-    "pinyin": "jiě mèi liǎ gǎn qíng shēn hòu， cùn bù bù lí。"
+    "pinyin": "jiě mèi liǎ gǎn qíng shēn hòu， cùn bù bù lí。",
+    "translationVi": "Hai chị em tình cảm sâu đậm, chẳng rời nhau nửa bước."
   },
   {
     "id": "L8-fib-031",
@@ -16637,8 +20073,27 @@ window.QUESTIONS = [
       "出人头地"
     ],
     "answerIndex": 2,
+    "optionMeta": {
+      "无可奈何": {
+        "pinyin": "wúkě nàihé",
+        "meaningVi": "không còn cách nào, bất lực"
+      },
+      "言过其实": {
+        "pinyin": "yán guò qí shí",
+        "meaningVi": "nói quá sự thật, phóng đại"
+      },
+      "安分守己": {
+        "pinyin": "ānfèn shǒujǐ",
+        "meaningVi": "an phận thủ thường"
+      },
+      "出人头地": {
+        "pinyin": "chū rén tóu dì",
+        "meaningVi": "hơn người, xuất chúng"
+      }
+    },
     "fullSentence": "他一辈子安分守己，没想到自己的儿子竟然会去抢银行！",
-    "pinyin": "tā yī bèi zi ān fèn shǒu jǐ， méi xiǎng dào zì jǐ de ér zi jìng rán huì qù qiǎng yín háng！"
+    "pinyin": "tā yī bèi zi ān fèn shǒu jǐ， méi xiǎng dào zì jǐ de ér zi jìng rán huì qù qiǎng yín háng！",
+    "translationVi": "Ông ấy cả đời an phận thủ thường, không ngờ con trai mình lại dám đi cướp ngân hàng!"
   },
   {
     "id": "L8-fib-032",
@@ -16657,7 +20112,26 @@ window.QUESTIONS = [
       "唉声叹气"
     ],
     "answerIndex": 1,
+    "optionMeta": {
+      "无独有偶": {
+        "pinyin": "wú dú yǒu ǒu",
+        "meaningVi": "trùng hợp thay, không chỉ có một"
+      },
+      "无可奈何": {
+        "pinyin": "wúkě nàihé",
+        "meaningVi": "không còn cách nào, bất lực"
+      },
+      "寸步不离": {
+        "pinyin": "cùn bù bù lí",
+        "meaningVi": "không rời nửa bước"
+      },
+      "唉声叹气": {
+        "pinyin": "āi shēng tàn qì",
+        "meaningVi": "than ngắn thở dài"
+      }
+    },
     "fullSentence": "孩子死活不愿意学钢琴，家长也无可奈何。",
-    "pinyin": "hái zi sǐ huó bù yuàn yì xué gāng qín， jiā zhǎng yě wú kě nài hé。"
+    "pinyin": "hái zi sǐ huó bù yuàn yì xué gāng qín， jiā zhǎng yě wú kě nài hé。",
+    "translationVi": "Đứa trẻ sống chết cũng không chịu học đàn piano, cha mẹ cũng đành bó tay bất lực."
   }
 ];

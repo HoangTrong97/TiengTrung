@@ -151,6 +151,12 @@ def build_vocab_questions(lessons, rng):
             entry["lesson"] = les["lesson"]
             all_vocab.append(entry)
 
+    ef_enrich_path = os.path.join(SEED_DIR, "error_find_enrichment.json")
+    ef_enrich = {}
+    if os.path.exists(ef_enrich_path):
+        with open(ef_enrich_path, "r", encoding="utf-8") as fh:
+            ef_enrich = nfc(json.load(fh))
+
     questions = []
     for les in lessons:
         lno = les["lesson"]
@@ -217,6 +223,12 @@ def build_seed_questions(lessons, rng):
             return vocab_py[w]
         return to_pinyin(w)
 
+    ef_enrich_path = os.path.join(SEED_DIR, "error_find_enrichment.json")
+    ef_enrich = {}
+    if os.path.exists(ef_enrich_path):
+        with open(ef_enrich_path, "r", encoding="utf-8") as fh:
+            ef_enrich = nfc(json.load(fh))
+
     questions = []
     for les in lessons:
         lno = les["lesson"]
@@ -253,6 +265,7 @@ def build_seed_questions(lessons, rng):
 
         # 4) error_find
         for i, item in enumerate(seeds.get("error_find", []), 1):
+            qid = f"L{lno}-err-{i:03d}"
             tpl = item["template"]
             segs = item["segments"]
             widx = int(item["wrongIndex"])
@@ -265,20 +278,28 @@ def build_seed_questions(lessons, rng):
             for k, ltr in enumerate(["A", "B", "C", "D"]):
                 marked = marked.replace("{" + ltr + "}", f"({ltr}){segs[k]}")
                 corrected = corrected.replace("{" + ltr + "}", corr if k == widx else segs[k])
+            enr = ef_enrich.get(qid)
+            assert enr, f"Thiếu enrichment trong error_find_enrichment.json cho {qid}"
+            for req in ("wrongPinyin", "correctionPinyin", "correctedPinyin", "translationVi", "grammarDetail"):
+                assert str(enr.get(req, "")).strip(), f"{qid} thiếu '{req}' trong error_find_enrichment.json"
             questions.append({
-                "id": f"L{lno}-err-{i:03d}",
+                "id": qid,
                 "lesson": lno,
                 "type": "error_find",
                 "source": item.get("source", "generated"),
                 "page": item.get("page"),
                 "needs_review": bool(item.get("needs_review", False)),
-                "explanation": item.get("explanation", ""),
+                "explanation": enr["grammarDetail"],
                 "template": tpl,
                 "segments": segs,
                 "sentenceWithMarks": marked,
                 "correctedSentence": corrected,
+                "correctedPinyin": enr["correctedPinyin"],
+                "translationVi": enr["translationVi"],
                 "wrongIndex": widx,
+                "wrongPinyin": enr["wrongPinyin"],
                 "correction": corr,
+                "correctionPinyin": enr["correctionPinyin"],
                 "acceptedCorrections": acc,
             })
 
@@ -367,6 +388,12 @@ def build_seed_questions(lessons, rng):
 
 def build_explain_questions(lessons, rng):
     """Sinh toàn bộ câu hỏi dạng 'explain' (Cụm từ 4 chữ & Giải thích) theo dạng 4 đáp án."""
+    ef_enrich_path = os.path.join(SEED_DIR, "error_find_enrichment.json")
+    ef_enrich = {}
+    if os.path.exists(ef_enrich_path):
+        with open(ef_enrich_path, "r", encoding="utf-8") as fh:
+            ef_enrich = nfc(json.load(fh))
+
     questions = []
 
     # Phần A: 70 cụm từ 4 chữ (từ tài liệu Ôn Tập Bài 6, 7, 8 + Bài 1)
@@ -378,6 +405,14 @@ def build_explain_questions(lessons, rng):
 
     def fmt_four_opt(it):
         return it["simple_zh"]
+
+    simple_meta = {
+        it["simple_zh"]: {
+            "pinyin": it.get("simple_pinyin", ""),
+            "meaningVi": it["meaning_vi"],
+        }
+        for it in four_items
+    }
 
     per_lesson_idx = {}
     for it in four_items:
@@ -414,6 +449,16 @@ def build_explain_questions(lessons, rng):
                 break
         opts = [correct_opt] + dists
         rng.shuffle(opts)
+        option_meta = {}
+        for opt in opts:
+            meta = simple_meta.get(opt)
+            assert meta and meta.get("pinyin") and meta.get("meaningVi"), (
+                f"L{lno} four_char thiếu simple_pinyin/meaningVi cho '{opt}'"
+            )
+            option_meta[opt] = {
+                "pinyin": meta["pinyin"],
+                "meaningVi": meta["meaningVi"],
+            }
         expl = f"{it['phrase']} ({it['pinyin']}): {it['meaning_vi']}. Cách diễn đạt dễ hơn: {it['simple_zh']}."
         questions.append({
             "id": f"L{lno}-exp-{idx:03d}",
@@ -432,6 +477,7 @@ def build_explain_questions(lessons, rng):
             "referenceAnswer": f"{it['meaning_vi']} ({it['simple_zh']})",
             "options": opts,
             "answerIndex": opts.index(correct_opt),
+            "optionMeta": option_meta,
         })
 
     # Phần B: Các câu giải thích ngữ pháp / phân biệt từ trong lesson_*_seeds.json (chuyển sang 4 đáp án)
@@ -498,13 +544,41 @@ def build_explain_questions(lessons, rng):
     return questions
 
 
-def build_fill_blank_questions(rng):
+def build_fill_blank_questions(lessons, rng):
     """Sinh câu hỏi dạng 'fill_blank' (Điền vào chỗ trống) từ extract/content/fill_blank_seeds.json."""
     fp = os.path.join(SEED_DIR, "fill_blank_seeds.json")
     if not os.path.exists(fp):
         return []
     with open(fp, "r", encoding="utf-8") as fh:
         raw_items = nfc(json.load(fh))
+
+    # Gộp từ điển (ưu tiên thấp -> cao): lesson vocab < four_char_phrases < fill_blank_glossary
+    word_dict = {}
+    for les in lessons:
+        for v in les.get("vocab", []):
+            hz = v.get("hanzi")
+            if hz and hz not in word_dict:
+                word_dict[hz] = {"pinyin": v.get("pinyin", ""), "meaningVi": v.get("meaning_vi", "")}
+
+    four_path = os.path.join(SEED_DIR, "four_char_phrases.json")
+    if os.path.exists(four_path):
+        with open(four_path, "r", encoding="utf-8") as fh:
+            for it in nfc(json.load(fh)):
+                hz = it.get("phrase")
+                if hz and hz not in word_dict:
+                    word_dict[hz] = {"pinyin": it.get("pinyin", ""), "meaningVi": it.get("meaning_vi", "")}
+
+    glossary_path = os.path.join(SEED_DIR, "fill_blank_glossary.json")
+    if os.path.exists(glossary_path):
+        with open(glossary_path, "r", encoding="utf-8") as fh:
+            for hz, entry in nfc(json.load(fh)).items():
+                word_dict[hz] = {"pinyin": entry.get("pinyin", ""), "meaningVi": entry.get("meaning_vi", "")}
+
+    ef_enrich_path = os.path.join(SEED_DIR, "error_find_enrichment.json")
+    ef_enrich = {}
+    if os.path.exists(ef_enrich_path):
+        with open(ef_enrich_path, "r", encoding="utf-8") as fh:
+            ef_enrich = nfc(json.load(fh))
 
     questions = []
     per_lesson = {}
@@ -516,6 +590,18 @@ def build_fill_blank_questions(rng):
         opts = [ans] + list(item["distractors"][:3])
         rng.shuffle(opts)
         full_sent = item["sentence"].replace("（ ）", ans)
+
+        option_meta = {}
+        for opt in opts:
+            meta = word_dict.get(opt)
+            assert meta and meta.get("pinyin") and meta.get("meaningVi"), (
+                f"L{lno} fill_blank thiếu pinyin/nghĩa trong từ điển cho đáp án: {opt}"
+            )
+            option_meta[opt] = {
+                "pinyin": meta["pinyin"],
+                "meaningVi": meta["meaningVi"],
+            }
+
         questions.append({
             "id": f"L{lno}-fib-{idx:03d}",
             "lesson": lno,
@@ -528,8 +614,10 @@ def build_fill_blank_questions(rng):
             "answer": ans,
             "options": opts,
             "answerIndex": opts.index(ans),
+            "optionMeta": option_meta,
             "fullSentence": full_sent,
             "pinyin": to_pinyin(full_sent),
+            "translationVi": item["translation_vi"],
         })
     return questions
 
@@ -544,7 +632,7 @@ def main():
     vocab_qs = build_vocab_questions(lessons, rng)
     seed_qs = build_seed_questions(lessons, rng)
     explain_qs = build_explain_questions(lessons, rng)
-    fib_qs = build_fill_blank_questions(rng)
+    fib_qs = build_fill_blank_questions(lessons, rng)
     questions = vocab_qs + seed_qs + explain_qs + fib_qs
 
     meta = [
